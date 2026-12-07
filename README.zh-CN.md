@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>57 个角色</code>
-  <code>58 个版本</code>
+  <code>58 个角色</code>
+  <code>59 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.zh-CN.webp?v=57" width="100%" alt="凯撒、幽兰黛尔和阿蕾奇诺的新角色动态展示">
+  <img src="assets/readme/new-arrivals-stage.zh-CN.webp?v=58" width="100%" alt="幽兰黛尔、阿蕾奇诺和八重樱的新角色动态展示">
 </p>
 
 <p align="center">
-  <a href="#character-55-caesar-king"><kbd>凯撒</kbd></a>
   <a href="#character-56-durandal"><kbd>幽兰黛尔</kbd></a>
   <a href="#character-57-arlecchino"><kbd>阿蕾奇诺</kbd></a>
+  <a href="#character-58-yae-sakura"><kbd>八重樱</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.zh-CN.webp?v=57" width="100%" alt="包含五十七位角色、五十八个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall.zh-CN.webp?v=58" width="100%" alt="包含五十八位角色、五十九个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,13 +80,13 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 11</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 12</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 57 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 58 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -421,11 +421,17 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" colspan="3">
+    <td align="center" valign="top" width="33%">
+      <sub>58</sub><br>
+      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="八重樱的待机动画"></a><br>
+      <b>「 八重樱 」</b><br>
+    </td>
+    <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下一位会是谁？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1707,6 +1713,28 @@
 
 </details>
 
+<a id="character-58-yae-sakura" name="character-58-yae-sakura"></a>
+<details>
+<summary><b>58 · 八重樱</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp" width="190" alt="八重樱的待机动画"></td>
+    <td>
+      <b>风格：</b> 2D 动漫贴纸<br>
+      <b>外观：</b> 樱粉长发、高挑狐耳、蓝紫色眼睛，红白巫女服配宽袖与腰绳，狐面和入鞘太刀分置腰侧<br>
+      <b>神态：</b> 温柔沉静，目光专注。<br><br>
+      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -1768,7 +1796,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩坏3</b> · 11 位角色 / 12 个版本　<kbd>展开</kbd></summary>
+<summary><b>崩坏3</b> · 12 位角色 / 13 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -1784,6 +1812,7 @@
 | 卡莲 | 2D | `kallen-kaslana` | [下载 ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) |
 | 丽塔 | 2D | `rita-rossweisse` | [下载 ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | 幽兰黛尔 | 2D | `durandal` | [下载 ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
+| 八重樱 | 2D | `yae-sakura` | [下载 ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1848,7 +1877,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 58 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 59 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

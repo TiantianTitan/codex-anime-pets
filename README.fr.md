@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>57 PERSONNAGES</code>
-  <code>58 ÉDITIONS</code>
+  <code>58 PERSONNAGES</code>
+  <code>59 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.fr.webp?v=57" width="100%" alt="Présentation animée des nouveautés Caesar, Durandal et Arlecchino">
+  <img src="assets/readme/new-arrivals-stage.fr.webp?v=58" width="100%" alt="Présentation animée des nouveautés Durandal, Arlecchino et Yae Sakura">
 </p>
 
 <p align="center">
-  <a href="#character-55-caesar-king"><kbd>Caesar</kbd></a>
   <a href="#character-56-durandal"><kbd>Durandal</kbd></a>
   <a href="#character-57-arlecchino"><kbd>Arlecchino</kbd></a>
+  <a href="#character-58-yae-sakura"><kbd>Yae Sakura</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.fr.webp?v=57" width="100%" alt="Collection complète de 57 personnages et 58 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall.fr.webp?v=58" width="100%" alt="Collection complète de 58 personnages et 59 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,13 +80,13 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 11</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 12</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 57 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 58 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -421,11 +421,17 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" colspan="3">
+    <td align="center" valign="top" width="33%">
+      <sub>58</sub><br>
+      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="Animation d’attente de Yae Sakura"></a><br>
+      <b>「Yae&nbsp;Sakura」</b><br>
+    </td>
+    <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui nous rejoindra ?</b><br>
       <sub>Apportez une référence et faites éclore un compagnon</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1707,6 +1713,28 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 </details>
 
+<a id="character-58-yae-sakura" name="character-58-yae-sakura"></a>
+<details>
+<summary><b>58 · Yae Sakura</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp" width="190" alt="Animation d’attente de Yae Sakura"></td>
+    <td>
+      <b>Style :</b> Sticker animé 2D<br>
+      <b>Détails distinctifs :</b> des cheveux rose cerisier, de longues oreilles de renard, des yeux bleu-violet et une tenue de prêtresse blanche et rouge, avec un masque de renard et un katana au fourreau à la taille<br>
+      <b>Expression :</b> Douce et attentive.<br><br>
+      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -1768,7 +1796,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 11 personnages / 12 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 12 personnages / 13 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -1784,6 +1812,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Kallen | 2D | `kallen-kaslana` | [Télécharger](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) |
 | Rita | 2D | `rita-rossweisse` | [Télécharger](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | Durandal | 2D | `durandal` | [Télécharger le ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
+| Yae Sakura | 2D | `yae-sakura` | [Télécharger le ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1848,7 +1877,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 58 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 59 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

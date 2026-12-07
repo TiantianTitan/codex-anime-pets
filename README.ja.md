@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>57 キャラクター</code>
-  <code>58 エディション</code>
+  <code>58 キャラクター</code>
+  <code>59 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.ja.webp?v=57" width="100%" alt="シーザー、デュランダル、アルレッキーノの新着アニメーション展示">
+  <img src="assets/readme/new-arrivals-stage.ja.webp?v=58" width="100%" alt="デュランダル、アルレッキーノ、八重桜の新着アニメーション展示">
 </p>
 
 <p align="center">
-  <a href="zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip"><kbd>シーザー</kbd></a>
   <a href="honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip"><kbd>デュランダル</kbd></a>
   <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip"><kbd>アルレッキーノ</kbd></a>
+  <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><kbd>八重桜</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall.ja.webp?v=57" width="100%" alt="57キャラクター、58エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall.ja.webp?v=58" width="100%" alt="58キャラクター、59エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,13 +80,13 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 11</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 12</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 57キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 58キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -237,7 +237,15 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" colspan="3"><a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub></td>
+    <td align="center" valign="top" width="33%">
+      <sub>58</sub><br>
+      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="八重桜の待機アニメーション"></a><br>
+      <b>八重桜</b><br>
+    </td>
+    <td align="center" valign="middle" width="33%">
+      <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -306,7 +314,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩壊3rd</b> · 11キャラクター / 12エディション　<kbd>開く</kbd></summary>
+<summary><b>崩壊3rd</b> · 12キャラクター / 13エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -322,6 +330,7 @@
 | カレン | 2D | `kallen-kaslana` | [ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) |
 | リタ | 2D | `rita-rossweisse` | [ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | デュランダル | 2D | `durandal` | [ZIP をダウンロード](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
+| 八重桜 | 2D | `yae-sakura` | [ZIP をダウンロード](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -384,7 +393,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 58 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 59 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

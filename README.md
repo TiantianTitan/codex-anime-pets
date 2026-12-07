@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>57 CHARACTERS</code>
-  <code>58 EDITIONS</code>
+  <code>58 CHARACTERS</code>
+  <code>59 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.webp?v=57" width="100%" alt="Animated new arrivals showcase with Caesar, Durandal, and Arlecchino">
+  <img src="assets/readme/new-arrivals-stage.webp?v=58" width="100%" alt="Animated new arrivals showcase with Durandal, Arlecchino, and Yae Sakura">
 </p>
 
 <p align="center">
-  <a href="#character-55-caesar-king"><kbd>Caesar</kbd></a>
   <a href="#character-56-durandal"><kbd>Durandal</kbd></a>
   <a href="#character-57-arlecchino"><kbd>Arlecchino</kbd></a>
+  <a href="#character-58-yae-sakura"><kbd>Yae Sakura</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.webp?v=57" width="100%" alt="Complete Codex Anime Pets collection wall with 57 characters and 58 editions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall.webp?v=58" width="100%" alt="Complete Codex Anime Pets collection wall with 58 characters and 59 editions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,13 +82,13 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 11</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 12</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 57 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 58 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -423,11 +423,17 @@
     </td>
   </tr>
   <tr>
-    <td align="center" valign="middle" colspan="3">
+    <td align="center" valign="top" width="33%">
+      <sub>58</sub><br>
+      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="Yae Sakura idle animation"></a><br>
+      <b>「Yae&nbsp;Sakura」</b><br>
+    </td>
+    <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
       <b>Who joins next?</b><br>
       <sub>Bring a reference and hatch a companion</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1709,6 +1715,28 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 </details>
 
+<a id="character-58-yae-sakura" name="character-58-yae-sakura"></a>
+<details>
+<summary><b>58 · Yae Sakura</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp" width="190" alt="Yae Sakura idle animation"></td>
+    <td>
+      <b>Style:</b> 2D anime sticker<br>
+      <b>Signature details:</b> cherry-pink hair, tall fox ears, violet-blue eyes, white and crimson shrine attire, a fox mask and a sheathed katana at her hips<br>
+      <b>Mood:</b> Gentle and watchful.<br><br>
+      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">Animation sheet</a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -1770,7 +1798,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 11 characters / 12 editions　<kbd>Open</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 12 characters / 13 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -1786,6 +1814,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Kallen | 2D | `kallen-kaslana` | [Download ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) |
 | Rita | 2D | `rita-rossweisse` | [Download ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | Durandal | 2D | `durandal` | [Download ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
+| Yae Sakura | 2D | `yae-sakura` | [Download ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1850,7 +1879,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 58 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 59 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
