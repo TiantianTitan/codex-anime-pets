@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>58 キャラクター</code>
-  <code>59 エディション</code>
+  <code>59 キャラクター</code>
+  <code>60 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.ja.webp?v=58" width="100%" alt="デュランダル、アルレッキーノ、八重桜の新着アニメーション展示">
+  <img src="assets/readme/new-arrivals-stage.ja.webp?v=59" width="100%" alt="アルレッキーノ、八重桜、イヴリンの新着アニメーション展示">
 </p>
 
 <p align="center">
-  <a href="honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip"><kbd>デュランダル</kbd></a>
   <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip"><kbd>アルレッキーノ</kbd></a>
   <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><kbd>八重桜</kbd></a>
+  <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><kbd>イヴリン</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall.ja.webp?v=58" width="100%" alt="58キャラクター、59エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall.ja.webp?v=59" width="100%" alt="59キャラクター、60エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,12 +81,12 @@
   <a href="#downloads-genshin-impact"><kbd>原神 · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 12</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 12</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 13</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 58キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 59キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -239,13 +239,17 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>58</sub><br>
-      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="八重桜の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yae-sakura.webp?v=59" width="155" alt="八重桜の待機アニメーション"></a><br>
       <b>八重桜</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>59</sub><br>
+      <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="イヴリンの待機アニメーション"></a><br>
+      <b>イ&#8288;ヴ&#8288;リ&#8288;ン</b><br>
     </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -336,7 +340,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>ゼンレスゾーンゼロ</b> · 12キャラクター　<kbd>開く</kbd></summary>
+<summary><b>ゼンレスゾーンゼロ</b> · 13キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -352,6 +356,7 @@
 | ライカン | 2D | `von-lycaon` | [ZIP](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) |
 | ハルマサ | 2D | `asaba-harumasa` | [ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
 | シーザー | 2D | `caesar-king` | [ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
+| イヴリン | 2D | `evelyn-chevalier` | [ZIP をダウンロード](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -393,7 +398,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 59 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 60 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

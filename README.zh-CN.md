@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>58 个角色</code>
-  <code>59 个版本</code>
+  <code>59 个角色</code>
+  <code>60 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.zh-CN.webp?v=58" width="100%" alt="幽兰黛尔、阿蕾奇诺和八重樱的新角色动态展示">
+  <img src="assets/readme/new-arrivals-stage.zh-CN.webp?v=59" width="100%" alt="阿蕾奇诺、八重樱和伊芙琳的新角色动态展示">
 </p>
 
 <p align="center">
-  <a href="#character-56-durandal"><kbd>幽兰黛尔</kbd></a>
   <a href="#character-57-arlecchino"><kbd>阿蕾奇诺</kbd></a>
   <a href="#character-58-yae-sakura"><kbd>八重樱</kbd></a>
+  <a href="#character-59-evelyn-chevalier"><kbd>伊芙琳</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.zh-CN.webp?v=58" width="100%" alt="包含五十八位角色、五十九个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall.zh-CN.webp?v=59" width="100%" alt="包含五十九位角色、六十个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,12 +81,12 @@
   <a href="#downloads-genshin-impact"><kbd>原神 · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 12</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 12</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 13</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 58 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 59 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -423,15 +423,19 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>58</sub><br>
-      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="八重樱的待机动画"></a><br>
+      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp?v=59" width="155" alt="八重樱的待机动画"></a><br>
       <b>「 八重樱 」</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>59</sub><br>
+      <a href="#character-59-evelyn-chevalier"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="伊芙琳的待机动画"></a><br>
+      <b>「 伊芙琳 」</b><br>
     </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下一位会是谁？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1721,7 +1725,7 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp" width="190" alt="八重樱的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp?v=59" width="190" alt="八重樱的待机动画"></td>
     <td>
       <b>风格：</b> 2D 动漫贴纸<br>
       <b>外观：</b> 樱粉长发、高挑狐耳、蓝紫色眼睛，红白巫女服配宽袖与腰绳，狐面和入鞘太刀分置腰侧<br>
@@ -1729,6 +1733,28 @@
       <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
       <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">完整动作表</a> ·
       <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-59-evelyn-chevalier" name="character-59-evelyn-chevalier"></a>
+<details>
+<summary><b>59 · 伊芙琳</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/evelyn-chevalier.webp" width="190" alt="伊芙琳的待机动画"></td>
+    <td>
+      <b>风格：</b> 2D 日系 Q 版<br>
+      <b>外观：</b> 金色编发与马尾、紫色眼睛，白衬衫配金色领带、黑色长裤和红衬披肩<br>
+      <b>神态：</b> 神情沉静，目光警觉。<br><br>
+      <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/qa/evelyn-chevalier/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/evelyn-chevalier/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
 </table>
@@ -1818,7 +1844,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>绝区零</b> · 12 位角色　<kbd>展开</kbd></summary>
+<summary><b>绝区零</b> · 13 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -1834,6 +1860,7 @@
 | 莱卡恩 | 2D | `von-lycaon` | [下载 ZIP](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) |
 | 浅羽悠真 | 2D | `asaba-harumasa` | [下载 ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
 | 凯撒 | 2D | `caesar-king` | [下载 ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
+| 伊芙琳 | 2D | `evelyn-chevalier` | [下载 ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1877,7 +1904,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 59 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 60 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>58 PERSONNAGES</code>
-  <code>59 ÉDITIONS</code>
+  <code>59 PERSONNAGES</code>
+  <code>60 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.fr.webp?v=58" width="100%" alt="Présentation animée des nouveautés Durandal, Arlecchino et Yae Sakura">
+  <img src="assets/readme/new-arrivals-stage.fr.webp?v=59" width="100%" alt="Présentation animée des nouveautés Arlecchino, Yae Sakura et Evelyn">
 </p>
 
 <p align="center">
-  <a href="#character-56-durandal"><kbd>Durandal</kbd></a>
   <a href="#character-57-arlecchino"><kbd>Arlecchino</kbd></a>
   <a href="#character-58-yae-sakura"><kbd>Yae Sakura</kbd></a>
+  <a href="#character-59-evelyn-chevalier"><kbd>Evelyn</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.fr.webp?v=58" width="100%" alt="Collection complète de 58 personnages et 59 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall.fr.webp?v=59" width="100%" alt="Collection complète de 59 personnages et 60 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,12 +81,12 @@
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 16</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 12</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 13</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 58 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 59 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -423,15 +423,19 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>58</sub><br>
-      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp" width="155" alt="Animation d’attente de Yae Sakura"></a><br>
+      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp?v=59" width="155" alt="Animation d’attente de Yae Sakura"></a><br>
       <b>「Yae&nbsp;Sakura」</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>59</sub><br>
+      <a href="#character-59-evelyn-chevalier"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="Animation d’attente d’Evelyn"></a><br>
+      <b>「 Evelyn 」</b><br>
     </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui nous rejoindra ?</b><br>
       <sub>Apportez une référence et faites éclore un compagnon</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1721,7 +1725,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp" width="190" alt="Animation d’attente de Yae Sakura"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp?v=59" width="190" alt="Animation d’attente de Yae Sakura"></td>
     <td>
       <b>Style :</b> Sticker animé 2D<br>
       <b>Détails distinctifs :</b> des cheveux rose cerisier, de longues oreilles de renard, des yeux bleu-violet et une tenue de prêtresse blanche et rouge, avec un masque de renard et un katana au fourreau à la taille<br>
@@ -1729,6 +1733,28 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
       <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">Planche d’animations</a> ·
       <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-59-evelyn-chevalier" name="character-59-evelyn-chevalier"></a>
+<details>
+<summary><b>59 · Evelyn</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/evelyn-chevalier.webp" width="190" alt="Animation d’attente d’Evelyn"></td>
+    <td>
+      <b>Style :</b> Chibi anime 2D<br>
+      <b>Détails distinctifs :</b> une tresse et une queue de cheval blondes, des yeux violets, une cravate dorée, un pantalon noir et une cape doublée de rouge<br>
+      <b>Expression :</b> Calme et attentive.<br><br>
+      <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/qa/evelyn-chevalier/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/evelyn-chevalier/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
 </table>
@@ -1818,7 +1844,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 12 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 13 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -1834,6 +1860,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Von Lycaon | 2D | `von-lycaon` | [Télécharger](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) |
 | Harumasa | 2D | `asaba-harumasa` | [Télécharger](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
 | Caesar | 2D | `caesar-king` | [Télécharger](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
+| Evelyn | 2D | `evelyn-chevalier` | [Télécharger le ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1877,7 +1904,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 59 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 60 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
