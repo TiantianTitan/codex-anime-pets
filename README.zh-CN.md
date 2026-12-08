@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>59 个角色</code>
-  <code>60 个版本</code>
+  <code>60 个角色</code>
+  <code>61 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.zh-CN.webp?v=59" width="100%" alt="阿蕾奇诺、八重樱和伊芙琳的新角色动态展示">
+  <img src="assets/readme/new-arrivals-stage-v60.zh-CN.webp" width="100%" alt="八重樱、伊芙琳和纳西妲的新角色动态展示">
 </p>
 
 <p align="center">
-  <a href="#character-57-arlecchino"><kbd>阿蕾奇诺</kbd></a>
   <a href="#character-58-yae-sakura"><kbd>八重樱</kbd></a>
   <a href="#character-59-evelyn-chevalier"><kbd>伊芙琳</kbd></a>
+  <a href="#character-60-nahida"><kbd>纳西妲</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.zh-CN.webp?v=59" width="100%" alt="包含五十九位角色、六十个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v60.zh-CN.webp" width="100%" alt="包含六十位角色、六十一个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>原神 · 16</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 13</kbd></a>
@@ -86,7 +86,7 @@
 </p>
 
 <details>
-<summary><b>完整收藏 · 59 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 60 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -431,7 +431,14 @@
       <a href="#character-59-evelyn-chevalier"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="伊芙琳的待机动画"></a><br>
       <b>「 伊芙琳 」</b><br>
     </td>
-    <td align="center" valign="middle" width="33%">
+    <td align="center" valign="top" width="33%">
+      <sub>60</sub><br>
+      <a href="#character-60-nahida"><img src="assets/readme/idle/nahida.webp" width="155" alt="纳西妲的待机动画"></a><br>
+      <b>「 纳西妲 」</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" colspan="3">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下一位会是谁？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
@@ -1761,6 +1768,28 @@
 
 </details>
 
+<a id="character-60-nahida" name="character-60-nahida"></a>
+<details>
+<summary><b>60 · 纳西妲</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/nahida.webp" width="190" alt="纳西妲的待机动画"></td>
+    <td>
+      <b>风格：</b> 2D 日系 Q 版<br>
+      <b>外观：</b> 银白渐绿的发梢、四叶草眼瞳与尖耳，白绿金配色的叶片裙装<br>
+      <b>神态：</b> 安静听你说话，偶尔好奇地歪歪头。<br><br>
+      <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/qa/nahida/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/nahida/2d/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -1773,7 +1802,7 @@
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>原神</b> · 16 位角色　<kbd>展开</kbd></summary>
+<summary><b>原神</b> · 17 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -1793,6 +1822,7 @@
 | 阿贝多 | 2D | `albedo` | [下载 ZIP](genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip) |
 | 迪卢克 | 2D | `diluc` | [下载 ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
 | 阿蕾奇诺 | 2D | `arlecchino` | [下载 ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
+| 纳西妲 | 2D | `nahida` | [下载 ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1904,7 +1934,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 60 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 61 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

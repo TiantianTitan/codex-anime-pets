@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>59 PERSONNAGES</code>
-  <code>60 ÉDITIONS</code>
+  <code>60 PERSONNAGES</code>
+  <code>61 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage.fr.webp?v=59" width="100%" alt="Présentation animée des nouveautés Arlecchino, Yae Sakura et Evelyn">
+  <img src="assets/readme/new-arrivals-stage-v60.fr.webp" width="100%" alt="Présentation animée des nouveautés Yae Sakura, Evelyn et Nahida">
 </p>
 
 <p align="center">
-  <a href="#character-57-arlecchino"><kbd>Arlecchino</kbd></a>
   <a href="#character-58-yae-sakura"><kbd>Yae Sakura</kbd></a>
   <a href="#character-59-evelyn-chevalier"><kbd>Evelyn</kbd></a>
+  <a href="#character-60-nahida"><kbd>Nahida</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall.fr.webp?v=59" width="100%" alt="Collection complète de 59 personnages et 60 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v60.fr.webp" width="100%" alt="Collection complète de 60 personnages et 61 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 16</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 13</kbd></a>
@@ -86,7 +86,7 @@
 </p>
 
 <details>
-<summary><b>Collection complète · 59 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 60 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -431,7 +431,14 @@
       <a href="#character-59-evelyn-chevalier"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="Animation d’attente d’Evelyn"></a><br>
       <b>「 Evelyn 」</b><br>
     </td>
-    <td align="center" valign="middle" width="33%">
+    <td align="center" valign="top" width="33%">
+      <sub>60</sub><br>
+      <a href="#character-60-nahida"><img src="assets/readme/idle/nahida.webp" width="155" alt="Animation d’attente de Nahida"></a><br>
+      <b>「 Nahida 」</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" colspan="3">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui nous rejoindra ?</b><br>
       <sub>Apportez une référence et faites éclore un compagnon</sub>
@@ -1761,6 +1768,28 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 </details>
 
+<a id="character-60-nahida" name="character-60-nahida"></a>
+<details>
+<summary><b>60 · Nahida</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/nahida.webp" width="190" alt="Animation d’attente de Nahida"></td>
+    <td>
+      <b>Style :</b> Chibi anime 2D<br>
+      <b>Détails distinctifs :</b> des cheveux argentés aux pointes vertes, des yeux en trèfle, des oreilles pointues et une robe feuillue blanche, verte et dorée<br>
+      <b>Expression :</b> Douce et curieuse, la tête légèrement inclinée.<br><br>
+      <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/qa/nahida/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/nahida/2d/look-directions.png">16 directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -1773,7 +1802,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 16 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Genshin Impact</b> · 17 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -1793,6 +1822,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Albedo | 2D | `albedo` | [Télécharger](genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip) |
 | Diluc | 2D | `diluc` | [Télécharger](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
 | Arlecchino | 2D | `arlecchino` | [Télécharger le ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
+| Nahida | 2D | `nahida` | [Télécharger le ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1904,7 +1934,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 60 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 61 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
