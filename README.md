@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>61 CHARACTERS</code>
-  <code>62 EDITIONS</code>
+  <code>62 CHARACTERS</code>
+  <code>63 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v61.webp" width="100%" alt="Animated new arrivals showcase with Evelyn, Nahida, and Yunguo">
+  <img src="assets/readme/new-arrivals-stage-v62.webp" width="100%" alt="Animated new arrivals showcase with Nahida, Yunguo, and Mobai">
 </p>
 
 <p align="center">
-  <a href="#character-59-evelyn-chevalier"><kbd>Evelyn</kbd></a>
   <a href="#character-60-nahida"><kbd>Nahida</kbd></a>
   <a href="#character-61-yunguo"><kbd>Yunguo</kbd></a>
+  <a href="#character-62-mobai"><kbd>Mobai</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v61.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 61 characters and 62 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 62 characters and 63 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -84,12 +84,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 13</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>Petit Planet · 1</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 61 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 62 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -446,9 +446,14 @@
       <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp" width="155" alt="Yunguo idle animation"></a><br>
       <b>「 Yunguo 」</b><br>
     </td>
-    <td align="center" valign="middle" colspan="2">
+    <td align="center" valign="top" width="33%">
+      <sub>62</sub><br>
+      <a href="#character-62-mobai"><img src="assets/readme/idle/mobai.webp" width="155" alt="Mobai idle animation"></a><br>
+      <b>「 Mobai 」</b><br>
+    </td>
+    <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
-      <b>Who joins next?</b><br>
+      <b>Who&nbsp;joins&nbsp;next?</b><br>
       <sub>Bring a reference and hatch a companion</sub>
     </td>
   </tr>
@@ -1820,6 +1825,28 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 </details>
 
+<a id="character-62-mobai" name="character-62-mobai"></a>
+<details>
+<summary><b>62 · Mobai</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp" width="190" alt="Mobai idle animation"></td>
+    <td>
+      <b>Style:</b> 2D storybook cartoon<br>
+      <b>Signature details:</b> shaggy ivory fur, a forelock covering his eyes, a small brown cap and a jade-green jacket<br>
+      <b>Mood:</b> A quiet smile and an unhurried, welcoming wave.<br><br>
+      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png">Animation sheet</a> ·
+      <a href="assets/readme/qa/mobai/2d/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -1926,11 +1953,12 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 1 companion　<kbd>Open</kbd></summary>
+<summary><b>Petit Planet</b> · 2 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
 | Yunguo | 2D | `yunguo` | [Download ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
+| Mobai | 2D | `mobai` | [Download ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -1974,7 +2002,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 62 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 63 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
