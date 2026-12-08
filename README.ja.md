@@ -13,7 +13,7 @@
 
 <p>
   <code>62 キャラクター</code>
-  <code>63 エディション</code>
+  <code>64 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v62.ja.webp" width="100%" alt="ナヒーダ、ユンカ、モーバの新着アニメーション展示">
+  <img src="assets/readme/new-arrivals-stage-v62b.ja.webp" width="100%" alt="新着エディション：ユンカ、モーバの通常衣装とチャイナ服">
 </p>
 
 <p align="center">
-  <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip"><kbd>ナヒーダ</kbd></a>
   <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><kbd>ユンカ</kbd></a>
-  <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>モーバ</kbd></a>
+  <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>モーバ・通常</kbd></a>
+  <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><kbd>モーバ・チャイナ服</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v62.ja.webp" width="100%" alt="6作品、62キャラクター、63エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v62b.ja.webp" width="100%" alt="6作品、62キャラクター、64エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -262,8 +262,9 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobai.webp" width="155" alt="モーバの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobai-cheongsam.webp" width="155" alt="モーバのチャイナ服の待機アニメーション"></a><br>
       <b>モ&#8288;ー&#8288;バ</b><br>
+      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>62A · 通常</kbd></a> <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><kbd>62B · チャイナ服</kbd></a>
     </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
@@ -381,12 +382,13 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>プチプラネット</b> · 2キャラクター　<kbd>開く</kbd></summary>
+<summary><b>プチプラネット</b> · 2キャラクター · 3エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
 | ユンカ | 2D | `yunguo` | [ZIP をダウンロード](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
-| モーバ | 2D | `mobai` | [ZIP をダウンロード](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
+| モーバ | 2D・通常 | `mobai` | [ZIP をダウンロード](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
+| モーバ | 2D・チャイナ服 | `mobai-cheongsam` | [ZIP をダウンロード](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -428,7 +430,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 63 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 64 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

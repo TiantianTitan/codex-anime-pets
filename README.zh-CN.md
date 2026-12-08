@@ -13,7 +13,7 @@
 
 <p>
   <code>62 个角色</code>
-  <code>63 个版本</code>
+  <code>64 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v62.zh-CN.webp" width="100%" alt="纳西妲、云果和莫白的新角色动态展示">
+  <img src="assets/readme/new-arrivals-stage-v62b.zh-CN.webp" width="100%" alt="最新版本展示：云果、莫白原版与莫白旗袍皮肤">
 </p>
 
 <p align="center">
-  <a href="#character-60-nahida"><kbd>纳西妲</kbd></a>
   <a href="#character-61-yunguo"><kbd>云果</kbd></a>
-  <a href="#character-62-mobai"><kbd>莫白</kbd></a>
+  <a href="#character-62-mobai"><kbd>莫白 · 原版</kbd></a>
+  <a href="#character-62-mobai-cheongsam"><kbd>莫白 · 旗袍</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62.zh-CN.webp" width="100%" alt="收录六部作品、六十二位角色与六十三个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62b.zh-CN.webp" width="100%" alt="收录六部作品、六十二位角色与六十四个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -446,8 +446,9 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="#character-62-mobai"><img src="assets/readme/idle/mobai.webp" width="155" alt="莫白的待机动画"></a><br>
+      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp" width="155" alt="莫白旗袍皮肤的待机动画"></a><br>
       <b>「 莫白 」</b><br>
+      <a href="#character-62-mobai"><kbd>62A · 原版</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · 旗袍</kbd></a>
     </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
@@ -1824,21 +1825,32 @@
 </details>
 
 <a id="character-62-mobai" name="character-62-mobai"></a>
+<a id="character-62-mobai-cheongsam" name="character-62-mobai-cheongsam"></a>
 <details>
 <summary><b>62 · 莫白</b></summary>
 
 <br>
 
+同一位莫白，两套装束，都是温暖的 2D 绘本画风。
+
 <table>
+  <tr><th align="center">62A · 原版</th><th align="center">62B · 旗袍</th></tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp" width="190" alt="莫白的待机动画"></td>
-    <td>
-      <b>风格：</b> 2D 绘本卡通<br>
-      <b>外观：</b> 遮住双眼的蓬松白毛、小棕帽、青绿色外套和圆圆的黑鼻子<br>
-      <b>神态：</b> 笑眯眯、不慌不忙，抬起爪子就像在招呼熟人。<br><br>
-      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp" width="190" alt="莫白原版的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp" width="190" alt="莫白旗袍皮肤的待机动画"></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <sub>青绿色外套，配一顶小棕帽。</sub><br><br>
+      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><b>下载原版</b></a><br>
       <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png">完整动作表</a> ·
       <a href="assets/readme/qa/mobai/2d/look-directions.png">16 向视线</a>
+    </td>
+    <td align="center">
+      <sub>白色花卉旗袍、草帽、墨镜与团扇。</sub><br><br>
+      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><b>下载旗袍皮肤</b></a><br>
+      <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/mobai-cheongsam/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
 </table>
@@ -1951,12 +1963,13 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>星布谷地</b> · 2 位角色　<kbd>展开</kbd></summary>
+<summary><b>星布谷地</b> · 2 位角色 · 3 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
 | 云果 | 2D | `yunguo` | [下载 ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
-| 莫白 | 2D | `mobai` | [下载 ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
+| 莫白 | 2D · 原版 | `mobai` | [下载 ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
+| 莫白 | 2D · 旗袍 | `mobai-cheongsam` | [下载 ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2000,7 +2013,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 63 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 64 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

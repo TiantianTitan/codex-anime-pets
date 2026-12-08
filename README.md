@@ -13,7 +13,7 @@
 
 <p>
   <code>62 CHARACTERS</code>
-  <code>63 EDITIONS</code>
+  <code>64 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v62.webp" width="100%" alt="Animated new arrivals showcase with Nahida, Yunguo, and Mobai">
+  <img src="assets/readme/new-arrivals-stage-v62b.webp" width="100%" alt="Latest editions: Yunguo, Mobai Original, and Mobai Cheongsam">
 </p>
 
 <p align="center">
-  <a href="#character-60-nahida"><kbd>Nahida</kbd></a>
   <a href="#character-61-yunguo"><kbd>Yunguo</kbd></a>
-  <a href="#character-62-mobai"><kbd>Mobai</kbd></a>
+  <a href="#character-62-mobai"><kbd>Mobai · Original</kbd></a>
+  <a href="#character-62-mobai-cheongsam"><kbd>Mobai · Cheongsam</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 62 characters and 63 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62b.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 62 characters and 64 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -448,8 +448,9 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="#character-62-mobai"><img src="assets/readme/idle/mobai.webp" width="155" alt="Mobai idle animation"></a><br>
+      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp" width="155" alt="Mobai Cheongsam idle animation"></a><br>
       <b>「 Mobai 」</b><br>
+      <a href="#character-62-mobai"><kbd>62A · Original</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · Cheongsam</kbd></a>
     </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
@@ -1826,21 +1827,32 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 </details>
 
 <a id="character-62-mobai" name="character-62-mobai"></a>
+<a id="character-62-mobai-cheongsam" name="character-62-mobai-cheongsam"></a>
 <details>
 <summary><b>62 · Mobai</b></summary>
 
 <br>
 
+Two outfits, the same warm storybook look.
+
 <table>
+  <tr><th align="center">62A · Original</th><th align="center">62B · Cheongsam</th></tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp" width="190" alt="Mobai idle animation"></td>
-    <td>
-      <b>Style:</b> 2D storybook cartoon<br>
-      <b>Signature details:</b> shaggy ivory fur, a forelock covering his eyes, a small brown cap and a jade-green jacket<br>
-      <b>Mood:</b> A quiet smile and an unhurried, welcoming wave.<br><br>
-      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp" width="190" alt="Mobai Original idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp" width="190" alt="Mobai Cheongsam idle animation"></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <sub>A jade-green jacket and a small brown cap.</sub><br><br>
+      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><b>Download Original</b></a><br>
       <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/mobai/2d/look-directions.png">16 look directions</a>
+    </td>
+    <td align="center">
+      <sub>A floral ivory cheongsam, straw hat, sunglasses and round fan.</sub><br><br>
+      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><b>Download Cheongsam</b></a><br>
+      <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png">Animation sheet</a> ·
+      <a href="assets/readme/qa/mobai-cheongsam/2d/look-directions.png">16 look directions</a>
     </td>
   </tr>
 </table>
@@ -1953,12 +1965,13 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 2 companions　<kbd>Open</kbd></summary>
+<summary><b>Petit Planet</b> · 2 companions · 3 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
 | Yunguo | 2D | `yunguo` | [Download ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
-| Mobai | 2D | `mobai` | [Download ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
+| Mobai | 2D · Original | `mobai` | [Download ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
+| Mobai | 2D · Cheongsam | `mobai-cheongsam` | [Download ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2002,7 +2015,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 63 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 64 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
