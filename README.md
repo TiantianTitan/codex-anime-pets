@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>63 CHARACTERS</code>
-  <code>65 EDITIONS</code>
+  <code>64 CHARACTERS</code>
+  <code>66 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v63.webp" width="100%" alt="Latest editions: Mobai Original, Mobai Cheongsam, and Yanagi">
+  <img src="assets/readme/new-arrivals-stage-v64.webp" width="100%" alt="Latest editions: Mobai Cheongsam, Yanagi, and Mobius">
 </p>
 
 <p align="center">
-  <a href="#character-62-mobai"><kbd>Mobai · Original</kbd></a>
   <a href="#character-62-mobai-cheongsam"><kbd>Mobai · Cheongsam</kbd></a>
   <a href="#character-63-yanagi"><kbd>Yanagi</kbd></a>
+  <a href="#character-64-mobius"><kbd>Mobius</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v63.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 63 characters and 65 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v64.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 64 characters and 66 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,14 +82,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 13</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 14</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 63 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 64 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -459,7 +459,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>64</sub><br>
+      <a href="#character-64-mobius"><img src="assets/readme/idle/mobius.webp" width="155" alt="Mobius idle animation"></a><br>
+      <b>「 Mobius 」</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
       <b>Who&nbsp;joins&nbsp;next?</b><br>
@@ -1890,6 +1894,28 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-64-mobius" name="character-64-mobius"></a>
+<details>
+<summary><b>64 · Mobius</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobius.webp" width="190" alt="Mobius idle animation"></td>
+    <td>
+      <b>Style:</b> 2D anime chibi<br>
+      <b>Signature details:</b> wavy pale-green hair, a black-and-gold crown, mint eyes, and a white-and-black outfit with dark gloves<br>
+      <b>Mood:</b> A knowing smile and a watchful glance.<br><br>
+      <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/qa/mobius/2d/contact-sheet-extended.png">Animation sheet</a> ·
+      <a href="assets/readme/qa/mobius/2d/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -1952,7 +1978,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 12 characters / 13 editions　<kbd>Open</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 13 characters / 14 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -1969,6 +1995,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Rita | 2D | `rita-rossweisse` | [Download ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | Durandal | 2D | `durandal` | [Download ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
 | Yae Sakura | 2D | `yae-sakura` | [Download ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
+| Mobius | 2D | `mobius` | [Download ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2047,7 +2074,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 65 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 66 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 

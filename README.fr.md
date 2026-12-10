@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>63 PERSONNAGES</code>
-  <code>65 ÉDITIONS</code>
+  <code>64 PERSONNAGES</code>
+  <code>66 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v63.fr.webp" width="100%" alt="Dernières éditions : Mobai classique, Mobai en qipao et Yanagi">
+  <img src="assets/readme/new-arrivals-stage-v64.fr.webp" width="100%" alt="Dernières éditions : Mobai en qipao, Yanagi et Mobius">
 </p>
 
 <p align="center">
-  <a href="#character-62-mobai"><kbd>Mobai · Classique</kbd></a>
   <a href="#character-62-mobai-cheongsam"><kbd>Mobai · Qipao</kbd></a>
   <a href="#character-63-yanagi"><kbd>Yanagi</kbd></a>
+  <a href="#character-64-mobius"><kbd>Mobius</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v63.fr.webp" width="100%" alt="Collection complète de six séries, 63 personnages et 65 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v64.fr.webp" width="100%" alt="Collection complète de six séries, 64 personnages et 66 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 13</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 14</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 63 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 64 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -457,7 +457,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>64</sub><br>
+      <a href="#character-64-mobius"><img src="assets/readme/idle/mobius.webp" width="155" alt="Animation d’attente de Mobius"></a><br>
+      <b>「 Mobius 」</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
@@ -1888,6 +1892,28 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-64-mobius" name="character-64-mobius"></a>
+<details>
+<summary><b>64 · Mobius</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobius.webp" width="190" alt="Animation d’attente de Mobius"></td>
+    <td>
+      <b>Style :</b> Chibi anime 2D<br>
+      <b>Détails distinctifs :</b> longs cheveux vert pâle ondulés, couronne noire et dorée, yeux vert d’eau, tenue blanche et noire et longs gants sombres<br>
+      <b>Expression :</b> Un sourire en coin, le regard toujours à l’affût.<br><br>
+      <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/qa/mobius/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/mobius/2d/look-directions.png">16 directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -1950,7 +1976,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 12 personnages / 13 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 13 personnages / 14 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -1967,6 +1993,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Rita | 2D | `rita-rossweisse` | [Télécharger](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | Durandal | 2D | `durandal` | [Télécharger le ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
 | Yae Sakura | 2D | `yae-sakura` | [Télécharger le ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
+| Mobius | 2D | `mobius` | [Télécharger le ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2045,7 +2072,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 65 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 66 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

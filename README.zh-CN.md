@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>63 个角色</code>
-  <code>65 个版本</code>
+  <code>64 个角色</code>
+  <code>66 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v63.zh-CN.webp" width="100%" alt="最新版本展示：莫白原版、莫白旗袍皮肤与柳">
+  <img src="assets/readme/new-arrivals-stage-v64.zh-CN.webp" width="100%" alt="最新版本展示：莫白旗袍皮肤、柳与梅比乌斯">
 </p>
 
 <p align="center">
-  <a href="#character-62-mobai"><kbd>莫白 · 原版</kbd></a>
   <a href="#character-62-mobai-cheongsam"><kbd>莫白 · 旗袍</kbd></a>
   <a href="#character-63-yanagi"><kbd>柳</kbd></a>
+  <a href="#character-64-mobius"><kbd>梅比乌斯</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v63.zh-CN.webp" width="100%" alt="收录六部作品、六十三位角色与六十五个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v64.zh-CN.webp" width="100%" alt="收录六部作品、六十四位角色与六十六个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 12</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 13</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 14</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 2</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 63 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 64 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -457,7 +457,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>64</sub><br>
+      <a href="#character-64-mobius"><img src="assets/readme/idle/mobius.webp" width="155" alt="梅比乌斯的待机动画"></a><br>
+      <b>「 梅&#8288;比&#8288;乌&#8288;斯 」</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
@@ -1888,6 +1892,28 @@
 
 </details>
 
+<a id="character-64-mobius" name="character-64-mobius"></a>
+<details>
+<summary><b>64 · 梅比乌斯</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobius.webp" width="190" alt="梅比乌斯的待机动画"></td>
+    <td>
+      <b>风格：</b>2D 日系 Q 版<br>
+      <b>角色细节：</b>浅绿卷发、黑金冠饰、青绿色眼睛，白黑配金饰的衣装与深色长手套<br>
+      <b>神态：</b>唇边带笑，目光里藏着一点狡黠。<br><br>
+      <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/qa/mobius/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/mobius/2d/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -1950,7 +1976,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩坏3</b> · 12 位角色 / 13 个版本　<kbd>展开</kbd></summary>
+<summary><b>崩坏3</b> · 13 位角色 / 14 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -1967,6 +1993,7 @@
 | 丽塔 | 2D | `rita-rossweisse` | [下载 ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
 | 幽兰黛尔 | 2D | `durandal` | [下载 ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
 | 八重樱 | 2D | `yae-sakura` | [下载 ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
+| 梅比乌斯 | 2D | `mobius` | [下载 ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2045,7 +2072,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 65 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 66 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 
