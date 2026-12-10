@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>62 キャラクター</code>
-  <code>64 エディション</code>
+  <code>63 キャラクター</code>
+  <code>65 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v62b.ja.webp" width="100%" alt="新着エディション：ユンカ、モーバの通常衣装とチャイナ服">
+  <img src="assets/readme/new-arrivals-stage-v63.ja.webp" width="100%" alt="新着エディション：モーバの通常衣装、チャイナ服と柳">
 </p>
 
 <p align="center">
-  <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><kbd>ユンカ</kbd></a>
   <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>モーバ・通常</kbd></a>
   <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><kbd>モーバ・チャイナ服</kbd></a>
+  <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><kbd>柳</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v62b.ja.webp" width="100%" alt="6作品、62キャラクター、64エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v63.ja.webp" width="100%" alt="6作品、63キャラクター、65エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 12</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 13</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 14</kbd></a>
   <a href="#downloads-petit-planet"><kbd>プチプラネット · 2</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 62キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 63キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -266,9 +266,18 @@
       <b>モ&#8288;ー&#8288;バ</b><br>
       <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>62A · 通常</kbd></a> <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><kbd>62B · チャイナ服</kbd></a>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>63</sub><br>
+      <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yanagi.webp" width="155" alt="柳の待機アニメーション"></a><br>
+      <b>柳</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -360,7 +369,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>ゼンレスゾーンゼロ</b> · 13キャラクター　<kbd>開く</kbd></summary>
+<summary><b>ゼンレスゾーンゼロ</b> · 14キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -377,6 +386,7 @@
 | ハルマサ | 2D | `asaba-harumasa` | [ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
 | シーザー | 2D | `caesar-king` | [ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
 | イヴリン | 2D | `evelyn-chevalier` | [ZIP をダウンロード](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
+| 柳 | 2D | `yanagi` | [ZIP をダウンロード](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -430,7 +440,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 64 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 65 バージョンの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

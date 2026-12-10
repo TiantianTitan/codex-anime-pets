@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>62 个角色</code>
-  <code>64 个版本</code>
+  <code>63 个角色</code>
+  <code>65 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v62b.zh-CN.webp" width="100%" alt="最新版本展示：云果、莫白原版与莫白旗袍皮肤">
+  <img src="assets/readme/new-arrivals-stage-v63.zh-CN.webp" width="100%" alt="最新版本展示：莫白原版、莫白旗袍皮肤与柳">
 </p>
 
 <p align="center">
-  <a href="#character-61-yunguo"><kbd>云果</kbd></a>
   <a href="#character-62-mobai"><kbd>莫白 · 原版</kbd></a>
   <a href="#character-62-mobai-cheongsam"><kbd>莫白 · 旗袍</kbd></a>
+  <a href="#character-63-yanagi"><kbd>柳</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62b.zh-CN.webp" width="100%" alt="收录六部作品、六十二位角色与六十四个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v63.zh-CN.webp" width="100%" alt="收录六部作品、六十三位角色与六十五个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 12</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 13</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 14</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 2</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 62 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 63 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -450,11 +450,20 @@
       <b>「 莫白 」</b><br>
       <a href="#character-62-mobai"><kbd>62A · 原版</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · 旗袍</kbd></a>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>63</sub><br>
+      <a href="#character-63-yanagi"><img src="assets/readme/idle/yanagi.webp" width="155" alt="柳的待机动画"></a><br>
+      <b>「 柳 」</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1857,6 +1866,28 @@
 
 </details>
 
+<a id="character-63-yanagi" name="character-63-yanagi"></a>
+<details>
+<summary><b>63 · 柳</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yanagi.webp" width="190" alt="柳的待机动画"></td>
+    <td>
+      <b>风格：</b>2D 日系 Q 版<br>
+      <b>角色细节：</b>粉色长发、黑框眼镜与紫色眼睛，白衬衫、不对称深色短裙和青绿色肩饰<br>
+      <b>神态：</b>微微侧头，目光平静。<br><br>
+      <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/yanagi/2d/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -1941,7 +1972,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>绝区零</b> · 13 位角色　<kbd>展开</kbd></summary>
+<summary><b>绝区零</b> · 14 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -1958,6 +1989,7 @@
 | 浅羽悠真 | 2D | `asaba-harumasa` | [下载 ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
 | 凯撒 | 2D | `caesar-king` | [下载 ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
 | 伊芙琳 | 2D | `evelyn-chevalier` | [下载 ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
+| 柳 | 2D | `yanagi` | [下载 ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2013,7 +2045,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 64 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 65 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

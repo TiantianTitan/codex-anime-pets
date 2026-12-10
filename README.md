@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>62 CHARACTERS</code>
-  <code>64 EDITIONS</code>
+  <code>63 CHARACTERS</code>
+  <code>65 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v62b.webp" width="100%" alt="Latest editions: Yunguo, Mobai Original, and Mobai Cheongsam">
+  <img src="assets/readme/new-arrivals-stage-v63.webp" width="100%" alt="Latest editions: Mobai Original, Mobai Cheongsam, and Yanagi">
 </p>
 
 <p align="center">
-  <a href="#character-61-yunguo"><kbd>Yunguo</kbd></a>
   <a href="#character-62-mobai"><kbd>Mobai · Original</kbd></a>
   <a href="#character-62-mobai-cheongsam"><kbd>Mobai · Cheongsam</kbd></a>
+  <a href="#character-63-yanagi"><kbd>Yanagi</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v62b.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 62 characters and 64 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v63.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 63 characters and 65 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -83,13 +83,13 @@
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 12</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 13</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 14</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 62 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 63 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -452,11 +452,20 @@
       <b>「 Mobai 」</b><br>
       <a href="#character-62-mobai"><kbd>62A · Original</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · Cheongsam</kbd></a>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>63</sub><br>
+      <a href="#character-63-yanagi"><img src="assets/readme/idle/yanagi.webp" width="155" alt="Yanagi idle animation"></a><br>
+      <b>「 Yanagi 」</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
       <b>Who&nbsp;joins&nbsp;next?</b><br>
       <sub>Bring a reference and hatch a companion</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1859,6 +1868,28 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-63-yanagi" name="character-63-yanagi"></a>
+<details>
+<summary><b>63 · Yanagi</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yanagi.webp" width="190" alt="Yanagi idle animation"></td>
+    <td>
+      <b>Style:</b> 2D anime chibi<br>
+      <b>Signature details:</b> long pink hair, black glasses, violet eyes, a white blouse and dark asymmetric skirt, with teal Section 6 details<br>
+      <b>Mood:</b> A quiet smile and an attentive glance.<br><br>
+      <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png">Animation sheet</a> ·
+      <a href="assets/readme/qa/yanagi/2d/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -1943,7 +1974,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 13 companions　<kbd>Open</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 14 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -1960,6 +1991,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Harumasa | 2D | `asaba-harumasa` | [Download ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
 | Caesar | 2D | `caesar-king` | [Download ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
 | Evelyn | 2D | `evelyn-chevalier` | [Download ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
+| Yanagi | 2D | `yanagi` | [Download ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2015,7 +2047,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 64 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 65 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
