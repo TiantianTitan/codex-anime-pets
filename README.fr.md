@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>64 PERSONNAGES</code>
-  <code>66 ÉDITIONS</code>
+  <code>65 PERSONNAGES</code>
+  <code>67 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v64.fr.webp" width="100%" alt="Dernières éditions : Mobai en qipao, Yanagi et Mobius">
+  <img src="assets/readme/new-arrivals-stage-v65.fr.webp" width="100%" alt="Dernières éditions : Yanagi, Mobius et Hugo Vlad">
 </p>
 
 <p align="center">
-  <a href="#character-62-mobai-cheongsam"><kbd>Mobai · Qipao</kbd></a>
   <a href="#character-63-yanagi"><kbd>Yanagi</kbd></a>
   <a href="#character-64-mobius"><kbd>Mobius</kbd></a>
+  <a href="#character-65-hugo-vlad"><kbd>Hugo Vlad</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v64.fr.webp" width="100%" alt="Collection complète de six séries, 64 personnages et 66 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v65.fr.webp" width="100%" alt="Collection complète de six séries, 65 personnages et 67 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 13</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 14</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 64 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 65 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -462,12 +462,16 @@
       <a href="#character-64-mobius"><img src="assets/readme/idle/mobius.webp" width="155" alt="Animation d’attente de Mobius"></a><br>
       <b>「 Mobius 」</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>65</sub><br>
+      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp" width="155" alt="Animation d’attente de Hugo Vlad"></a><br>
+      <b>「 Hugo&nbsp;Vlad 」</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
       <sub>Apportez une référence et faites éclore un compagnon</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1914,6 +1918,28 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-65-hugo-vlad" name="character-65-hugo-vlad"></a>
+<details>
+<summary><b>65 · Hugo Vlad</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp" width="190" alt="Animation d’attente de Hugo Vlad"></td>
+    <td>
+      <b>Style :</b> Chibi anime 2D<br>
+      <b>Détails distinctifs :</b> cheveux blonds attachés, yeux vairons, redingote indigo, cravate claire et broches en forme de soleil et de lune<br>
+      <b>Expression :</b> Un léger sourire en coin, même au repos.<br><br>
+      <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/qa/hugo-vlad/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/hugo-vlad/2d/look-directions.png">16 directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -1999,7 +2025,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 14 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 15 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2017,6 +2043,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Caesar | 2D | `caesar-king` | [Télécharger](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
 | Evelyn | 2D | `evelyn-chevalier` | [Télécharger le ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 | Yanagi | 2D | `yanagi` | [Télécharger le ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
+| Hugo Vlad | 2D | `hugo-vlad` | [Télécharger le ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2072,7 +2099,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 66 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 67 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
