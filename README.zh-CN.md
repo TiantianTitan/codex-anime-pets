@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>65 个角色</code>
-  <code>67 个版本</code>
+  <code>66 个角色</code>
+  <code>68 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v65.zh-CN.webp" width="100%" alt="最新版本展示：柳、梅比乌斯与雨果">
+  <img src="assets/readme/new-arrivals-stage-v66.zh-CN.webp" width="100%" alt="最新版本展示：梅比乌斯、雨果与月下">
 </p>
 
 <p align="center">
-  <a href="#character-63-yanagi"><kbd>柳</kbd></a>
   <a href="#character-64-mobius"><kbd>梅比乌斯</kbd></a>
   <a href="#character-65-hugo-vlad"><kbd>雨果</kbd></a>
+  <a href="#character-66-lunar-vow-crimson-love"><kbd>月下</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v65.zh-CN.webp" width="100%" alt="收录六部作品、六十五位角色与六十七个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v66.zh-CN.webp" width="100%" alt="收录六部作品、六十六位角色与六十八个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 13</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 14</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 15</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 2</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 65 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 66 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -467,11 +467,20 @@
       <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp" width="155" alt="雨果的待机动画"></a><br>
       <b>「 雨果 」</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>66</sub><br>
+      <a href="#character-66-lunar-vow-crimson-love"><img src="assets/readme/idle/lunar-vow-crimson-love.webp" width="155" alt="月下的待机动画"></a><br>
+      <b>「 月下 」</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1940,6 +1949,28 @@
 
 </details>
 
+<a id="character-66-lunar-vow-crimson-love" name="character-66-lunar-vow-crimson-love"></a>
+<details>
+<summary><b>66 · 月下</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/lunar-vow-crimson-love.webp" width="190" alt="月下的待机动画"></td>
+    <td>
+      <b>风格：</b>2D 日系 Q 版 · 月下誓约·予爱以心<br>
+      <b>角色细节：</b>银白长发、红瞳、黑红裙摆，胸前别着一朵红玫瑰<br>
+      <b>神态：</b>嘴角微扬，目光坦然。<br><br>
+      <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/qa/lunar-vow-crimson-love/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/lunar-vow-crimson-love/2d/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2002,7 +2033,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩坏3</b> · 13 位角色 / 14 个版本　<kbd>展开</kbd></summary>
+<summary><b>崩坏3</b> · 14 位角色 / 15 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2020,6 +2051,7 @@
 | 幽兰黛尔 | 2D | `durandal` | [下载 ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
 | 八重樱 | 2D | `yae-sakura` | [下载 ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 | 梅比乌斯 | 2D | `mobius` | [下载 ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
+| 月下 | 2D | `lunar-vow-crimson-love` | [下载 ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2099,7 +2131,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 67 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 68 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

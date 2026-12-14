@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>65 PERSONNAGES</code>
-  <code>67 ÉDITIONS</code>
+  <code>66 PERSONNAGES</code>
+  <code>68 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v65.fr.webp" width="100%" alt="Dernières éditions : Yanagi, Mobius et Hugo Vlad">
+  <img src="assets/readme/new-arrivals-stage-v66.fr.webp" width="100%" alt="Dernières éditions : Mobius, Hugo Vlad et Luna">
 </p>
 
 <p align="center">
-  <a href="#character-63-yanagi"><kbd>Yanagi</kbd></a>
   <a href="#character-64-mobius"><kbd>Mobius</kbd></a>
   <a href="#character-65-hugo-vlad"><kbd>Hugo Vlad</kbd></a>
+  <a href="#character-66-lunar-vow-crimson-love"><kbd>Luna</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v65.fr.webp" width="100%" alt="Collection complète de six séries, 65 personnages et 67 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v66.fr.webp" width="100%" alt="Collection complète de six séries, 66 personnages et 68 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 13</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 14</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 65 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 66 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -467,11 +467,20 @@
       <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp" width="155" alt="Animation d’attente de Hugo Vlad"></a><br>
       <b>「 Hugo&nbsp;Vlad 」</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>66</sub><br>
+      <a href="#character-66-lunar-vow-crimson-love"><img src="assets/readme/idle/lunar-vow-crimson-love.webp" width="155" alt="Animation d’attente de Luna"></a><br>
+      <b>「 Luna 」</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
       <sub>Apportez une référence et faites éclore un compagnon</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -1940,6 +1949,28 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-66-lunar-vow-crimson-love" name="character-66-lunar-vow-crimson-love"></a>
+<details>
+<summary><b>66 · Luna</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/lunar-vow-crimson-love.webp" width="190" alt="Animation d’attente de Luna"></td>
+    <td>
+      <b>Style :</b> Chibi anime 2D<br>
+      <b>Détails distinctifs :</b> de longs cheveux argentés, des yeux rubis et une rose rouge sur sa robe noire aux pans écarlates<br>
+      <b>Expression :</b> Un sourire discret et un regard franc.<br><br>
+      <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/qa/lunar-vow-crimson-love/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/lunar-vow-crimson-love/2d/look-directions.png">16 directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2002,7 +2033,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 13 personnages / 14 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 14 personnages / 15 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2020,6 +2051,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Durandal | 2D | `durandal` | [Télécharger le ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
 | Yae Sakura | 2D | `yae-sakura` | [Télécharger le ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 | Mobius | 2D | `mobius` | [Télécharger le ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
+| Luna | 2D | `lunar-vow-crimson-love` | [Télécharger le ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2099,7 +2131,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 67 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 68 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
