@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>66 个角色</code>
-  <code>68 个版本</code>
+  <code>67 个角色</code>
+  <code>69 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v66.zh-CN.webp" width="100%" alt="最新版本展示：梅比乌斯、雨果与月下">
+  <img src="assets/readme/new-arrivals-stage-v67.zh-CN.webp" width="100%" alt="最新版本展示：雨果、月下与绵朵莉">
 </p>
 
 <p align="center">
-  <a href="#character-64-mobius"><kbd>梅比乌斯</kbd></a>
   <a href="#character-65-hugo-vlad"><kbd>雨果</kbd></a>
   <a href="#character-66-lunar-vow-crimson-love"><kbd>月下</kbd></a>
+  <a href="#character-67-medowlyn"><kbd>绵朵莉</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v66.zh-CN.webp" width="100%" alt="收录六部作品、六十六位角色与六十八个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v67.zh-CN.webp" width="100%" alt="收录六部作品、六十七位角色与六十九个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,12 +82,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 14</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>星布谷地 · 2</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>星布谷地 · 3</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 66 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 67 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -474,7 +474,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>67</sub><br>
+      <a href="#character-67-medowlyn"><img src="assets/readme/idle/medowlyn.webp" width="155" alt="绵朵莉的待机动画"></a><br>
+      <b>「 绵朵莉 」</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
@@ -1971,6 +1975,27 @@
 
 </details>
 
+<a id="character-67-medowlyn" name="character-67-medowlyn"></a>
+<details>
+<summary><b>67 · 绵朵莉</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/medowlyn.webp" width="190" alt="绵朵莉的待机动画"></td>
+    <td>
+      <b>2D 绘本风 · 星布谷地</b><br>
+      绵朵莉是个做毛绒玩偶的小羊。她戴着蓝格蝴蝶结，挎着针线包，两只袜子还穿成了不同颜色。<br><br>
+      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/medowlyn/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/medowlyn/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2081,13 +2106,14 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>星布谷地</b> · 2 位角色 · 3 个版本　<kbd>展开</kbd></summary>
+<summary><b>星布谷地</b> · 3 位角色 · 4 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
 | 云果 | 2D | `yunguo` | [下载 ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
 | 莫白 | 2D · 原版 | `mobai` | [下载 ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
 | 莫白 | 2D · 旗袍 | `mobai-cheongsam` | [下载 ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
+| 绵朵莉 | 2D | `medowlyn` | [下载 ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2131,7 +2157,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 68 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 69 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>66 PERSONNAGES</code>
-  <code>68 ÉDITIONS</code>
+  <code>67 PERSONNAGES</code>
+  <code>69 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v66.fr.webp" width="100%" alt="Dernières éditions : Mobius, Hugo Vlad et Luna">
+  <img src="assets/readme/new-arrivals-stage-v67.fr.webp" width="100%" alt="Dernières éditions : Hugo Vlad, Luna et Medowlyn">
 </p>
 
 <p align="center">
-  <a href="#character-64-mobius"><kbd>Mobius</kbd></a>
   <a href="#character-65-hugo-vlad"><kbd>Hugo Vlad</kbd></a>
   <a href="#character-66-lunar-vow-crimson-love"><kbd>Luna</kbd></a>
+  <a href="#character-67-medowlyn"><kbd>Medowlyn</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v66.fr.webp" width="100%" alt="Collection complète de six séries, 66 personnages et 68 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v67.fr.webp" width="100%" alt="Collection complète de six séries, 67 personnages et 69 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,12 +82,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 14</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>Petit Planet · 3</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 66 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 67 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -474,7 +474,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>67</sub><br>
+      <a href="#character-67-medowlyn"><img src="assets/readme/idle/medowlyn.webp" width="155" alt="Animation d’attente de Medowlyn"></a><br>
+      <b>Medowlyn</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
@@ -1971,6 +1975,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-67-medowlyn" name="character-67-medowlyn"></a>
+<details>
+<summary><b>67 · Medowlyn</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/medowlyn.webp" width="190" alt="Animation d’attente de Medowlyn"></td>
+    <td>
+      <b>Illustration 2D · Petit Planet</b><br>
+      Medowlyn confectionne des peluches. On la reconnaît à son nœud vichy bleu, sa pochette de couture et ses chaussettes dépareillées.<br><br>
+      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/medowlyn/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/medowlyn/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2081,13 +2106,14 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 2 compagnons · 3 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Petit Planet</b> · 3 compagnons · 4 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
 | Yunguo | 2D | `yunguo` | [Télécharger le ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
 | Mobai | 2D · Classique | `mobai` | [Télécharger le ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
 | Mobai | 2D · Qipao | `mobai-cheongsam` | [Télécharger le ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
+| Medowlyn | 2D | `medowlyn` | [Télécharger le ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2131,7 +2157,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 68 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 69 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

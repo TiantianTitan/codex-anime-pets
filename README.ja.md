@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>66 キャラクター</code>
-  <code>68 エディション</code>
+  <code>67 キャラクター</code>
+  <code>69 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v66.ja.webp" width="100%" alt="新着エディション：メビウス、ヒューゴ、月下">
+  <img src="assets/readme/new-arrivals-stage-v67.ja.webp" width="100%" alt="新着エディション：ヒューゴ、月下、メードリン">
 </p>
 
 <p align="center">
-  <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><kbd>メビウス</kbd></a>
   <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><kbd>ヒューゴ</kbd></a>
   <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><kbd>月下</kbd></a>
+  <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><kbd>メードリン</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v66.ja.webp" width="100%" alt="6作品、66キャラクター、68エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v67.ja.webp" width="100%" alt="6作品、67キャラクター、69エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,12 +82,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 14</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>プチプラネット · 2</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>プチプラネット · 3</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 66キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 67キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -290,7 +290,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>67</sub><br>
+      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><img src="assets/readme/idle/medowlyn.webp" width="155" alt="メードリンの待機アニメーション"></a><br>
+      <b>メ&#8288;ー&#8288;ド&#8288;リ&#8288;ン</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
     </td>
@@ -412,13 +416,14 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>プチプラネット</b> · 2キャラクター · 3エディション　<kbd>開く</kbd></summary>
+<summary><b>プチプラネット</b> · 3キャラクター · 4エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
 | ユンカ | 2D | `yunguo` | [ZIP をダウンロード](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
 | モーバ | 2D・通常 | `mobai` | [ZIP をダウンロード](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
 | モーバ | 2D・チャイナ服 | `mobai-cheongsam` | [ZIP をダウンロード](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
+| メードリン | 2D | `medowlyn` | [ZIP をダウンロード](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -460,7 +465,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 68 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 69 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

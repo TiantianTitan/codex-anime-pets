@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>66 CHARACTERS</code>
-  <code>68 EDITIONS</code>
+  <code>67 CHARACTERS</code>
+  <code>69 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v66.webp" width="100%" alt="Latest editions: Mobius, Hugo Vlad, and Luna">
+  <img src="assets/readme/new-arrivals-stage-v67.webp" width="100%" alt="Latest editions: Hugo Vlad, Luna, and Medowlyn">
 </p>
 
 <p align="center">
-  <a href="#character-64-mobius"><kbd>Mobius</kbd></a>
   <a href="#character-65-hugo-vlad"><kbd>Hugo Vlad</kbd></a>
   <a href="#character-66-lunar-vow-crimson-love"><kbd>Luna</kbd></a>
+  <a href="#character-67-medowlyn"><kbd>Medowlyn</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v66.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 66 characters and 68 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v67.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 67 characters and 69 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -84,12 +84,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 14</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>Petit Planet · 2</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>Petit Planet · 3</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 66 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 67 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -476,7 +476,11 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>67</sub><br>
+      <a href="#character-67-medowlyn"><img src="assets/readme/idle/medowlyn.webp" width="155" alt="Medowlyn idle animation"></a><br>
+      <b>Medowlyn</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
       <b>Who&nbsp;joins&nbsp;next?</b><br>
@@ -1973,6 +1977,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-67-medowlyn" name="character-67-medowlyn"></a>
+<details>
+<summary><b>67 · Medowlyn</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/medowlyn.webp" width="190" alt="Medowlyn idle animation"></td>
+    <td>
+      <b>2D storybook · Petit Planet</b><br>
+      Medowlyn designs plush toys. Look for her blue gingham bow, buttoned sewing pouch, and mismatched socks.<br><br>
+      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/medowlyn/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/medowlyn/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2083,13 +2108,14 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 2 companions · 3 editions　<kbd>Open</kbd></summary>
+<summary><b>Petit Planet</b> · 3 companions · 4 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
 | Yunguo | 2D | `yunguo` | [Download ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
 | Mobai | 2D · Original | `mobai` | [Download ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
 | Mobai | 2D · Cheongsam | `mobai-cheongsam` | [Download ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
+| Medowlyn | 2D | `medowlyn` | [Download ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2133,7 +2159,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 68 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 69 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
