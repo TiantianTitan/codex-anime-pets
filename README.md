@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>71 CHARACTERS</code>
-  <code>73 EDITIONS</code>
+  <code>72 CHARACTERS</code>
+  <code>74 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v71.webp" width="100%" alt="Latest editions: Glenn, Pardofelis, and Stelle">
+  <img src="assets/readme/new-arrivals-stage-v72.webp" width="100%" alt="Latest editions: Pardofelis, Stelle, and Navia">
 </p>
 
 <p align="center">
-  <a href="#character-69-glenn"><kbd>Glenn</kbd></a>
   <a href="#character-70-pardofelis"><kbd>Pardofelis</kbd></a>
   <a href="#character-71-stelle"><kbd>Stelle</kbd></a>
+  <a href="#character-72-navia"><kbd>Navia</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v71.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 71 characters and 73 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v72.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 72 characters and 74 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,7 +80,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 18</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
@@ -89,7 +89,7 @@
 </p>
 
 <details>
-<summary><b>Full roster · 71 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 72 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -503,13 +503,19 @@
       <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="Stelle idle animation"></a><br>
       <b>Stelle</b><br>
     </td>
-    <td align="center" valign="middle" width="33%">
-      <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
-      <b>Who&nbsp;joins&nbsp;next?</b><br>
-      <sub>Bring a reference and hatch a companion</sub>
+    <td align="center" valign="top" width="33%">
+      <sub>72</sub><br>
+      <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp" width="155" alt="Navia idle animation"></a><br>
+      <b>Navia</b><br>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
+  <b>Who&nbsp;joins&nbsp;next?</b><br>
+  <sub>Bring a reference and hatch a companion</sub>
+</p>
 
 </details>
 
@@ -2103,6 +2109,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-72-navia" name="character-72-navia"></a>
+<details>
+<summary><b>72 · Navia</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/navia.webp" width="190" alt="Navia idle animation"></td>
+    <td>
+      <b>2D anime sticker · Genshin Impact</b><br>
+      A blue rose sits on Navia’s wide-brimmed hat. Her blonde curls and black-and-gold skirt swing with each stride.<br><br>
+      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/navia/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/navia/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2115,7 +2142,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 17 companions　<kbd>Open</kbd></summary>
+<summary><b>Genshin Impact</b> · 18 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2136,6 +2163,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Diluc | 2D | `diluc` | [Download ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
 | Arlecchino | 2D | `arlecchino` | [Download ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | Nahida | 2D | `nahida` | [Download ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
+| Navia | 2D | `navia` | [Download ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2268,7 +2296,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 73 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 74 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 

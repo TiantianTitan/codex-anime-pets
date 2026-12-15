@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>71 个角色</code>
-  <code>73 个版本</code>
+  <code>72 个角色</code>
+  <code>74 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v71.zh-CN.webp" width="100%" alt="最新版本展示：格连、帕朵菲莉丝与星">
+  <img src="assets/readme/new-arrivals-stage-v72.zh-CN.webp" width="100%" alt="最新加入：帕朵菲莉丝、星与娜维娅">
 </p>
 
 <p align="center">
-  <a href="#character-69-glenn"><kbd>格连</kbd></a>
   <a href="#character-70-pardofelis"><kbd>帕朵菲莉丝</kbd></a>
   <a href="#character-71-stelle"><kbd>星</kbd></a>
+  <a href="#character-72-navia"><kbd>娜维娅</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v71.zh-CN.webp" width="100%" alt="收录六部作品、七十一位角色与七十三个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v72.zh-CN.webp" width="100%" alt="收录六部作品、七十二位角色与七十四个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>原神 · 18</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 15</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>完整收藏 · 71 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 72 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -501,13 +501,19 @@
       <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="星的待机动画"></a><br>
       <b>星</b><br>
     </td>
-    <td align="center" valign="middle" width="33%">
-      <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
-      <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
-      <sub>带来参考图，孵化新的伙伴</sub>
+    <td align="center" valign="top" width="33%">
+      <sub>72</sub><br>
+      <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp" width="155" alt="娜维娅的待机动画"></a><br>
+      <b>娜维娅</b><br>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
+  <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
+  <sub>带来参考图，孵化新的伙伴</sub>
+</p>
 
 </details>
 
@@ -2101,6 +2107,27 @@
 
 </details>
 
+<a id="character-72-navia" name="character-72-navia"></a>
+<details>
+<summary><b>72 · 娜维娅</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/navia.webp" width="190" alt="娜维娅的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 原神</b><br>
+      宽檐礼帽上别着一朵蓝玫瑰。娜维娅跑起来时，金色卷发和黑金裙摆会随着步子甩开。<br><br>
+      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/navia/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/navia/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2113,7 +2140,7 @@
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>原神</b> · 17 位角色　<kbd>展开</kbd></summary>
+<summary><b>原神</b> · 18 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2134,6 +2161,7 @@
 | 迪卢克 | 2D | `diluc` | [下载 ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
 | 阿蕾奇诺 | 2D | `arlecchino` | [下载 ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | 纳西妲 | 2D | `nahida` | [下载 ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
+| 娜维娅 | 2D | `navia` | [下载 ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2266,7 +2294,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 73 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 74 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

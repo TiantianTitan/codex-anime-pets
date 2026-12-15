@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>71 PERSONNAGES</code>
-  <code>73 ÉDITIONS</code>
+  <code>72 PERSONNAGES</code>
+  <code>74 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v71.fr.webp" width="100%" alt="Dernières éditions : Glenn, Pardofelis et Stelle">
+  <img src="assets/readme/new-arrivals-stage-v72.fr.webp" width="100%" alt="Dernières éditions : Pardofelis, Stelle et Navia">
 </p>
 
 <p align="center">
-  <a href="#character-69-glenn"><kbd>Glenn</kbd></a>
   <a href="#character-70-pardofelis"><kbd>Pardofelis</kbd></a>
   <a href="#character-71-stelle"><kbd>Stelle</kbd></a>
+  <a href="#character-72-navia"><kbd>Navia</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v71.fr.webp" width="100%" alt="Collection complète de six séries, 71 personnages et 73 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v72.fr.webp" width="100%" alt="Collection complète de six séries, 72 personnages et 74 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 18</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>Collection complète · 71 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 72 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -501,13 +501,19 @@
       <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="Animation d’attente de Stelle"></a><br>
       <b>Stelle</b><br>
     </td>
-    <td align="center" valign="middle" width="33%">
-      <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
-      <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
-      <sub>Apportez une référence et faites éclore un compagnon</sub>
+    <td align="center" valign="top" width="33%">
+      <sub>72</sub><br>
+      <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp" width="155" alt="Animation d’attente de Navia"></a><br>
+      <b>Navia</b><br>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
+  <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
+  <sub>Apportez une référence et faites éclore un compagnon</sub>
+</p>
 
  </details>
 
@@ -2101,6 +2107,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-72-navia" name="character-72-navia"></a>
+<details>
+<summary><b>72 · Navia</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/navia.webp" width="190" alt="Animation d’attente de Navia"></td>
+    <td>
+      <b>Illustration 2D · Genshin Impact</b><br>
+      Une rose bleue orne le grand chapeau de Navia. Ses boucles blondes et sa jupe noire et or se balancent à chaque foulée.<br><br>
+      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/navia/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/navia/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2113,7 +2140,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 17 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Genshin Impact</b> · 18 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2134,6 +2161,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Diluc | 2D | `diluc` | [Télécharger](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
 | Arlecchino | 2D | `arlecchino` | [Télécharger le ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | Nahida | 2D | `nahida` | [Télécharger le ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
+| Navia | 2D | `navia` | [Télécharger le ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2266,7 +2294,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 73 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 74 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

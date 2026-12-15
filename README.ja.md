@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>71 キャラクター</code>
-  <code>73 エディション</code>
+  <code>72 キャラクター</code>
+  <code>74 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v71.ja.webp" width="100%" alt="新着エディション：グレン、パルドフェリス、星">
+  <img src="assets/readme/new-arrivals-stage-v72.ja.webp" width="100%" alt="新着エディション：パルドフェリス、星、ナヴィア">
 </p>
 
 <p align="center">
-  <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><kbd>グレン</kbd></a>
   <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><kbd>パルドフェリス</kbd></a>
   <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><kbd>星</kbd></a>
+  <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><kbd>ナヴィア</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v71.ja.webp" width="100%" alt="6作品、71キャラクター、73エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v72.ja.webp" width="100%" alt="6作品、72キャラクター、74エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>原神 · 18</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 15</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>全コレクション · 71キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 72キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -317,11 +317,19 @@
       <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><img src="assets/readme/idle/stelle.webp" width="155" alt="開拓者・星の待機アニメーション"></a><br>
       <b>星</b><br>
     </td>
-    <td align="center" valign="middle" width="33%">
-      <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
+    <td align="center" valign="top" width="33%">
+      <sub>72</sub><br>
+      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><img src="assets/readme/idle/navia.webp" width="155" alt="ナヴィアの待機アニメーション"></a><br>
+      <b>ナヴィア</b><br>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br>
+  <b>次は誰？</b><br>
+  <sub>参考画像から、新しい仲間を孵化させよう</sub>
+</p>
 
 </details>
 
@@ -339,7 +347,7 @@
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>原神</b> · 17キャラクター　<kbd>開く</kbd></summary>
+<summary><b>原神</b> · 18キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -360,6 +368,7 @@
 | ディルック | 2D | `diluc` | [ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
 | アルレッキーノ | 2D | `arlecchino` | [ZIP をダウンロード](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | ナヒーダ | 2D | `nahida` | [ZIP をダウンロード](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
+| ナヴィア | 2D | `navia` | [ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -490,7 +499,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 73 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 74 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 
