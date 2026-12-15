@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>68 キャラクター</code>
-  <code>70 エディション</code>
+  <code>70 キャラクター</code>
+  <code>72 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v68.ja.webp" width="100%" alt="新着エディション：月下、メードリン、エササーニ">
+  <img src="assets/readme/new-arrivals-stage-v70.ja.webp" width="100%" alt="新着エディション：エササーニ、グレン、パルドフェリス">
 </p>
 
 <p align="center">
-  <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><kbd>月下</kbd></a>
-  <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><kbd>メードリン</kbd></a>
   <a href="tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip"><kbd>エササーニ</kbd></a>
+  <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><kbd>グレン</kbd></a>
+  <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><kbd>パルドフェリス</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v68.ja.webp" width="100%" alt="6作品、68キャラクター、70エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v70.ja.webp" width="100%" alt="6作品、70キャラクター、72エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 14</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>プチプラネット · 4</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>プチプラネット · 5</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 68キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 70キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -300,9 +300,22 @@
       <a href="tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip"><img src="assets/readme/idle/esassani.webp" width="155" alt="エササーニの待機アニメーション"></a><br>
       <b>エ&#8288;サ&#8288;サ&#8288;ー&#8288;ニ</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>69</sub><br>
+      <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><img src="assets/readme/idle/glenn.webp" width="155" alt="グレンの待機アニメーション"></a><br>
+      <b>グレン</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>70</sub><br>
+      <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="パルドフェリスの待機アニメーション"></a><br>
+      <b>パルド</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="次のキャラクター"></a><br><b>次は誰？</b><br><sub>参考画像から、新しい仲間を孵化させよう</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -372,7 +385,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩壊3rd</b> · 14キャラクター / 15エディション　<kbd>開く</kbd></summary>
+<summary><b>崩壊3rd</b> · 15キャラクター / 16エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -391,6 +404,7 @@
 | 八重桜 | 2D | `yae-sakura` | [ZIP をダウンロード](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 | メビウス | 2D | `mobius` | [ZIP をダウンロード](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 | 月下 | 2D | `lunar-vow-crimson-love` | [ZIP をダウンロード](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
+| パルドフェリス | 2D | `pardofelis` | [ZIP をダウンロード](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -420,7 +434,7 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>プチプラネット</b> · 4キャラクター · 5エディション　<kbd>開く</kbd></summary>
+<summary><b>プチプラネット</b> · 5キャラクター · 6エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -429,6 +443,7 @@
 | モーバ | 2D・チャイナ服 | `mobai-cheongsam` | [ZIP をダウンロード](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
 | メードリン | 2D | `medowlyn` | [ZIP をダウンロード](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 | エササーニ | 2D | `esassani` | [ZIP をダウンロード](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
+| グレン | 2D | `glenn` | [ZIP をダウンロード](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -470,7 +485,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 70 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 72 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

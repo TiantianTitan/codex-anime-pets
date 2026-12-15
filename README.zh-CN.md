@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>68 个角色</code>
-  <code>70 个版本</code>
+  <code>70 个角色</code>
+  <code>72 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v68.zh-CN.webp" width="100%" alt="最新版本展示：月下、绵朵莉与艾莎莎尼">
+  <img src="assets/readme/new-arrivals-stage-v70.zh-CN.webp" width="100%" alt="最新版本展示：艾莎莎尼、格连与帕朵菲莉丝">
 </p>
 
 <p align="center">
-  <a href="#character-66-lunar-vow-crimson-love"><kbd>月下</kbd></a>
-  <a href="#character-67-medowlyn"><kbd>绵朵莉</kbd></a>
   <a href="#character-68-esassani"><kbd>艾莎莎尼</kbd></a>
+  <a href="#character-69-glenn"><kbd>格连</kbd></a>
+  <a href="#character-70-pardofelis"><kbd>帕朵菲莉丝</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v68.zh-CN.webp" width="100%" alt="收录六部作品、六十八位角色与七十个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v70.zh-CN.webp" width="100%" alt="收录六部作品、七十位角色与七十二个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 14</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>星布谷地 · 4</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>星布谷地 · 5</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 68 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 70 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -484,11 +484,24 @@
       <a href="#character-68-esassani"><img src="assets/readme/idle/esassani.webp" width="155" alt="艾莎莎尼的待机动画"></a><br>
       <b>艾莎莎尼</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>69</sub><br>
+      <a href="#character-69-glenn"><img src="assets/readme/idle/glenn.webp" width="155" alt="格连的待机动画"></a><br>
+      <b>格连</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>70</sub><br>
+      <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="帕朵菲莉丝的待机动画"></a><br>
+      <b>帕朵菲莉丝</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2021,6 +2034,48 @@
 
 </details>
 
+<a id="character-69-glenn" name="character-69-glenn"></a>
+<details>
+<summary><b>69 · 格连</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/glenn.webp" width="190" alt="格连的待机动画"></td>
+    <td>
+      <b>2D 绘本风 · 星布谷地</b><br>
+      格连是星球上的松鼠店长。他戴着插羽毛的棕帽，蓬松的大尾巴上有三颗奶油色星星。<br><br>
+      <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/glenn/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/glenn/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-70-pardofelis" name="character-70-pardofelis"></a>
+<details>
+<summary><b>70 · 帕朵菲莉丝</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/pardofelis.webp" width="190" alt="帕朵菲莉丝的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏3</b><br>
+      猫耳、紫色腰饰和浅紫色的尾尖，一眼就能认出帕朵菲莉丝。仔细看，她的两只眼睛颜色也不一样。<br><br>
+      <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/pardofelis/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/pardofelis/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2083,7 +2138,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩坏3</b> · 14 位角色 / 15 个版本　<kbd>展开</kbd></summary>
+<summary><b>崩坏3</b> · 15 位角色 / 16 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2102,6 +2157,7 @@
 | 八重樱 | 2D | `yae-sakura` | [下载 ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 | 梅比乌斯 | 2D | `mobius` | [下载 ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 | 月下 | 2D | `lunar-vow-crimson-love` | [下载 ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
+| 帕朵菲莉丝 | 2D | `pardofelis` | [下载 ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2131,7 +2187,7 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>星布谷地</b> · 4 位角色 · 5 个版本　<kbd>展开</kbd></summary>
+<summary><b>星布谷地</b> · 5 位角色 · 6 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2140,6 +2196,7 @@
 | 莫白 | 2D · 旗袍 | `mobai-cheongsam` | [下载 ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
 | 绵朵莉 | 2D | `medowlyn` | [下载 ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 | 艾莎莎尼 | 2D | `esassani` | [下载 ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
+| 格连 | 2D | `glenn` | [下载 ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2183,7 +2240,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 70 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 72 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

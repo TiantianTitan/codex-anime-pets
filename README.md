@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>68 CHARACTERS</code>
-  <code>70 EDITIONS</code>
+  <code>70 CHARACTERS</code>
+  <code>72 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v68.webp" width="100%" alt="Latest editions: Luna, Medowlyn, and Esassani">
+  <img src="assets/readme/new-arrivals-stage-v70.webp" width="100%" alt="Latest editions: Esassani, Glenn, and Pardofelis">
 </p>
 
 <p align="center">
-  <a href="#character-66-lunar-vow-crimson-love"><kbd>Luna</kbd></a>
-  <a href="#character-67-medowlyn"><kbd>Medowlyn</kbd></a>
   <a href="#character-68-esassani"><kbd>Esassani</kbd></a>
+  <a href="#character-69-glenn"><kbd>Glenn</kbd></a>
+  <a href="#character-70-pardofelis"><kbd>Pardofelis</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v68.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 68 characters and 70 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v70.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 70 characters and 72 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,14 +82,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 14</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>Petit Planet · 4</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>Petit Planet · 5</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 68 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 70 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -486,11 +486,24 @@
       <a href="#character-68-esassani"><img src="assets/readme/idle/esassani.webp" width="155" alt="Esassani idle animation"></a><br>
       <b>Esassani</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>69</sub><br>
+      <a href="#character-69-glenn"><img src="assets/readme/idle/glenn.webp" width="155" alt="Glenn idle animation"></a><br>
+      <b>Glenn</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>70</sub><br>
+      <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="Pardofelis idle animation"></a><br>
+      <b>Pardofelis</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
       <b>Who&nbsp;joins&nbsp;next?</b><br>
       <sub>Bring a reference and hatch a companion</sub>
     </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2023,6 +2036,48 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-69-glenn" name="character-69-glenn"></a>
+<details>
+<summary><b>69 · Glenn</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/glenn.webp" width="190" alt="Glenn idle animation"></td>
+    <td>
+      <b>2D storybook · Petit Planet</b><br>
+      Glenn runs the neighborhood shop. You’ll spot him by the feather in his cap and the cream stars on his bushy tail.<br><br>
+      <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/glenn/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/glenn/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-70-pardofelis" name="character-70-pardofelis"></a>
+<details>
+<summary><b>70 · Pardofelis</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/pardofelis.webp" width="190" alt="Pardofelis idle animation"></td>
+    <td>
+      <b>2D anime sticker · Honkai Impact 3rd</b><br>
+      Cat ears, a violet sash, and a lilac-tipped tail make Pardofelis easy to spot. Look closer for her two-tone eyes.<br><br>
+      <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/pardofelis/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/pardofelis/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2085,7 +2140,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 14 characters / 15 editions　<kbd>Open</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 15 characters / 16 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2104,6 +2159,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Yae Sakura | 2D | `yae-sakura` | [Download ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
 | Mobius | 2D | `mobius` | [Download ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 | Luna | 2D | `lunar-vow-crimson-love` | [Download ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
+| Pardofelis | 2D | `pardofelis` | [Download ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2133,7 +2189,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 4 companions · 5 editions　<kbd>Open</kbd></summary>
+<summary><b>Petit Planet</b> · 5 companions · 6 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2142,6 +2198,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Mobai | 2D · Cheongsam | `mobai-cheongsam` | [Download ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
 | Medowlyn | 2D | `medowlyn` | [Download ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 | Esassani | 2D | `esassani` | [Download ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
+| Glenn | 2D | `glenn` | [Download ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2185,7 +2242,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 70 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 72 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
