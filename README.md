@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>70 CHARACTERS</code>
-  <code>72 EDITIONS</code>
+  <code>71 CHARACTERS</code>
+  <code>73 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v70.webp" width="100%" alt="Latest editions: Esassani, Glenn, and Pardofelis">
+  <img src="assets/readme/new-arrivals-stage-v71.webp" width="100%" alt="Latest editions: Glenn, Pardofelis, and Stelle">
 </p>
 
 <p align="center">
-  <a href="#character-68-esassani"><kbd>Esassani</kbd></a>
   <a href="#character-69-glenn"><kbd>Glenn</kbd></a>
   <a href="#character-70-pardofelis"><kbd>Pardofelis</kbd></a>
+  <a href="#character-71-stelle"><kbd>Stelle</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v70.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 70 characters and 72 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v71.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 71 characters and 73 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,7 +81,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 5</kbd></a>
@@ -89,7 +89,7 @@
 </p>
 
 <details>
-<summary><b>Full roster · 70 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 71 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -498,12 +498,16 @@
       <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="Pardofelis idle animation"></a><br>
       <b>Pardofelis</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>71</sub><br>
+      <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="Stelle idle animation"></a><br>
+      <b>Stelle</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Animated mystery companion portal"></a><br>
       <b>Who&nbsp;joins&nbsp;next?</b><br>
       <sub>Bring a reference and hatch a companion</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2078,6 +2082,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-71-stelle" name="character-71-stelle"></a>
+<details>
+<summary><b>71 · Stelle</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/stelle.webp" width="190" alt="Stelle idle animation"></td>
+    <td>
+      <b>2D anime sticker · Honkai: Star Rail</b><br>
+      Stelle’s black coat has gold trim, and her ash-gray hair frames a pair of amber eyes. Her coat tails swing out as she runs.<br><br>
+      <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/stelle/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/stelle/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2116,7 +2141,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>Honkai: Star Rail</b> · 15 companions　<kbd>Open</kbd></summary>
+<summary><b>Honkai: Star Rail</b> · 16 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2135,6 +2160,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Jingliu | 2D | `jingliu` | [Download ZIP](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) |
 | Silver Wolf | 2D | `silver-wolf` | [Download ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
 | March 7th | 2D | `march-7th` | [Download ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
+| Stelle | 2D | `stelle` | [Download ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2242,7 +2268,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 72 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 73 edition ZIPs now use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 

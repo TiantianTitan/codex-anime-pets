@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>70 PERSONNAGES</code>
-  <code>72 ÉDITIONS</code>
+  <code>71 PERSONNAGES</code>
+  <code>73 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v70.fr.webp" width="100%" alt="Dernières éditions : Esassani, Glenn et Pardofelis">
+  <img src="assets/readme/new-arrivals-stage-v71.fr.webp" width="100%" alt="Dernières éditions : Glenn, Pardofelis et Stelle">
 </p>
 
 <p align="center">
-  <a href="#character-68-esassani"><kbd>Esassani</kbd></a>
   <a href="#character-69-glenn"><kbd>Glenn</kbd></a>
   <a href="#character-70-pardofelis"><kbd>Pardofelis</kbd></a>
+  <a href="#character-71-stelle"><kbd>Stelle</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v70.fr.webp" width="100%" alt="Collection complète de six séries, 70 personnages et 72 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v71.fr.webp" width="100%" alt="Collection complète de six séries, 71 personnages et 73 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 17</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 15</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 5</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>Collection complète · 70 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 71 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -496,12 +496,16 @@
       <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="Animation d’attente de Pardofelis"></a><br>
       <b>Pardofelis</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>71</sub><br>
+      <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="Animation d’attente de Stelle"></a><br>
+      <b>Stelle</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="Portail animé du prochain compagnon mystère"></a><br>
       <b>Qui&nbsp;nous&nbsp;rejoindra&nbsp;?</b><br>
       <sub>Apportez une référence et faites éclore un compagnon</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2076,6 +2080,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-71-stelle" name="character-71-stelle"></a>
+<details>
+<summary><b>71 · Stelle</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/stelle.webp" width="190" alt="Animation d’attente de Stelle"></td>
+    <td>
+      <b>Illustration 2D · Honkai : Star Rail</b><br>
+      Stelle porte son manteau noir bordé d’or, qui s’ouvre quand elle court. Ses mèches gris cendré encadrent ses yeux ambrés.<br><br>
+      <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/stelle/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/stelle/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2114,7 +2139,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>Honkai : Star Rail</b> · 15 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai : Star Rail</b> · 16 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2133,6 +2158,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Jingliu | 2D | `jingliu` | [Télécharger](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) |
 | Silver Wolf | 2D | `silver-wolf` | [Télécharger](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
 | March 7th | 2D | `march-7th` | [Télécharger](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
+| Stelle | 2D | `stelle` | [Télécharger le ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2240,7 +2266,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 72 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 73 éditions utilisent désormais la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>70 个角色</code>
-  <code>72 个版本</code>
+  <code>71 个角色</code>
+  <code>73 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v70.zh-CN.webp" width="100%" alt="最新版本展示：艾莎莎尼、格连与帕朵菲莉丝">
+  <img src="assets/readme/new-arrivals-stage-v71.zh-CN.webp" width="100%" alt="最新版本展示：格连、帕朵菲莉丝与星">
 </p>
 
 <p align="center">
-  <a href="#character-68-esassani"><kbd>艾莎莎尼</kbd></a>
   <a href="#character-69-glenn"><kbd>格连</kbd></a>
   <a href="#character-70-pardofelis"><kbd>帕朵菲莉丝</kbd></a>
+  <a href="#character-71-stelle"><kbd>星</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v70.zh-CN.webp" width="100%" alt="收录六部作品、七十位角色与七十二个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v71.zh-CN.webp" width="100%" alt="收录六部作品、七十一位角色与七十三个版本的完整角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 17</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 15</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 16</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 15</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 15</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 5</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>完整收藏 · 70 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 71 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -496,12 +496,16 @@
       <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="帕朵菲莉丝的待机动画"></a><br>
       <b>帕朵菲莉丝</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>71</sub><br>
+      <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="星的待机动画"></a><br>
+      <b>星</b><br>
+    </td>
     <td align="center" valign="middle" width="33%">
       <a href="#contribute-a-character"><img src="assets/readme/next-companion.svg" width="70" alt="下一位神秘伙伴的动态召唤门"></a><br>
       <b>下&#8288;一&#8288;位&#8288;会&#8288;是&#8288;谁&#8288;？</b><br>
       <sub>带来参考图，孵化新的伙伴</sub>
     </td>
-    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2076,6 +2080,27 @@
 
 </details>
 
+<a id="character-71-stelle" name="character-71-stelle"></a>
+<details>
+<summary><b>71 · 星</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/stelle.webp" width="190" alt="星的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
+      银灰色碎发、金色眼睛，还有开拓者那件黑金外套。跑起来时，星的两片衣摆会跟着步子甩开。<br><br>
+      <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/stelle/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/stelle/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2114,7 +2139,7 @@
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>崩坏：星穹铁道</b> · 15 位角色　<kbd>展开</kbd></summary>
+<summary><b>崩坏：星穹铁道</b> · 16 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2133,6 +2158,7 @@
 | 镜流 | 2D | `jingliu` | [下载 ZIP](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) |
 | 银狼 | 2D | `silver-wolf` | [下载 ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
 | 三月七 | 2D | `march-7th` | [下载 ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
+| 星 | 2D | `stelle` | [下载 ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2240,7 +2266,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 72 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 73 个版本的 ZIP 均已统一为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 
