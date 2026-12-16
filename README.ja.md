@@ -595,7 +595,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 </div>
 
 <p align="center">
-  <img src="assets/readme/collection-footer.ja.webp" width="100%" alt="静かな三日月の下に並ぶ魈、甘露寺蜜璃、サンデー、甘雨">
+  <img src="assets/readme/collection-footer.ja.webp" width="100%" alt="静かな三日月の下に並ぶ魈、エデン、サンデー、甘雨">
 </p>
 
 <p align="center">

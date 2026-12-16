@@ -2550,7 +2550,7 @@ If this collection made you smile, leave a Star, make a Fork, or bring the next 
 </div>
 
 <p align="center">
-  <img src="assets/readme/collection-footer.webp" width="100%" alt="Xiao, Mitsuri, Sunday, and Ganyu beneath a quiet crescent moon">
+  <img src="assets/readme/collection-footer.webp" width="100%" alt="Xiao, Eden, Sunday, and Ganyu beneath a quiet crescent moon">
 </p>
 
 <p align="center">

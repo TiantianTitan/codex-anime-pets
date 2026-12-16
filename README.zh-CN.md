@@ -2548,7 +2548,7 @@ Codex 也许住在输入框里，但陪伴它的角色可以呼吸、等待，�
 </div>
 
 <p align="center">
-  <img src="assets/readme/collection-footer.zh-CN.webp" width="100%" alt="魈、甘露寺蜜璃、星期日和甘雨站在安静的弯月下">
+  <img src="assets/readme/collection-footer.zh-CN.webp" width="100%" alt="魈、伊甸、星期日和甘雨站在安静的弯月下">
 </p>
 
 <p align="center">

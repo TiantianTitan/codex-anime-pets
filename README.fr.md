@@ -2548,7 +2548,7 @@ Si cette collection vous a plu, laissez une Star, créez un Fork ou proposez le 
 </div>
 
 <p align="center">
-  <img src="assets/readme/collection-footer.fr.webp" width="100%" alt="Xiao, Mitsuri, Sunday et Ganyu sous un croissant de lune paisible">
+  <img src="assets/readme/collection-footer.fr.webp" width="100%" alt="Xiao, Eden, Sunday et Ganyu sous un croissant de lune paisible">
 </p>
 
 <p align="center">
