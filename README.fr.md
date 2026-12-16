@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>72 PERSONNAGES</code>
-  <code>74 ÉDITIONS</code>
+  <code>76 PERSONNAGES</code>
+  <code>78 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v72.fr.webp" width="100%" alt="Dernières éditions : Pardofelis, Stelle et Navia">
+  <img src="assets/readme/new-arrivals-stage-v76.fr.webp" width="100%" alt="Nouveaux compagnons : Frostia, Billy Kid et Caelus">
 </p>
 
 <p align="center">
-  <a href="#character-70-pardofelis"><kbd>Pardofelis</kbd></a>
-  <a href="#character-71-stelle"><kbd>Stelle</kbd></a>
-  <a href="#character-72-navia"><kbd>Navia</kbd></a>
+  <a href="#character-74-frostia"><kbd>Frostia</kbd></a>
+  <a href="#character-75-billy-kid"><kbd>Billy Kid</kbd></a>
+  <a href="#character-76-caelus"><kbd>Caelus</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v72.fr.webp" width="100%" alt="Collection complète de six séries, 72 personnages et 74 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v76.fr.webp" width="100%" alt="Collection complète de six séries, 76 personnages et 78 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,15 +79,15 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 18</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 16</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>Petit Planet · 5</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 16</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>Petit Planet · 7</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 72 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 76 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -506,6 +506,32 @@
       <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp" width="155" alt="Animation d’attente de Navia"></a><br>
       <b>Navia</b><br>
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>73</sub><br>
+      <a href="#character-73-mors"><img src="assets/readme/idle/mors.webp" width="155" alt="Animation d’attente de Mors"></a><br>
+      <b>Mors</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>74</sub><br>
+      <a href="#character-74-frostia"><img src="assets/readme/idle/frostia.webp" width="155" alt="Animation d’attente de Frostia"></a><br>
+      <b>Frostia</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>75</sub><br>
+      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp" width="155" alt="Animation d’attente de Billy Kid"></a><br>
+      <b>Billy&nbsp;Kid</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>76</sub><br>
+      <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp" width="155" alt="Animation d’attente de Caelus"></a><br>
+      <b>Caelus</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2128,6 +2154,90 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-73-mors" name="character-73-mors"></a>
+<details>
+<summary><b>73 · Mors</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mors.webp" width="190" alt="Animation d’attente de Mors"></td>
+    <td>
+      <b>Illustration 2D · Petit Planet</b><br>
+      Une lentille bleue cerclée de laiton orne la casquette de Mors. Son manteau ivoire laisse voir un gilet bleu canard et une queue à nageoire.<br><br>
+      <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/mors/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/mors/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-74-frostia" name="character-74-frostia"></a>
+<details>
+<summary><b>74 · Frostia</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/frostia.webp" width="190" alt="Animation d’attente de Frostia"></td>
+    <td>
+      <b>Illustration 2D · Petit Planet</b><br>
+      Un croissant et une fleur bleue ornent le petit chapeau de Frostia. Sa queue en éventail dépasse de sa robe bleu nuit étoilée.<br><br>
+      <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/frostia/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/frostia/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-75-billy-kid" name="character-75-billy-kid"></a>
+<details>
+<summary><b>75 · Billy Kid</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp" width="190" alt="Animation d’attente de Billy Kid"></td>
+    <td>
+      <b>Illustration 2D · Zenless Zone Zero</b><br>
+      Cheveux blancs en bataille, blouson rouge et deux lueurs jaunes dans un masque d’acier. En courant, Billy laisse entrevoir l’armure argentée de son genou droit.<br><br>
+      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/billy-kid/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/billy-kid/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-76-caelus" name="character-76-caelus"></a>
+<details>
+<summary><b>76 · Caelus</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/caelus.webp" width="190" alt="Animation d’attente de Caelus"></td>
+    <td>
+      <b>Illustration 2D · Honkai : Star Rail</b><br>
+      Manteau noir bordé d’or, cheveux cendrés et yeux ambrés. En plein travail, Caelus baisse les yeux pour ajuster son gant.<br><br>
+      <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/caelus/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/caelus/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2167,7 +2277,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>Honkai : Star Rail</b> · 16 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai : Star Rail</b> · 17 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2187,6 +2297,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Silver Wolf | 2D | `silver-wolf` | [Télécharger](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
 | March 7th | 2D | `march-7th` | [Télécharger](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
 | Stelle | 2D | `stelle` | [Télécharger le ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
+| Caelus | 2D | `caelus` | [Télécharger le ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2217,7 +2328,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 15 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 16 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2236,12 +2347,13 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Evelyn | 2D | `evelyn-chevalier` | [Télécharger le ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 | Yanagi | 2D | `yanagi` | [Télécharger le ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 | Hugo Vlad | 2D | `hugo-vlad` | [Télécharger le ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
+| Billy Kid | 2D | `billy-kid` | [Télécharger le ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
 
 </details>
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 5 compagnons · 6 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Petit Planet</b> · 7 compagnons · 8 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2251,6 +2363,8 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Medowlyn | 2D | `medowlyn` | [Télécharger le ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 | Esassani | 2D | `esassani` | [Télécharger le ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
 | Glenn | 2D | `glenn` | [Télécharger le ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
+| Mors | 2D | `mors` | [Télécharger le ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
+| Frostia | 2D | `frostia` | [Télécharger le ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2294,7 +2408,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 74 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 78 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

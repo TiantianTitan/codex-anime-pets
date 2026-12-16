@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>72 个角色</code>
-  <code>74 个版本</code>
+  <code>76 个角色</code>
+  <code>78 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v72.zh-CN.webp" width="100%" alt="最新加入：帕朵菲莉丝、星与娜维娅">
+  <img src="assets/readme/new-arrivals-stage-v76.zh-CN.webp" width="100%" alt="最新加入：幻雪、比利与穹">
 </p>
 
 <p align="center">
-  <a href="#character-70-pardofelis"><kbd>帕朵菲莉丝</kbd></a>
-  <a href="#character-71-stelle"><kbd>星</kbd></a>
-  <a href="#character-72-navia"><kbd>娜维娅</kbd></a>
+  <a href="#character-74-frostia"><kbd>幻雪</kbd></a>
+  <a href="#character-75-billy-kid"><kbd>比利</kbd></a>
+  <a href="#character-76-caelus"><kbd>穹</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v72.zh-CN.webp" width="100%" alt="收录六部作品、七十二位角色与七十四个版本的完整角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v76.zh-CN.webp" width="100%" alt="收录六部作品、76 位角色和 78 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,15 +79,15 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 18</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 16</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 15</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>星布谷地 · 5</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 16</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>星布谷地 · 7</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 72 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 76 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -506,6 +506,32 @@
       <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp" width="155" alt="娜维娅的待机动画"></a><br>
       <b>娜维娅</b><br>
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>73</sub><br>
+      <a href="#character-73-mors"><img src="assets/readme/idle/mors.webp" width="155" alt="墨尔斯的待机动画"></a><br>
+      <b>墨尔斯</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>74</sub><br>
+      <a href="#character-74-frostia"><img src="assets/readme/idle/frostia.webp" width="155" alt="幻雪的待机动画"></a><br>
+      <b>幻雪</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>75</sub><br>
+      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp" width="155" alt="比利的待机动画"></a><br>
+      <b>比利</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>76</sub><br>
+      <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp" width="155" alt="穹的待机动画"></a><br>
+      <b>穹</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2128,6 +2154,90 @@
 
 </details>
 
+<a id="character-73-mors" name="character-73-mors"></a>
+<details>
+<summary><b>73 · 墨尔斯</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mors.webp" width="190" alt="墨尔斯的待机动画"></td>
+    <td>
+      <b>2D 绘本风 · 星布谷地</b><br>
+      深蓝帽子上嵌着一枚铜边蓝镜片，象牙白外套下露出蓝绿色背心。墨尔斯跑动时，身后的尾鳍也会跟着摆动。<br><br>
+      <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/mors/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/mors/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-74-frostia" name="character-74-frostia"></a>
+<details>
+<summary><b>74 · 幻雪</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/frostia.webp" width="190" alt="幻雪的待机动画"></td>
+    <td>
+      <b>2D 绘本风 · 星布谷地</b><br>
+      月牙小帽上别着一朵蓝花，奶油色卷发带着一点浅桃色。深蓝星纹裙后，扇形尾巴轻轻晃动。<br><br>
+      <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/frostia/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/frostia/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-75-billy-kid" name="character-75-billy-kid"></a>
+<details>
+<summary><b>75 · 比利</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp" width="190" alt="比利的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 绝区零</b><br>
+      白发翘起，红色机车夹克敞着，黑色面甲上亮着两道黄光。比利跑起来时，右膝的银色护甲格外显眼。<br><br>
+      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/billy-kid/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/billy-kid/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-76-caelus" name="character-76-caelus"></a>
+<details>
+<summary><b>76 · 穹</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/caelus.webp" width="190" alt="穹的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
+      灰发金瞳，黑色长外套镶着金边。忙起来时，穹会低头理一理手套。<br><br>
+      <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/caelus/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/caelus/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2167,7 +2277,7 @@
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>崩坏：星穹铁道</b> · 16 位角色　<kbd>展开</kbd></summary>
+<summary><b>崩坏：星穹铁道</b> · 17 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2187,6 +2297,7 @@
 | 银狼 | 2D | `silver-wolf` | [下载 ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
 | 三月七 | 2D | `march-7th` | [下载 ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
 | 星 | 2D | `stelle` | [下载 ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
+| 穹 | 2D | `caelus` | [下载 ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2217,7 +2328,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>绝区零</b> · 15 位角色　<kbd>展开</kbd></summary>
+<summary><b>绝区零</b> · 16 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2236,12 +2347,13 @@
 | 伊芙琳 | 2D | `evelyn-chevalier` | [下载 ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 | 柳 | 2D | `yanagi` | [下载 ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 | 雨果 | 2D | `hugo-vlad` | [下载 ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
+| 比利 | 2D | `billy-kid` | [下载 ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
 
 </details>
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>星布谷地</b> · 5 位角色 · 6 个版本　<kbd>展开</kbd></summary>
+<summary><b>星布谷地</b> · 7 位角色 · 8 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2251,6 +2363,8 @@
 | 绵朵莉 | 2D | `medowlyn` | [下载 ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 | 艾莎莎尼 | 2D | `esassani` | [下载 ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
 | 格连 | 2D | `glenn` | [下载 ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
+| 墨尔斯 | 2D | `mors` | [下载 ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
+| 幻雪 | 2D | `frostia` | [下载 ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2294,7 +2408,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 74 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 78 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

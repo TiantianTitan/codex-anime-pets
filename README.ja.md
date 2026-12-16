@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>72 キャラクター</code>
-  <code>74 エディション</code>
+  <code>76 キャラクター</code>
+  <code>78 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v72.ja.webp" width="100%" alt="新着エディション：パルドフェリス、星、ナヴィア">
+  <img src="assets/readme/new-arrivals-stage-v76.ja.webp" width="100%" alt="新着エディション：フロスティア、ビリー、穹">
 </p>
 
 <p align="center">
-  <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><kbd>パルドフェリス</kbd></a>
-  <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><kbd>星</kbd></a>
-  <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><kbd>ナヴィア</kbd></a>
+  <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><kbd>フロスティア</kbd></a>
+  <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><kbd>ビリー</kbd></a>
+  <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><kbd>穹</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v72.ja.webp" width="100%" alt="6作品、72キャラクター、74エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v76.ja.webp" width="100%" alt="6作品、76キャラクター、78エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,15 +79,15 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 18</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 16</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 15</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 15</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>プチプラネット · 5</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 16</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>プチプラネット · 7</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 72キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 76キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -323,6 +323,32 @@
       <b>ナヴィア</b><br>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>73</sub><br>
+      <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mors.webp" width="155" alt="モルスの待機アニメーション"></a><br>
+      <b>モルス</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>74</sub><br>
+      <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><img src="assets/readme/idle/frostia.webp" width="155" alt="フロスティアの待機アニメーション"></a><br>
+      <b>フロスティア</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>75</sub><br>
+      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><img src="assets/readme/idle/billy-kid.webp" width="155" alt="ビリーの待機アニメーション"></a><br>
+      <b>ビリー</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>76</sub><br>
+      <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><img src="assets/readme/idle/caelus.webp" width="155" alt="開拓者・穹の待機アニメーション"></a><br>
+      <b>穹</b><br>
+    </td>
+    <td width="33%"></td>
+  </tr>
 </table>
 
 <p align="center">
@@ -374,7 +400,7 @@
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>崩壊：スターレイル</b> · 16キャラクター　<kbd>開く</kbd></summary>
+<summary><b>崩壊：スターレイル</b> · 17キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -394,6 +420,7 @@
 | 銀狼 | 2D | `silver-wolf` | [ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
 | 三月なのか | 2D | `march-7th` | [ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
 | 星 | 2D | `stelle` | [ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
+| 穹 | 2D | `caelus` | [ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -424,7 +451,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>ゼンレスゾーンゼロ</b> · 15キャラクター　<kbd>開く</kbd></summary>
+<summary><b>ゼンレスゾーンゼロ</b> · 16キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -443,12 +470,13 @@
 | イヴリン | 2D | `evelyn-chevalier` | [ZIP をダウンロード](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
 | 柳 | 2D | `yanagi` | [ZIP をダウンロード](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 | ヒューゴ | 2D | `hugo-vlad` | [ZIP をダウンロード](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
+| ビリー | 2D | `billy-kid` | [ZIP をダウンロード](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
 
 </details>
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>プチプラネット</b> · 5キャラクター · 6エディション　<kbd>開く</kbd></summary>
+<summary><b>プチプラネット</b> · 7キャラクター · 8エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -458,6 +486,8 @@
 | メードリン | 2D | `medowlyn` | [ZIP をダウンロード](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
 | エササーニ | 2D | `esassani` | [ZIP をダウンロード](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
 | グレン | 2D | `glenn` | [ZIP をダウンロード](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
+| モルス | 2D | `mors` | [ZIP をダウンロード](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
+| フロスティア | 2D | `frostia` | [ZIP をダウンロード](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -499,7 +529,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 74 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 78 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 
