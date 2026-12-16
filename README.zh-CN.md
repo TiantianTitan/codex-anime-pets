@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>76 个角色</code>
-  <code>78 个版本</code>
+  <code>79 个角色</code>
+  <code>81 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v76.zh-CN.webp" width="100%" alt="最新加入：幻雪、比利与穹">
+  <img src="assets/readme/new-arrivals-stage-v79.zh-CN.webp" width="100%" alt="最新加入：那维莱特、宵宫与伊甸">
 </p>
 
 <p align="center">
-  <a href="#character-74-frostia"><kbd>幻雪</kbd></a>
-  <a href="#character-75-billy-kid"><kbd>比利</kbd></a>
-  <a href="#character-76-caelus"><kbd>穹</kbd></a>
+  <a href="#character-77-neuvillette"><kbd>那维莱特</kbd></a>
+  <a href="#character-78-yoimiya"><kbd>宵宫</kbd></a>
+  <a href="#character-79-eden"><kbd>伊甸</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v76.zh-CN.webp" width="100%" alt="收录六部作品、76 位角色和 78 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v79.zh-CN.webp" width="100%" alt="收录六部作品、79 位角色和 81 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,16 +78,16 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>原神 · 18</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>原神 · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 15</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 16</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 16</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 7</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 76 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 79 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -525,12 +525,29 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td align="center" valign="top" width="33%">
       <sub>76</sub><br>
       <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp" width="155" alt="穹的待机动画"></a><br>
       <b>穹</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>77</sub><br>
+      <a href="#character-77-neuvillette"><img src="assets/readme/idle/neuvillette.webp" width="155" alt="那维莱特的待机动画"></a><br>
+      <b>那维莱特</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>78</sub><br>
+      <a href="#character-78-yoimiya"><img src="assets/readme/idle/yoimiya.webp" width="155" alt="宵宫的待机动画"></a><br>
+      <b>宵宫</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>79</sub><br>
+      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp" width="155" alt="伊甸的待机动画"></a><br>
+      <b>伊甸</b><br>
+    </td>
+    <td width="33%"></td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -2238,6 +2255,69 @@
 
 </details>
 
+<a id="character-77-neuvillette" name="character-77-neuvillette"></a>
+<details>
+<summary><b>77 · 那维莱特</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/neuvillette.webp" width="190" alt="那维莱特的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 原神</b><br>
+      银发紫瞳，深蓝礼服镶着金边。工作时，那维莱特会低头把褶边袖口理整齐。<br><br>
+      <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/neuvillette/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/neuvillette/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-78-yoimiya" name="character-78-yoimiya"></a>
+<details>
+<summary><b>78 · 宵宫</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yoimiya.webp" width="190" alt="宵宫的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 原神</b><br>
+      稻妻的烟花匠扎着金色马尾，背后系着红绳结。忙起来时，她会顺手理一理左臂的绷带。<br><br>
+      <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/yoimiya/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/yoimiya/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-79-eden" name="character-79-eden"></a>
+<details>
+<summary><b>79 · 伊甸</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp" width="190" alt="伊甸的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏3</b><br>
+      酒红长发别着金色羽饰，深色礼服的裙摆露出一抹红。工作时，伊甸会低头理一理花瓣袖口。<br><br>
+      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/eden/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/eden/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2250,7 +2330,7 @@
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>原神</b> · 18 位角色　<kbd>展开</kbd></summary>
+<summary><b>原神</b> · 20 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2272,6 +2352,8 @@
 | 阿蕾奇诺 | 2D | `arlecchino` | [下载 ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | 纳西妲 | 2D | `nahida` | [下载 ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
 | 娜维娅 | 2D | `navia` | [下载 ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
+| 那维莱特 | 2D | `neuvillette` | [下载 ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
+| 宵宫 | 2D | `yoimiya` | [下载 ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2303,7 +2385,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩坏3</b> · 15 位角色 / 16 个版本　<kbd>展开</kbd></summary>
+<summary><b>崩坏3</b> · 16 位角色 / 17 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2323,6 +2405,7 @@
 | 梅比乌斯 | 2D | `mobius` | [下载 ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 | 月下 | 2D | `lunar-vow-crimson-love` | [下载 ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
 | 帕朵菲莉丝 | 2D | `pardofelis` | [下载 ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
+| 伊甸 | 2D | `eden` | [下载 ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2408,7 +2491,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 78 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 81 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

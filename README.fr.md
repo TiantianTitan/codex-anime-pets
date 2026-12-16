@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>76 PERSONNAGES</code>
-  <code>78 ÉDITIONS</code>
+  <code>79 PERSONNAGES</code>
+  <code>81 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v76.fr.webp" width="100%" alt="Nouveaux compagnons : Frostia, Billy Kid et Caelus">
+  <img src="assets/readme/new-arrivals-stage-v79.fr.webp" width="100%" alt="Nouveaux compagnons : Neuvillette, Yoimiya et Eden">
 </p>
 
 <p align="center">
-  <a href="#character-74-frostia"><kbd>Frostia</kbd></a>
-  <a href="#character-75-billy-kid"><kbd>Billy Kid</kbd></a>
-  <a href="#character-76-caelus"><kbd>Caelus</kbd></a>
+  <a href="#character-77-neuvillette"><kbd>Neuvillette</kbd></a>
+  <a href="#character-78-yoimiya"><kbd>Yoimiya</kbd></a>
+  <a href="#character-79-eden"><kbd>Eden</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v76.fr.webp" width="100%" alt="Collection complète de six séries, 76 personnages et 78 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v79.fr.webp" width="100%" alt="Collection complète de six séries, 79 personnages et 81 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,16 +78,16 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 18</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 16</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 16</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 7</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 76 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 79 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -525,12 +525,29 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td align="center" valign="top" width="33%">
       <sub>76</sub><br>
       <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp" width="155" alt="Animation d’attente de Caelus"></a><br>
       <b>Caelus</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>77</sub><br>
+      <a href="#character-77-neuvillette"><img src="assets/readme/idle/neuvillette.webp" width="155" alt="Animation d’attente de Neuvillette"></a><br>
+      <b>Neuvillette</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>78</sub><br>
+      <a href="#character-78-yoimiya"><img src="assets/readme/idle/yoimiya.webp" width="155" alt="Animation d’attente de Yoimiya"></a><br>
+      <b>Yoimiya</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>79</sub><br>
+      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp" width="155" alt="Animation d’attente d’Eden"></a><br>
+      <b>Eden</b><br>
+    </td>
+    <td width="33%"></td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -2238,6 +2255,69 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-77-neuvillette" name="character-77-neuvillette"></a>
+<details>
+<summary><b>77 · Neuvillette</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/neuvillette.webp" width="190" alt="Animation d’attente de Neuvillette"></td>
+    <td>
+      <b>Illustration 2D · Genshin Impact</b><br>
+      Cheveux argentés, yeux violets et long manteau bordé d’or. Au travail, Neuvillette remet en place sa manchette à volants.<br><br>
+      <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/neuvillette/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/neuvillette/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-78-yoimiya" name="character-78-yoimiya"></a>
+<details>
+<summary><b>78 · Yoimiya</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yoimiya.webp" width="190" alt="Animation d’attente de Yoimiya"></td>
+    <td>
+      <b>Illustration 2D · Genshin Impact</b><br>
+      Un kimono orange et un gros nœud de corde rouge : c’est la tenue de fête de Yoimiya. Quand elle se met au travail, elle rajuste le bandage de son bras gauche.<br><br>
+      <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/yoimiya/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/yoimiya/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-79-eden" name="character-79-eden"></a>
+<details>
+<summary><b>79 · Eden</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp" width="190" alt="Animation d’attente d’Eden"></td>
+    <td>
+      <b>Illustration 2D · Honkai Impact 3rd</b><br>
+      Des cheveux bordeaux, une plume dorée et une tenue de scène sombre doublée de rouge. Au travail, Eden rajuste sa manchette en forme de fleur.<br><br>
+      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/eden/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/eden/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2250,7 +2330,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 18 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Genshin Impact</b> · 20 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2272,6 +2352,8 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Arlecchino | 2D | `arlecchino` | [Télécharger le ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | Nahida | 2D | `nahida` | [Télécharger le ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
 | Navia | 2D | `navia` | [Télécharger le ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
+| Neuvillette | 2D | `neuvillette` | [Télécharger le ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
+| Yoimiya | 2D | `yoimiya` | [Télécharger le ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2303,7 +2385,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 15 personnages / 16 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 16 personnages / 17 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2323,6 +2405,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Mobius | 2D | `mobius` | [Télécharger le ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 | Luna | 2D | `lunar-vow-crimson-love` | [Télécharger le ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
 | Pardofelis | 2D | `pardofelis` | [Télécharger le ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
+| Eden | 2D | `eden` | [Télécharger le ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2408,7 +2491,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 78 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 81 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

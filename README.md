@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>76 CHARACTERS</code>
-  <code>78 EDITIONS</code>
+  <code>79 CHARACTERS</code>
+  <code>81 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v76.webp" width="100%" alt="New arrivals: Frostia, Billy Kid, and Caelus">
+  <img src="assets/readme/new-arrivals-stage-v79.webp" width="100%" alt="New arrivals: Neuvillette, Yoimiya, and Eden">
 </p>
 
 <p align="center">
-  <a href="#character-74-frostia"><kbd>Frostia</kbd></a>
-  <a href="#character-75-billy-kid"><kbd>Billy Kid</kbd></a>
-  <a href="#character-76-caelus"><kbd>Caelus</kbd></a>
+  <a href="#character-77-neuvillette"><kbd>Neuvillette</kbd></a>
+  <a href="#character-78-yoimiya"><kbd>Yoimiya</kbd></a>
+  <a href="#character-79-eden"><kbd>Eden</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v76.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 76 characters and 78 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v79.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 79 characters and 81 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,16 +80,16 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 18</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 15</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 16</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 16</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 7</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 76 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 79 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -527,12 +527,29 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td align="center" valign="top" width="33%">
       <sub>76</sub><br>
       <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp" width="155" alt="Caelus idle animation"></a><br>
       <b>Caelus</b><br>
     </td>
+    <td align="center" valign="top" width="33%">
+      <sub>77</sub><br>
+      <a href="#character-77-neuvillette"><img src="assets/readme/idle/neuvillette.webp" width="155" alt="Neuvillette idle animation"></a><br>
+      <b>Neuvillette</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>78</sub><br>
+      <a href="#character-78-yoimiya"><img src="assets/readme/idle/yoimiya.webp" width="155" alt="Yoimiya idle animation"></a><br>
+      <b>Yoimiya</b><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>79</sub><br>
+      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp" width="155" alt="Eden idle animation"></a><br>
+      <b>Eden</b><br>
+    </td>
+    <td width="33%"></td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -2240,6 +2257,69 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-77-neuvillette" name="character-77-neuvillette"></a>
+<details>
+<summary><b>77 · Neuvillette</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/neuvillette.webp" width="190" alt="Neuvillette idle animation"></td>
+    <td>
+      <b>2D anime sticker · Genshin Impact</b><br>
+      Silver hair, pale violet eyes, and a gold-trimmed court coat. When Neuvillette gets to work, he straightens his ruffled cuff.<br><br>
+      <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/neuvillette/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/neuvillette/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-78-yoimiya" name="character-78-yoimiya"></a>
+<details>
+<summary><b>78 · Yoimiya</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yoimiya.webp" width="190" alt="Yoimiya idle animation"></td>
+    <td>
+      <b>2D anime sticker · Genshin Impact</b><br>
+      Inazuma’s fireworks maker has a golden ponytail and a big red rope bow. When she gets to work, she tightens the wrap on her left arm.<br><br>
+      <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/yoimiya/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/yoimiya/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-79-eden" name="character-79-eden"></a>
+<details>
+<summary><b>79 · Eden</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp" width="190" alt="Eden idle animation"></td>
+    <td>
+      <b>2D anime sticker · Honkai Impact 3rd</b><br>
+      Wine-red hair, a gold feather, and a dark stage costume lined in red. When Eden gets to work, she adjusts her flower-shaped cuff.<br><br>
+      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/eden/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/eden/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2252,7 +2332,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 18 companions　<kbd>Open</kbd></summary>
+<summary><b>Genshin Impact</b> · 20 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2274,6 +2354,8 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Arlecchino | 2D | `arlecchino` | [Download ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
 | Nahida | 2D | `nahida` | [Download ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
 | Navia | 2D | `navia` | [Download ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
+| Neuvillette | 2D | `neuvillette` | [Download ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
+| Yoimiya | 2D | `yoimiya` | [Download ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2305,7 +2387,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 15 characters / 16 editions　<kbd>Open</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 16 characters / 17 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2325,6 +2407,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Mobius | 2D | `mobius` | [Download ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
 | Luna | 2D | `lunar-vow-crimson-love` | [Download ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
 | Pardofelis | 2D | `pardofelis` | [Download ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
+| Eden | 2D | `eden` | [Download ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2410,7 +2493,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 78 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 81 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
