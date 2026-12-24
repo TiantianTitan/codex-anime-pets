@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>82 个角色</code>
-  <code>84 个版本</code>
+  <code>84 个角色</code>
+  <code>86 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v82.zh-CN.webp" width="100%" alt="最新加入：伊佐奇、格蕾修与青衣">
+  <img src="assets/readme/new-arrivals-stage-v84.zh-CN.webp" width="100%" alt="最新加入：青衣、识之律者与空之律者">
 </p>
 
 <p align="center">
-  <a href="#character-80-isaki"><kbd>伊佐奇</kbd></a>
-  <a href="#character-81-griseo"><kbd>格蕾修</kbd></a>
   <a href="#character-82-qingyi"><kbd>青衣</kbd></a>
+  <a href="#character-83-herrscher-of-sentience"><kbd>识之律者</kbd></a>
+  <a href="#character-84-herrscher-of-the-void"><kbd>空之律者</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v82.zh-CN.webp" width="100%" alt="收录六部作品、82 位角色和 84 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v84.zh-CN.webp" width="100%" alt="收录六部作品、84 位角色和 86 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 17</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 8</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 82 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 84 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -564,8 +564,16 @@
       <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp" width="155" alt="青衣的待机动画"></a><br>
       <b>青衣</b><br>
     </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>83</sub><br>
+      <a href="#character-83-herrscher-of-sentience"><img src="assets/readme/idle/herrscher-of-sentience.webp" width="155" alt="识之律者的待机动画"></a><br>
+      <b>识之律者</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>84</sub><br>
+      <a href="#character-84-herrscher-of-the-void"><img src="assets/readme/idle/herrscher-of-the-void.webp" width="155" alt="空之律者的待机动画"></a><br>
+      <b>空之律者</b><br>
+    </td>
   </tr>
 </table>
 
@@ -2398,6 +2406,48 @@
 
 </details>
 
+<a id="character-83-herrscher-of-sentience" name="character-83-herrscher-of-sentience"></a>
+<details>
+<summary><b>83 · 识之律者</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-sentience.webp" width="190" alt="识之律者的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏3</b><br>
+      识之律者刚才还咧着嘴笑，一开工就闭眼结印。要是出了差错，她会愣一下，抬手捂住脸。<br><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/herrscher-of-sentience/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/herrscher-of-sentience/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-84-herrscher-of-the-void" name="character-84-herrscher-of-the-void"></a>
+<details>
+<summary><b>84 · 空之律者</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-the-void.webp" width="190" alt="空之律者的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏3</b><br>
+      空之律者摊开手掌，慢慢握紧，又松开。等到检查结果时，她会托着下巴，歪过头细看。<br><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/herrscher-of-the-void/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/herrscher-of-the-void/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2465,7 +2515,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩坏3</b> · 17 位角色 / 18 个版本　<kbd>展开</kbd></summary>
+<summary><b>崩坏3</b> · 19 位角色 / 20 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2487,6 +2537,8 @@
 | 帕朵菲莉丝 | 2D | `pardofelis` | [下载 ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 | 伊甸 | 2D | `eden` | [下载 ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
 | 格蕾修 | 2D | `griseo` | [下载 ZIP](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) |
+| 识之律者 | 2D | `herrscher-of-sentience` | [下载 ZIP](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) |
+| 空之律者 | 2D | `herrscher-of-the-void` | [下载 ZIP](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2574,7 +2626,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 84 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 86 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

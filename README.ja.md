@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>82 キャラクター</code>
-  <code>84 エディション</code>
+  <code>84 キャラクター</code>
+  <code>86 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v82.ja.webp" width="100%" alt="新着エディション：イサキ、グレーシュ、青衣">
+  <img src="assets/readme/new-arrivals-stage-v84.ja.webp" width="100%" alt="新着エディション：青衣、識の律者、空の律者">
 </p>
 
 <p align="center">
-  <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><kbd>イサキ</kbd></a>
-  <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip"><kbd>グレーシュ</kbd></a>
   <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><kbd>青衣</kbd></a>
+  <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><kbd>識の律者</kbd></a>
+  <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><kbd>空の律者</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v82.ja.webp" width="100%" alt="6作品、82キャラクター、84エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v84.ja.webp" width="100%" alt="6作品、84キャラクター、86エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 17</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>プチプラネット · 8</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 82キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 84キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -380,8 +380,16 @@
       <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/qingyi.webp" width="155" alt="青衣の待機アニメーション"></a><br>
       <b>青衣</b><br>
     </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>83</sub><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><img src="assets/readme/idle/herrscher-of-sentience.webp" width="155" alt="識の律者の待機アニメーション"></a><br>
+      <b>識の律者</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>84</sub><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><img src="assets/readme/idle/herrscher-of-the-void.webp" width="155" alt="空の律者の待機アニメーション"></a><br>
+      <b>空の律者</b><br>
+    </td>
   </tr>
 </table>
 
@@ -462,7 +470,7 @@
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>崩壊3rd</b> · 17キャラクター / 18エディション　<kbd>開く</kbd></summary>
+<summary><b>崩壊3rd</b> · 19キャラクター / 20エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -484,6 +492,8 @@
 | パルドフェリス | 2D | `pardofelis` | [ZIP をダウンロード](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 | エデン | 2D | `eden` | [ZIP をダウンロード](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
 | グレーシュ | 2D | `griseo` | [ZIP をダウンロード](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) |
+| 識の律者 | 2D | `herrscher-of-sentience` | [ZIP をダウンロード](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) |
+| 空の律者 | 2D | `herrscher-of-the-void` | [ZIP をダウンロード](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -569,7 +579,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 84 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 86 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

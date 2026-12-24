@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>82 PERSONNAGES</code>
-  <code>84 ÉDITIONS</code>
+  <code>84 PERSONNAGES</code>
+  <code>86 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v82.fr.webp" width="100%" alt="Nouveaux compagnons : Isaki, Griseo et Qingyi">
+  <img src="assets/readme/new-arrivals-stage-v84.fr.webp" width="100%" alt="Nouveaux compagnons : Qingyi, Herrscher de la Sentience et Herrscher du Vide">
 </p>
 
 <p align="center">
-  <a href="#character-80-isaki"><kbd>Isaki</kbd></a>
-  <a href="#character-81-griseo"><kbd>Griseo</kbd></a>
   <a href="#character-82-qingyi"><kbd>Qingyi</kbd></a>
+  <a href="#character-83-herrscher-of-sentience"><kbd>Herrscher de la Sentience</kbd></a>
+  <a href="#character-84-herrscher-of-the-void"><kbd>Herrscher du Vide</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v82.fr.webp" width="100%" alt="Collection complète de six séries, 82 personnages et 84 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v84.fr.webp" width="100%" alt="Collection complète de six séries, 84 personnages et 86 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,14 +80,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 17</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 82 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 84 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -564,8 +564,16 @@
       <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp" width="155" alt="Animation d’attente de Qingyi"></a><br>
       <b>Qingyi</b><br>
     </td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>83</sub><br>
+      <a href="#character-83-herrscher-of-sentience"><img src="assets/readme/idle/herrscher-of-sentience.webp" width="155" alt="Animation d’attente de Herrscher de la Sentience"></a><br>
+      <b>Herrscher de la Sentience</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>84</sub><br>
+      <a href="#character-84-herrscher-of-the-void"><img src="assets/readme/idle/herrscher-of-the-void.webp" width="155" alt="Animation d’attente de Herrscher du Vide"></a><br>
+      <b>Herrscher du Vide</b><br>
+    </td>
   </tr>
 </table>
 
@@ -2398,6 +2406,48 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-83-herrscher-of-sentience" name="character-83-herrscher-of-sentience"></a>
+<details>
+<summary><b>83 · Herrscher de la Sentience</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-sentience.webp" width="190" alt="Animation d’attente de Herrscher de la Sentience"></td>
+    <td>
+      <b>Illustration 2D · Honkai Impact 3rd</b><br>
+      La Herrscher de la Sentience joint les mains et ferme les yeux. Au moindre faux pas, son sourire en coin disparaît derrière son gant.<br><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/herrscher-of-sentience/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/herrscher-of-sentience/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="character-84-herrscher-of-the-void" name="character-84-herrscher-of-the-void"></a>
+<details>
+<summary><b>84 · Herrscher du Vide</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-the-void.webp" width="190" alt="Animation d’attente de Herrscher du Vide"></td>
+    <td>
+      <b>Illustration 2D · Honkai Impact 3rd</b><br>
+      La Herrscher du Vide contemple sa paume, serre le poing puis rouvre la main. Quand elle examine le résultat, elle pose les doigts sous son menton.<br><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/herrscher-of-the-void/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/herrscher-of-the-void/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2465,7 +2515,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 17 personnages / 18 éditions　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 19 personnages / 20 éditions　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2487,6 +2537,8 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Pardofelis | 2D | `pardofelis` | [Télécharger le ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 | Eden | 2D | `eden` | [Télécharger le ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
 | Griseo | 2D | `griseo` | [Télécharger le ZIP](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) |
+| Herrscher de la Sentience | 2D | `herrscher-of-sentience` | [Télécharger le ZIP](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) |
+| Herrscher du Vide | 2D | `herrscher-of-the-void` | [Télécharger le ZIP](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2574,7 +2626,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 84 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 86 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
