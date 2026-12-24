@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>79 个角色</code>
-  <code>81 个版本</code>
+  <code>80 个角色</code>
+  <code>82 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v79.zh-CN.webp" width="100%" alt="最新加入：那维莱特、宵宫与伊甸">
+  <img src="assets/readme/new-arrivals-stage-v80.zh-CN.webp" width="100%" alt="最新加入：宵宫、伊甸与伊佐奇">
 </p>
 
 <p align="center">
-  <a href="#character-77-neuvillette"><kbd>那维莱特</kbd></a>
   <a href="#character-78-yoimiya"><kbd>宵宫</kbd></a>
   <a href="#character-79-eden"><kbd>伊甸</kbd></a>
+  <a href="#character-80-isaki"><kbd>伊佐奇</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v79.zh-CN.webp" width="100%" alt="收录六部作品、79 位角色和 81 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v80.zh-CN.webp" width="100%" alt="收录六部作品、80 位角色和 82 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,12 +82,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 16</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 16</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>星布谷地 · 7</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>星布谷地 · 8</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 79 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 80 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -547,7 +547,11 @@
       <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp" width="155" alt="伊甸的待机动画"></a><br>
       <b>伊甸</b><br>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>80</sub><br>
+      <a href="#character-80-isaki"><img src="assets/readme/idle/isaki.webp" width="155" alt="伊佐奇的待机动画"></a><br>
+      <b>伊佐奇</b><br>
+    </td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -2318,6 +2322,27 @@
 
 </details>
 
+<a id="character-80-isaki" name="character-80-isaki"></a>
+<details>
+<summary><b>80 · 伊佐奇</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/isaki.webp" width="190" alt="伊佐奇的待机动画"></td>
+    <td>
+      <b>2D 绘本风 · 星布谷地</b><br>
+      伊佐奇开工前，总要伸爪理一理橙色领巾。领结下方，正好露出衣襟上的金色甲虫。<br><br>
+      <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/isaki/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/isaki/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2436,7 +2461,7 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>星布谷地</b> · 7 位角色 · 8 个版本　<kbd>展开</kbd></summary>
+<summary><b>星布谷地</b> · 8 位角色 · 9 个版本　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2448,6 +2473,7 @@
 | 格连 | 2D | `glenn` | [下载 ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
 | 墨尔斯 | 2D | `mors` | [下载 ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
 | 幻雪 | 2D | `frostia` | [下载 ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
+| 伊佐奇 | 2D | `isaki` | [下载 ZIP](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2491,7 +2517,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 81 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 82 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

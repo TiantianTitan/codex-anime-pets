@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>79 キャラクター</code>
-  <code>81 エディション</code>
+  <code>80 キャラクター</code>
+  <code>82 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v79.ja.webp" width="100%" alt="新着エディション：ヌヴィレット、宵宮、エデン">
+  <img src="assets/readme/new-arrivals-stage-v80.ja.webp" width="100%" alt="新着エディション：宵宮、エデン、イサキ">
 </p>
 
 <p align="center">
-  <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><kbd>ヌヴィレット</kbd></a>
   <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><kbd>宵宮</kbd></a>
   <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><kbd>エデン</kbd></a>
+  <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><kbd>イサキ</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v79.ja.webp" width="100%" alt="6作品、79キャラクター、81エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v80.ja.webp" width="100%" alt="6作品、80キャラクター、82エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,12 +82,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 16</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 16</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>プチプラネット · 7</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>プチプラネット · 8</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 79キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 80キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -363,7 +363,11 @@
       <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><img src="assets/readme/idle/eden.webp" width="155" alt="エデンの待機アニメーション"></a><br>
       <b>エデン</b><br>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>80</sub><br>
+      <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><img src="assets/readme/idle/isaki.webp" width="155" alt="イサキの待機アニメーション"></a><br>
+      <b>イサキ</b><br>
+    </td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -496,7 +500,7 @@
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>プチプラネット</b> · 7キャラクター · 8エディション　<kbd>開く</kbd></summary>
+<summary><b>プチプラネット</b> · 8キャラクター · 9エディション　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -508,6 +512,7 @@
 | グレン | 2D | `glenn` | [ZIP をダウンロード](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
 | モルス | 2D | `mors` | [ZIP をダウンロード](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
 | フロスティア | 2D | `frostia` | [ZIP をダウンロード](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
+| イサキ | 2D | `isaki` | [ZIP をダウンロード](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -549,7 +554,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 81 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 82 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

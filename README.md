@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>79 CHARACTERS</code>
-  <code>81 EDITIONS</code>
+  <code>80 CHARACTERS</code>
+  <code>82 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v79.webp" width="100%" alt="New arrivals: Neuvillette, Yoimiya, and Eden">
+  <img src="assets/readme/new-arrivals-stage-v80.webp" width="100%" alt="New arrivals: Yoimiya, Eden, and Isaki">
 </p>
 
 <p align="center">
-  <a href="#character-77-neuvillette"><kbd>Neuvillette</kbd></a>
   <a href="#character-78-yoimiya"><kbd>Yoimiya</kbd></a>
   <a href="#character-79-eden"><kbd>Eden</kbd></a>
+  <a href="#character-80-isaki"><kbd>Isaki</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v79.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 79 characters and 81 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v80.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 80 characters and 82 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -84,12 +84,12 @@
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 16</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 16</kbd></a>
-  <a href="#downloads-petit-planet"><kbd>Petit Planet · 7</kbd></a>
+  <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 79 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 80 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -549,7 +549,11 @@
       <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp" width="155" alt="Eden idle animation"></a><br>
       <b>Eden</b><br>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>80</sub><br>
+      <a href="#character-80-isaki"><img src="assets/readme/idle/isaki.webp" width="155" alt="Isaki idle animation"></a><br>
+      <b>Isaki</b><br>
+    </td>
     <td width="33%"></td>
   </tr>
 </table>
@@ -2320,6 +2324,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-80-isaki" name="character-80-isaki"></a>
+<details>
+<summary><b>80 · Isaki</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/isaki.webp" width="190" alt="Isaki idle animation"></td>
+    <td>
+      <b>2D storybook · Petit Planet</b><br>
+      Before he gets to work, Isaki gives his orange neckerchief a little tug. A gold beetle peeks out just below the knot.<br><br>
+      <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/isaki/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/isaki/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2438,7 +2463,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-petit-planet"></a>
 <details>
-<summary><b>Petit Planet</b> · 7 companions · 8 editions　<kbd>Open</kbd></summary>
+<summary><b>Petit Planet</b> · 8 companions · 9 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2450,6 +2475,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Glenn | 2D | `glenn` | [Download ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
 | Mors | 2D | `mors` | [Download ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
 | Frostia | 2D | `frostia` | [Download ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
+| Isaki | 2D | `isaki` | [Download ZIP](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2493,7 +2519,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 81 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 82 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
