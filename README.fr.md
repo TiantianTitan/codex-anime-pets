@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>85 PERSONNAGES</code>
-  <code>87 ÉDITIONS</code>
+  <code>86 PERSONNAGES</code>
+  <code>88 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v85.fr.webp" width="100%" alt="Nouveaux compagnons : Herrscher de la Sentience, Herrscher du Vide et Dainsleif">
+  <img src="assets/readme/new-arrivals-stage-v86.fr.webp" width="100%" alt="Nouveaux compagnons : Herrscher du Vide, Dainsleif et Feixiao">
 </p>
 
 <p align="center">
-  <a href="#character-83-herrscher-of-sentience"><kbd>Herrscher de la Sentience</kbd></a>
   <a href="#character-84-herrscher-of-the-void"><kbd>Herrscher du Vide</kbd></a>
   <a href="#character-85-dainsleif"><kbd>Dainsleif</kbd></a>
+  <a href="#character-86-feixiao"><kbd>Feixiao</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v85.fr.webp" width="100%" alt="Collection complète de six séries, 85 personnages et 87 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v86.fr.webp" width="100%" alt="Collection complète de six séries, 86 personnages et 88 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 21</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 18</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>Collection complète · 85 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 86 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -576,11 +576,15 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td align="center" valign="top" width="33%">
       <sub>85</sub><br>
       <a href="#character-85-dainsleif"><img src="assets/readme/idle/dainsleif.webp" width="155" alt="Animation d’attente de Dainsleif"></a><br>
       <b>Dainsleif</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>86</sub><br>
+      <a href="#character-86-feixiao"><img src="assets/readme/idle/feixiao.webp" width="155" alt="Animation d’attente de Feixiao"></a><br>
+      <b>Feixiao</b><br>
     </td>
     <td width="33%"></td>
   </tr>
@@ -2478,6 +2482,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-86-feixiao" name="character-86-feixiao"></a>
+<details>
+<summary><b>86 · Feixiao</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/feixiao.webp" width="190" alt="Animation d’attente de Feixiao"></td>
+    <td>
+      <b>Illustration 2D · Honkai : Star Rail</b><br>
+      Au moindre faux pas, les oreilles de Feixiao retombent, puis elle baisse la tête. Un instant plus tard, ses oreilles se redressent déjà.<br><br>
+      <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/feixiao/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/feixiao/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2520,7 +2545,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>Honkai : Star Rail</b> · 17 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai : Star Rail</b> · 18 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2541,6 +2566,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | March 7th | 2D | `march-7th` | [Télécharger](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
 | Stelle | 2D | `stelle` | [Télécharger le ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 | Caelus | 2D | `caelus` | [Télécharger le ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
+| Feixiao | 2D | `feixiao` | [Télécharger le ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2657,7 +2683,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 87 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 88 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

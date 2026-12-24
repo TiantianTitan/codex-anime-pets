@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>85 个角色</code>
-  <code>87 个版本</code>
+  <code>86 个角色</code>
+  <code>88 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v85.zh-CN.webp" width="100%" alt="最新加入：识之律者、空之律者与戴因斯雷布">
+  <img src="assets/readme/new-arrivals-stage-v86.zh-CN.webp" width="100%" alt="最新加入：空之律者、戴因斯雷布与飞霄">
 </p>
 
 <p align="center">
-  <a href="#character-83-herrscher-of-sentience"><kbd>识之律者</kbd></a>
   <a href="#character-84-herrscher-of-the-void"><kbd>空之律者</kbd></a>
   <a href="#character-85-dainsleif"><kbd>戴因斯雷布</kbd></a>
+  <a href="#character-86-feixiao"><kbd>飞霄</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v85.zh-CN.webp" width="100%" alt="收录六部作品、85 位角色和 87 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v86.zh-CN.webp" width="100%" alt="收录六部作品、86 位角色和 88 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 21</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 17</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 18</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 8</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>完整收藏 · 85 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 86 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -576,11 +576,15 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td align="center" valign="top" width="33%">
       <sub>85</sub><br>
       <a href="#character-85-dainsleif"><img src="assets/readme/idle/dainsleif.webp" width="155" alt="戴因斯雷布的待机动画"></a><br>
       <b>戴因斯雷布</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>86</sub><br>
+      <a href="#character-86-feixiao"><img src="assets/readme/idle/feixiao.webp" width="155" alt="飞霄的待机动画"></a><br>
+      <b>飞霄</b><br>
     </td>
     <td width="33%"></td>
   </tr>
@@ -2478,6 +2482,27 @@
 
 </details>
 
+<a id="character-86-feixiao" name="character-86-feixiao"></a>
+<details>
+<summary><b>86 · 飞霄</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/feixiao.webp" width="190" alt="飞霄的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
+      遇到挫折时，飞霄的耳朵先耷拉下来，她才跟着低下头。再一抬头，耳朵又精神地竖起来了。<br><br>
+      <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/feixiao/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/feixiao/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2520,7 +2545,7 @@
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>崩坏：星穹铁道</b> · 17 位角色　<kbd>展开</kbd></summary>
+<summary><b>崩坏：星穹铁道</b> · 18 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2541,6 +2566,7 @@
 | 三月七 | 2D | `march-7th` | [下载 ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
 | 星 | 2D | `stelle` | [下载 ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 | 穹 | 2D | `caelus` | [下载 ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
+| 飞霄 | 2D | `feixiao` | [下载 ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2657,7 +2683,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 87 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 88 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 
