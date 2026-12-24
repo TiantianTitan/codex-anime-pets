@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>84 PERSONNAGES</code>
-  <code>86 ÉDITIONS</code>
+  <code>85 PERSONNAGES</code>
+  <code>87 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v84.fr.webp" width="100%" alt="Nouveaux compagnons : Qingyi, Herrscher de la Sentience et Herrscher du Vide">
+  <img src="assets/readme/new-arrivals-stage-v85.fr.webp" width="100%" alt="Nouveaux compagnons : Herrscher de la Sentience, Herrscher du Vide et Dainsleif">
 </p>
 
 <p align="center">
-  <a href="#character-82-qingyi"><kbd>Qingyi</kbd></a>
   <a href="#character-83-herrscher-of-sentience"><kbd>Herrscher de la Sentience</kbd></a>
   <a href="#character-84-herrscher-of-the-void"><kbd>Herrscher du Vide</kbd></a>
+  <a href="#character-85-dainsleif"><kbd>Dainsleif</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v84.fr.webp" width="100%" alt="Collection complète de six séries, 84 personnages et 86 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v85.fr.webp" width="100%" alt="Collection complète de six séries, 85 personnages et 87 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 20</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 21</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>Collection complète · 84 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 85 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -574,6 +574,15 @@
       <a href="#character-84-herrscher-of-the-void"><img src="assets/readme/idle/herrscher-of-the-void.webp" width="155" alt="Animation d’attente de Herrscher du Vide"></a><br>
       <b>Herrscher du Vide</b><br>
     </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>85</sub><br>
+      <a href="#character-85-dainsleif"><img src="assets/readme/idle/dainsleif.webp" width="155" alt="Animation d’attente de Dainsleif"></a><br>
+      <b>Dainsleif</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2448,6 +2457,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-85-dainsleif" name="character-85-dainsleif"></a>
+<details>
+<summary><b>85 · Dainsleif</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/dainsleif.webp" width="190" alt="Animation d’attente de Dainsleif"></td>
+    <td>
+      <b>Illustration 2D · Genshin Impact</b><br>
+      Dainsleif ajuste son gant avant de se mettre au travail. Pour vérifier le résultat, il pose la main sous son menton, penche la tête d’un côté puis de l’autre et acquiesce d’un signe de tête.<br><br>
+      <a href="genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/dainsleif/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/dainsleif/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2460,7 +2490,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 20 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Genshin Impact</b> · 21 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2484,6 +2514,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Navia | 2D | `navia` | [Télécharger le ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
 | Neuvillette | 2D | `neuvillette` | [Télécharger le ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
 | Yoimiya | 2D | `yoimiya` | [Télécharger le ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
+| Dainsleif | 2D | `dainsleif` | [Télécharger le ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2626,7 +2657,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 86 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 87 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
