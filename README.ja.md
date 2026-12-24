@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>81 キャラクター</code>
-  <code>83 エディション</code>
+  <code>82 キャラクター</code>
+  <code>84 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v81.ja.webp" width="100%" alt="新着エディション：エデン、イサキ、グレーシュ">
+  <img src="assets/readme/new-arrivals-stage-v82.ja.webp" width="100%" alt="新着エディション：イサキ、グレーシュ、青衣">
 </p>
 
 <p align="center">
-  <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><kbd>エデン</kbd></a>
   <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><kbd>イサキ</kbd></a>
   <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip"><kbd>グレーシュ</kbd></a>
+  <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><kbd>青衣</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v81.ja.webp" width="100%" alt="6作品、81キャラクター、83エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v82.ja.webp" width="100%" alt="6作品、82キャラクター、84エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>原神 · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 17</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 16</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>プチプラネット · 8</kbd></a>
   <a href="#downloads-others"><kbd>その他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>全コレクション · 81キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 82キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -374,6 +374,15 @@
       <b>グレーシュ</b><br>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>82</sub><br>
+      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/qingyi.webp" width="155" alt="青衣の待機アニメーション"></a><br>
+      <b>青衣</b><br>
+    </td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
 </table>
 
 <p align="center">
@@ -480,7 +489,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>ゼンレスゾーンゼロ</b> · 16キャラクター　<kbd>開く</kbd></summary>
+<summary><b>ゼンレスゾーンゼロ</b> · 17キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -500,6 +509,7 @@
 | 柳 | 2D | `yanagi` | [ZIP をダウンロード](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 | ヒューゴ | 2D | `hugo-vlad` | [ZIP をダウンロード](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
 | ビリー | 2D | `billy-kid` | [ZIP をダウンロード](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
+| 青衣 | 2D | `qingyi` | [ZIP をダウンロード](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -559,7 +569,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 83 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 84 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

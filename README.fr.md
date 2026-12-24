@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>81 PERSONNAGES</code>
-  <code>83 ÉDITIONS</code>
+  <code>82 PERSONNAGES</code>
+  <code>84 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v81.fr.webp" width="100%" alt="Nouveaux compagnons : Eden, Isaki et Griseo">
+  <img src="assets/readme/new-arrivals-stage-v82.fr.webp" width="100%" alt="Nouveaux compagnons : Isaki, Griseo et Qingyi">
 </p>
 
 <p align="center">
-  <a href="#character-79-eden"><kbd>Eden</kbd></a>
   <a href="#character-80-isaki"><kbd>Isaki</kbd></a>
   <a href="#character-81-griseo"><kbd>Griseo</kbd></a>
+  <a href="#character-82-qingyi"><kbd>Qingyi</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v81.fr.webp" width="100%" alt="Collection complète de six séries, 81 personnages et 83 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v82.fr.webp" width="100%" alt="Collection complète de six séries, 82 personnages et 84 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 17</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 16</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 81 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 82 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -557,6 +557,15 @@
       <a href="#character-81-griseo"><img src="assets/readme/idle/griseo.webp" width="155" alt="Animation d’attente de Griseo"></a><br>
       <b>Griseo</b><br>
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <sub>82</sub><br>
+      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp" width="155" alt="Animation d’attente de Qingyi"></a><br>
+      <b>Qingyi</b><br>
+    </td>
+    <td width="33%"></td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2368,6 +2377,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-82-qingyi" name="character-82-qingyi"></a>
+<details>
+<summary><b>82 · Qingyi</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp" width="190" alt="Animation d’attente de Qingyi"></td>
+    <td>
+      <b>Illustration 2D · Zenless Zone Zero</b><br>
+      Qingyi tapote deux fois son protège-poignet. Pour examiner le résultat, elle pose un doigt sur son menton et penche la tête de chaque côté.<br><br>
+      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/qingyi/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/qingyi/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2462,7 +2492,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 16 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 17 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2482,6 +2512,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Yanagi | 2D | `yanagi` | [Télécharger le ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
 | Hugo Vlad | 2D | `hugo-vlad` | [Télécharger le ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
 | Billy Kid | 2D | `billy-kid` | [Télécharger le ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
+| Qingyi | 2D | `qingyi` | [Télécharger le ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2543,7 +2574,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 83 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 84 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
