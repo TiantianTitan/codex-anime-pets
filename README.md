@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>80 CHARACTERS</code>
-  <code>82 EDITIONS</code>
+  <code>81 CHARACTERS</code>
+  <code>83 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v80.webp" width="100%" alt="New arrivals: Yoimiya, Eden, and Isaki">
+  <img src="assets/readme/new-arrivals-stage-v81.webp" width="100%" alt="New arrivals: Eden, Isaki, and Griseo">
 </p>
 
 <p align="center">
-  <a href="#character-78-yoimiya"><kbd>Yoimiya</kbd></a>
   <a href="#character-79-eden"><kbd>Eden</kbd></a>
   <a href="#character-80-isaki"><kbd>Isaki</kbd></a>
+  <a href="#character-81-griseo"><kbd>Griseo</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v80.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 80 characters and 82 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v81.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 81 characters and 83 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -82,14 +82,14 @@
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 20</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 17</kbd></a>
-  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 16</kbd></a>
+  <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 17</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 16</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 80 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 81 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -554,7 +554,11 @@
       <a href="#character-80-isaki"><img src="assets/readme/idle/isaki.webp" width="155" alt="Isaki idle animation"></a><br>
       <b>Isaki</b><br>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>81</sub><br>
+      <a href="#character-81-griseo"><img src="assets/readme/idle/griseo.webp" width="155" alt="Griseo idle animation"></a><br>
+      <b>Griseo</b><br>
+    </td>
   </tr>
 </table>
 
@@ -2345,6 +2349,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-81-griseo" name="character-81-griseo"></a>
+<details>
+<summary><b>81 · Griseo</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/griseo.webp" width="190" alt="Griseo idle animation"></td>
+    <td>
+      <b>2D anime sticker · Honkai Impact 3rd</b><br>
+      When work begins, Griseo traces a curve in the air with one finger. She rests a finger on her chin and tilts her head to study it.<br><br>
+      <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/griseo/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/griseo/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2412,7 +2437,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-impact-3rd"></a>
 <details>
-<summary><b>Honkai Impact 3rd</b> · 16 characters / 17 editions　<kbd>Open</kbd></summary>
+<summary><b>Honkai Impact 3rd</b> · 17 characters / 18 editions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2433,6 +2458,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Luna | 2D | `lunar-vow-crimson-love` | [Download ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
 | Pardofelis | 2D | `pardofelis` | [Download ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
 | Eden | 2D | `eden` | [Download ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
+| Griseo | 2D | `griseo` | [Download ZIP](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2519,7 +2545,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 82 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 83 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
