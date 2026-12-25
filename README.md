@@ -9,7 +9,7 @@
   <a href="README.ja.md"><kbd>日本語</kbd></a>
 </p>
 
-<p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
+<p><b>Your favorite characters, now on the Codex desktop and in ChatGPT on the web.</b></p>
 
 <p>
   <code>92 CHARACTERS</code>
@@ -18,11 +18,11 @@
   <code>16 LOOK DIRECTIONS</code>
 </p>
 
-<sub>Choose a character · Download the package · Add it to Codex</sub>
+<a href="#downloads"><kbd>Downloads by series</kbd></a>　<a href="docs/quick-install.zip"><kbd>Desktop install list</kbd></a>　<a href="#pet-setup"><kbd>Setup guide</kbd></a>
 
 </div>
 
-> **Desktop only:** Custom pet packages currently work only in the Codex desktop app. The Codex mobile app cannot display pets; mobile installation and cross-device pet syncing are not supported.
+> **Desktop:** use quick install or the ZIP. **ChatGPT on the web:** upload the matching PNG. Add your pet separately on each platform. Codex mobile cannot display or install pets.
 
 <p align="center">
   <img src="assets/readme/companion-run-parade.gif" width="100%" alt="Seven animated companions running from right to left beneath a moonlit sky">
@@ -43,7 +43,7 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v92.webp" width="100%" alt="New arrivals: Clorinde, Astra Yao, and Li Sushang">
+  <img src="assets/readme/new-arrivals-stage-v92.webp?v=idle66" width="100%" alt="New arrivals: Clorinde, Astra Yao, and Li Sushang">
 </p>
 
 <p align="center">
@@ -397,229 +397,229 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>53</sub><br>
-      <a href="#character-53-diluc"><img src="assets/readme/idle/diluc.webp" width="155" alt="Diluc idle animation"></a><br>
+      <a href="#character-53-diluc"><img src="assets/readme/idle/diluc.webp?v=idle66" width="155" alt="Diluc idle animation"></a><br>
       <b>「 Diluc 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>54</sub><br>
-      <a href="#character-54-march-7th"><img src="assets/readme/idle/march-7th.webp" width="155" alt="March 7th idle animation"></a><br>
+      <a href="#character-54-march-7th"><img src="assets/readme/idle/march-7th.webp?v=idle66" width="155" alt="March 7th idle animation"></a><br>
       <b>「&nbsp;March&nbsp;7th&nbsp;」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>55</sub><br>
-      <a href="#character-55-caesar-king"><img src="assets/readme/idle/caesar-king.webp" width="155" alt="Caesar idle animation"></a><br>
+      <a href="#character-55-caesar-king"><img src="assets/readme/idle/caesar-king.webp?v=idle66" width="155" alt="Caesar idle animation"></a><br>
       <b>「 Caesar 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>56</sub><br>
-      <a href="#character-56-durandal"><img src="assets/readme/idle/durandal.webp" width="155" alt="Durandal idle animation"></a><br>
+      <a href="#character-56-durandal"><img src="assets/readme/idle/durandal.webp?v=idle66" width="155" alt="Durandal idle animation"></a><br>
       <b>「 Durandal 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>57</sub><br>
-      <a href="#character-57-arlecchino"><img src="assets/readme/idle/arlecchino.webp" width="155" alt="Arlecchino idle animation"></a><br>
+      <a href="#character-57-arlecchino"><img src="assets/readme/idle/arlecchino.webp?v=idle66" width="155" alt="Arlecchino idle animation"></a><br>
       <b>「Arlecchino」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>58</sub><br>
-      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp?v=59" width="155" alt="Yae Sakura idle animation"></a><br>
+      <a href="#character-58-yae-sakura"><img src="assets/readme/idle/yae-sakura.webp?v=idle66" width="155" alt="Yae Sakura idle animation"></a><br>
       <b>「Yae&nbsp;Sakura」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>59</sub><br>
-      <a href="#character-59-evelyn-chevalier"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="Evelyn idle animation"></a><br>
+      <a href="#character-59-evelyn-chevalier"><img src="assets/readme/idle/evelyn-chevalier.webp?v=idle66" width="155" alt="Evelyn idle animation"></a><br>
       <b>「 Evelyn 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>60</sub><br>
-      <a href="#character-60-nahida"><img src="assets/readme/idle/nahida.webp" width="155" alt="Nahida idle animation"></a><br>
+      <a href="#character-60-nahida"><img src="assets/readme/idle/nahida.webp?v=idle66" width="155" alt="Nahida idle animation"></a><br>
       <b>「 Nahida 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>61</sub><br>
-      <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp" width="155" alt="Yunguo idle animation"></a><br>
+      <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp?v=idle66" width="155" alt="Yunguo idle animation"></a><br>
       <b>「 Yunguo 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp" width="155" alt="Mobai Cheongsam idle animation"></a><br>
+      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp?v=idle66" width="155" alt="Mobai Cheongsam idle animation"></a><br>
       <b>「 Mobai 」</b><br>
       <a href="#character-62-mobai"><kbd>62A · Original</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · Cheongsam</kbd></a>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>63</sub><br>
-      <a href="#character-63-yanagi"><img src="assets/readme/idle/yanagi.webp" width="155" alt="Yanagi idle animation"></a><br>
+      <a href="#character-63-yanagi"><img src="assets/readme/idle/yanagi.webp?v=idle66" width="155" alt="Yanagi idle animation"></a><br>
       <b>「 Yanagi 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>64</sub><br>
-      <a href="#character-64-mobius"><img src="assets/readme/idle/mobius.webp" width="155" alt="Mobius idle animation"></a><br>
+      <a href="#character-64-mobius"><img src="assets/readme/idle/mobius.webp?v=idle66" width="155" alt="Mobius idle animation"></a><br>
       <b>「 Mobius 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>65</sub><br>
-      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp" width="155" alt="Hugo Vlad idle animation"></a><br>
+      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp?v=idle66" width="155" alt="Hugo Vlad idle animation"></a><br>
       <b>「 Hugo&nbsp;Vlad 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>66</sub><br>
-      <a href="#character-66-lunar-vow-crimson-love"><img src="assets/readme/idle/lunar-vow-crimson-love.webp" width="155" alt="Luna idle animation"></a><br>
+      <a href="#character-66-lunar-vow-crimson-love"><img src="assets/readme/idle/lunar-vow-crimson-love.webp?v=idle66" width="155" alt="Luna idle animation"></a><br>
       <b>「 Luna 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>67</sub><br>
-      <a href="#character-67-medowlyn"><img src="assets/readme/idle/medowlyn.webp" width="155" alt="Medowlyn idle animation"></a><br>
+      <a href="#character-67-medowlyn"><img src="assets/readme/idle/medowlyn.webp?v=idle66" width="155" alt="Medowlyn idle animation"></a><br>
       <b>Medowlyn</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>68</sub><br>
-      <a href="#character-68-esassani"><img src="assets/readme/idle/esassani.webp" width="155" alt="Esassani idle animation"></a><br>
+      <a href="#character-68-esassani"><img src="assets/readme/idle/esassani.webp?v=idle66" width="155" alt="Esassani idle animation"></a><br>
       <b>Esassani</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>69</sub><br>
-      <a href="#character-69-glenn"><img src="assets/readme/idle/glenn.webp" width="155" alt="Glenn idle animation"></a><br>
+      <a href="#character-69-glenn"><img src="assets/readme/idle/glenn.webp?v=idle66" width="155" alt="Glenn idle animation"></a><br>
       <b>Glenn</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>70</sub><br>
-      <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="Pardofelis idle animation"></a><br>
+      <a href="#character-70-pardofelis"><img src="assets/readme/idle/pardofelis.webp?v=idle66" width="155" alt="Pardofelis idle animation"></a><br>
       <b>Pardofelis</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>71</sub><br>
-      <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp" width="155" alt="Stelle idle animation"></a><br>
+      <a href="#character-71-stelle"><img src="assets/readme/idle/stelle.webp?v=idle66" width="155" alt="Stelle idle animation"></a><br>
       <b>Stelle</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>72</sub><br>
-      <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp" width="155" alt="Navia idle animation"></a><br>
+      <a href="#character-72-navia"><img src="assets/readme/idle/navia.webp?v=idle66" width="155" alt="Navia idle animation"></a><br>
       <b>Navia</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>73</sub><br>
-      <a href="#character-73-mors"><img src="assets/readme/idle/mors.webp" width="155" alt="Mors idle animation"></a><br>
+      <a href="#character-73-mors"><img src="assets/readme/idle/mors.webp?v=idle66" width="155" alt="Mors idle animation"></a><br>
       <b>Mors</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>74</sub><br>
-      <a href="#character-74-frostia"><img src="assets/readme/idle/frostia.webp" width="155" alt="Frostia idle animation"></a><br>
+      <a href="#character-74-frostia"><img src="assets/readme/idle/frostia.webp?v=idle66" width="155" alt="Frostia idle animation"></a><br>
       <b>Frostia</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>75</sub><br>
-      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp" width="155" alt="Billy Kid idle animation"></a><br>
+      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp?v=idle66" width="155" alt="Billy Kid idle animation"></a><br>
       <b>Billy&nbsp;Kid</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>76</sub><br>
-      <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp" width="155" alt="Caelus idle animation"></a><br>
+      <a href="#character-76-caelus"><img src="assets/readme/idle/caelus.webp?v=idle66" width="155" alt="Caelus idle animation"></a><br>
       <b>Caelus</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>77</sub><br>
-      <a href="#character-77-neuvillette"><img src="assets/readme/idle/neuvillette.webp" width="155" alt="Neuvillette idle animation"></a><br>
+      <a href="#character-77-neuvillette"><img src="assets/readme/idle/neuvillette.webp?v=idle66" width="155" alt="Neuvillette idle animation"></a><br>
       <b>Neuvillette</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>78</sub><br>
-      <a href="#character-78-yoimiya"><img src="assets/readme/idle/yoimiya.webp" width="155" alt="Yoimiya idle animation"></a><br>
+      <a href="#character-78-yoimiya"><img src="assets/readme/idle/yoimiya.webp?v=idle66" width="155" alt="Yoimiya idle animation"></a><br>
       <b>Yoimiya</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>79</sub><br>
-      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp" width="155" alt="Eden idle animation"></a><br>
+      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp?v=idle66" width="155" alt="Eden idle animation"></a><br>
       <b>Eden</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>80</sub><br>
-      <a href="#character-80-isaki"><img src="assets/readme/idle/isaki.webp" width="155" alt="Isaki idle animation"></a><br>
+      <a href="#character-80-isaki"><img src="assets/readme/idle/isaki.webp?v=idle66" width="155" alt="Isaki idle animation"></a><br>
       <b>Isaki</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>81</sub><br>
-      <a href="#character-81-griseo"><img src="assets/readme/idle/griseo.webp" width="155" alt="Griseo idle animation"></a><br>
+      <a href="#character-81-griseo"><img src="assets/readme/idle/griseo.webp?v=idle66" width="155" alt="Griseo idle animation"></a><br>
       <b>Griseo</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>82</sub><br>
-      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp" width="155" alt="Qingyi idle animation"></a><br>
+      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp?v=idle66" width="155" alt="Qingyi idle animation"></a><br>
       <b>Qingyi</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>83</sub><br>
-      <a href="#character-83-herrscher-of-sentience"><img src="assets/readme/idle/herrscher-of-sentience.webp" width="155" alt="Herrscher of Sentience idle animation"></a><br>
+      <a href="#character-83-herrscher-of-sentience"><img src="assets/readme/idle/herrscher-of-sentience.webp?v=idle66" width="155" alt="Herrscher of Sentience idle animation"></a><br>
       <b>Herrscher of Sentience</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>84</sub><br>
-      <a href="#character-84-herrscher-of-the-void"><img src="assets/readme/idle/herrscher-of-the-void.webp" width="155" alt="Herrscher of the Void idle animation"></a><br>
+      <a href="#character-84-herrscher-of-the-void"><img src="assets/readme/idle/herrscher-of-the-void.webp?v=idle66" width="155" alt="Herrscher of the Void idle animation"></a><br>
       <b>Herrscher of the Void</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>85</sub><br>
-      <a href="#character-85-dainsleif"><img src="assets/readme/idle/dainsleif.webp" width="155" alt="Dainsleif idle animation"></a><br>
+      <a href="#character-85-dainsleif"><img src="assets/readme/idle/dainsleif.webp?v=idle66" width="155" alt="Dainsleif idle animation"></a><br>
       <b>Dainsleif</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>86</sub><br>
-      <a href="#character-86-feixiao"><img src="assets/readme/idle/feixiao.webp" width="155" alt="Feixiao idle animation"></a><br>
+      <a href="#character-86-feixiao"><img src="assets/readme/idle/feixiao.webp?v=idle66" width="155" alt="Feixiao idle animation"></a><br>
       <b>Feixiao</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>87</sub><br>
-      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp" width="155" alt="Klee idle animation"></a><br>
+      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp?v=idle66" width="155" alt="Klee idle animation"></a><br>
       <b>Klee</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>88</sub><br>
-      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp" width="155" alt="Welt idle animation"></a><br>
+      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp?v=idle66" width="155" alt="Welt idle animation"></a><br>
       <b>Welt</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>89</sub><br>
-      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp" width="155" alt="Himeko idle animation"></a><br>
+      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp?v=idle66" width="155" alt="Himeko idle animation"></a><br>
       <b>Himeko</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>90</sub><br>
-      <a href="#character-90-clorinde"><img src="assets/readme/idle/clorinde.webp" width="155" alt="Clorinde idle animation"></a><br>
+      <a href="#character-90-clorinde"><img src="assets/readme/idle/clorinde.webp?v=idle66" width="155" alt="Clorinde idle animation"></a><br>
       <b>Clorinde</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>91</sub><br>
-      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp" width="155" alt="Astra Yao idle animation"></a><br>
+      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp?v=idle66" width="155" alt="Astra Yao idle animation"></a><br>
       <b>Astra Yao</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>92</sub><br>
-      <a href="#character-92-sushang"><img src="assets/readme/idle/sushang.webp" width="155" alt="Li Sushang idle animation"></a><br>
+      <a href="#character-92-sushang"><img src="assets/readme/idle/sushang.webp?v=idle66" width="155" alt="Li Sushang idle animation"></a><br>
       <b>Li Sushang</b><br>
     </td>
     <td width="33%"></td>
@@ -656,7 +656,7 @@
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> golden eyes, purple forehead mark, teal-tipped hair, adeptal tattoo, jade ornaments, and Yaksha mask<br>
       <b>Mood:</b> vigilant and restrained, with a softer presence at desktop scale<br><br>
-      <a href="genshin-impact/xiao/xiao-2d.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-xiao"><b>Quick install</b></a> · <a href="genshin-impact/xiao/xiao-2d.zip">Desktop ZIP</a> · <a href="genshin-impact/xiao/xiao-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/xiao/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/xiao/2d/look-directions.png">16 look directions</a>
     </td>
@@ -678,7 +678,7 @@
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> cyan dragon horns, pointed ears, long dark hair, white draped sleeves, and jade-gold ornaments<br>
       <b>Mood:</b> cool, composed, and quietly elegant<br><br>
-      <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-dan-heng-imbibitor-lunae"><b>Quick install</b></a> · <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/look-directions.png">16 look directions</a>
     </td>
@@ -700,7 +700,7 @@
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> long silver hair, golden eyes, red ribbon, and a black-white-red-gold uniform<br>
       <b>Mood:</b> unhurried, observant, and confidently at ease<br><br>
-      <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-jing-yuan"><b>Quick install</b></a> · <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/jing-yuan/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/jing-yuan/2d/look-directions.png">16 look directions</a>
     </td>
@@ -722,7 +722,7 @@
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> amber eyes, formal long coat, and a warm brown-and-gold palette<br>
       <b>Mood:</b> steady, reassuring, and effortlessly dignified<br><br>
-      <a href="genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-zhongli"><b>Quick install</b></a> · <a href="genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/zhongli/zhongli-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/zhongli/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/zhongli/2d/look-directions.png">16 look directions</a>
     </td>
@@ -750,12 +750,14 @@ One character, two distinct visual editions:
   </tr>
   <tr>
     <td align="center">
-      <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip"><b>⬇️ Download 2D</b></a><br>
+      <b>2D</b><br>
+      <a href="docs/install.md#install-raiden-mei"><b>Quick install</b></a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/raiden-mei/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/raiden-mei/2d/look-directions.png">16 look directions</a>
     </td>
     <td align="center">
-      <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip"><b>⬇️ Download 3D style</b></a><br>
+      <b>3D-rendered</b><br>
+      <a href="docs/install.md#install-raiden-mei-3d"><b>Quick install</b></a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/raiden-mei/3d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/raiden-mei/3d/look-directions.png">16 look directions</a>
     </td>
@@ -779,7 +781,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> heterochromia, striped haori, and Kaburamaru curled close by<br>
       <b>Mood:</b> reserved, watchful, and sharply attentive<br><br>
-      <a href="others/obanai-iguro/obanai-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-obanai"><b>Quick install</b></a> · <a href="others/obanai-iguro/obanai-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="others/obanai-iguro/obanai-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/obanai/2d/contact-sheet.png">Animation sheet</a> ·
       <a href="assets/readme/qa/obanai/2d/direction-qa.png">16 look directions</a>
     </td>
@@ -801,7 +803,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> flowing sakura-pink hair, violet eyes, golden crown ornaments, gemstone earrings, and a red-white-black-purple shrine-maiden outfit<br>
       <b>Mood:</b> poised, playful, and quietly mischievous<br><br>
-      <a href="genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-yae-miko"><b>Quick install</b></a> · <a href="genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/yae-miko/yae-miko-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/yae-miko/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/yae-miko/2d/look-directions.png">16 look directions</a>
     </td>
@@ -823,7 +825,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> white bob with pale-cyan accents, teardrop-blue eyes, a crown-like navy hat, white ruffles, blue gems, and gold-trimmed Fontaine attire<br>
       <b>Mood:</b> poised and theatrical, with an irrepressibly playful spark<br><br>
-      <a href="genshin-impact/furina/furina-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-furina"><b>Quick install</b></a> · <a href="genshin-impact/furina/furina-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/furina/furina-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/furina/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/furina/2d/look-directions.png">16 look directions</a>
     </td>
@@ -845,7 +847,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> deep indigo-violet hair, an asymmetrical fringe veiling one eye, a violet-magenta gaze, a white-lilac-black outfit with flame motifs, and a katana kept close at her side<br>
       <b>Mood:</b> quiet and enigmatic, carrying the stillness of a distant storm<br><br>
-      <a href="honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-acheron"><b>Quick install</b></a> · <a href="honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/acheron/acheron-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/acheron/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/acheron/2d/look-directions.png">16 look directions</a>
     </td>
@@ -867,7 +869,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> charcoal-black bob with red inner layers, sleepy red eyes, a spiked maid headdress, monochrome industrial maidwear, and her unmistakable attached shark tail<br>
       <b>Mood:</b> laid-back and cool, with a quick, mischievous edge when the work starts moving<br><br>
-      <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-ellen-joe"><b>Quick install</b></a> · <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/ellen-joe/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/ellen-joe/2d/look-directions.png">16 look directions</a>
     </td>
@@ -889,7 +891,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> flower-shaped crimson eyes, a tall dark hat with its talisman plaque and plum-blossom branch, long dark-brown hair fading toward muted red, and a deep brown-black-red-gold uniform<br>
       <b>Mood:</b> bright, teasing, and fearless, with a playful spark even in the quietest moments<br><br>
-      <a href="genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-hu-tao"><b>Quick install</b></a> · <a href="genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/hu-tao/hu-tao-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/hu-tao/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/hu-tao/2d/look-directions.png">16 look directions</a>
     </td>
@@ -911,7 +913,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> silver-blue hair and a rear rosette bun, turquoise-to-violet eyes, a gold flower-tip halo, white feathered ear-wings, and a layered white, deep-indigo, lilac, and gold stage dress<br>
       <b>Mood:</b> serene and graceful, with the poised warmth of a singer ready to brighten the room<br><br>
-      <a href="honkai-star-rail/robin/robin-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-robin"><b>Quick install</b></a> · <a href="honkai-star-rail/robin/robin-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/robin/robin-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/robin/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/robin/2d/look-directions.png">16 look directions</a>
     </td>
@@ -933,7 +935,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> swept navy hair with a cool blue streak, warm tan skin, a pale-lilac visible eye, black eyepatch, white fur mantle, blue-violet split cape, and a dark cavalry uniform finished with gold details<br>
       <b>Mood:</b> relaxed and self-assured, with a playful edge that never loses sight of the room<br><br>
-      <a href="genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kaeya"><b>Quick install</b></a> · <a href="genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/kaeya/kaeya-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kaeya/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kaeya/2d/look-directions.png">16 look directions</a>
     </td>
@@ -955,7 +957,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> long pearly-silver hair with cool gray ends, pink-to-aqua eyes, a black headband, pale mint leaf ornament and navy bow, charcoal-and-gold cropped cape, orange-gold chest bow, mint layered dress, and white boots with teal accents<br>
       <b>Mood:</b> gentle and hopeful, with quiet courage beneath every small gesture<br><br>
-      <a href="honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-firefly"><b>Quick install</b></a> · <a href="honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/firefly/firefly-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/firefly/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/firefly/2d/look-directions.png">16 look directions</a>
     </td>
@@ -977,7 +979,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> tousled white hair, icy-blue eyes, a high-collar black-and-white combat coat with gold piping and buckles, cyan chest and belt accents, and an asymmetric armored sleeve<br>
       <b>Mood:</b> calm and formidable, carrying immense strength with an almost motionless sense of control<br><br>
-      <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kevin-kaslana"><b>Quick install</b></a> · <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/look-directions.png">16 look directions</a>
     </td>
@@ -999,7 +1001,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> pale icy-blue high ponytail and straight bangs, black-and-gold crown ornament, pink side ribbons, clear blue eyes, navy kimono dress with pale-blue layers, gold trim, sakura motifs, magenta waist cord, armored skirt panels, and an elegant folding fan<br>
       <b>Mood:</b> poised and gracious, carrying frost-blue refinement with a gentle warmth in every small gesture<br><br>
-      <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kamisato-ayaka"><b>Quick install</b></a> · <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kamisato-ayaka/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kamisato-ayaka/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1021,7 +1023,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> deep navy hair fading into violet-red tips, a single crimson eye beneath the fringe, a long black coat with gold fastenings and red lining, silver armor accents, bandaged hands, and a dark sword carried at his side<br>
       <b>Mood:</b> quiet and dangerous, with every restrained movement hinting at a will that refuses to break<br><br>
-      <a href="honkai-star-rail/blade/blade-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-blade"><b>Quick install</b></a> · <a href="honkai-star-rail/blade/blade-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/blade/blade-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/blade/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/blade/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1043,7 +1045,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> deep brown hair, turquoise eyes, a gold-and-pearl floral ornament, white shoulder drape, teal-and-navy dress with fine gold filigree, pink waist flower, long gloves, and an ornate blue ruan lute<br>
       <b>Mood:</b> serene and observant, carrying the quiet confidence of a scholar and the measured grace of a musician<br><br>
-      <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-ruan-mei"><b>Quick install</b></a> · <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/ruan-mei/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/ruan-mei/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1065,7 +1067,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> ivory-white hair with a vivid red streak, red-orange eyes, a compact scarf, an asymmetric black-red-cream samurai outfit, dark red hakama shorts, sandals, and a sheathed sword secured at his side<br>
       <b>Mood:</b> calm and attentive, carrying the quiet ease of a traveler and the steady resolve of a swordsman who listens to the wind<br><br>
-      <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kazuha-chibi"><b>Quick install</b></a> · <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kazuha-chibi/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kazuha-chibi/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1087,7 +1089,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> tall dark fox ears, navy-black hair, red eyes, a teal-white-black uniform, an asymmetric mechanical arm wrapped with a red cord, and a sheathed katana kept close at the hip<br>
       <b>Mood:</b> still and sharply attentive, with the contained presence of a swordmaster who never needs to hurry<br><br>
-      <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-miyabi"><b>Quick install</b></a> · <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/miyabi/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/miyabi/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1109,7 +1111,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> sandy-blond layered hair, magenta-to-cyan eyes, a teal teardrop earring, white fur collar, black-teal-gold tailored coat, white trousers, black gloves, violet bracelet, waist ornament, and attached blue tassels<br>
       <b>Mood:</b> poised and playfully self-assured, watching every turn with the calm of someone who already knows the odds<br><br>
-      <a href="honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-aventurine"><b>Quick install</b></a> · <a href="honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/aventurine/aventurine-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/aventurine/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/aventurine/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1131,7 +1133,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> pale icy-blue layered hair with a curled forelock and long ponytail, black-red qilin horns, violet-pink eyes, a gold throat bell, dark-brown bodice, asymmetrical white-and-gold front panel, white-to-cobalt sleeves, blue back panels, and a red braided waist cord with twin tassels<br>
       <b>Mood:</b> gentle and quietly attentive, with the composed patience of an adeptal secretary who notices every small detail<br><br>
-      <a href="genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-ganyu"><b>Quick install</b></a> · <a href="genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/ganyu/ganyu-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/ganyu/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/ganyu/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1153,7 +1155,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> layered pale blue-gray hair, luminous golden eyes, feather-like ornaments beside the head, a rigid gold halo with diamond-shaped points, an asymmetric white, cobalt, navy, and gold long coat, dark gloves, fitted trousers, and tall boots<br>
       <b>Mood:</b> serene and impeccably composed, carrying the quiet presence of a conductor who can guide a room without ever raising his voice<br><br>
-      <a href="honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-sunday"><b>Quick install</b></a> · <a href="honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/sunday/sunday-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/sunday/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/sunday/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1175,7 +1177,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> thick twin braids fading from pink to lime green, vivid green eyes, a white haori over her dark uniform, green striped socks, and sandals<br>
       <b>Mood:</b> warm, candid, and full of bright energy, with an affection that feels every bit as strong as her resolve<br><br>
-      <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-mitsuri-kanroji"><b>Quick install</b></a> · <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/mitsuri-kanroji/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/mitsuri-kanroji/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1197,7 +1199,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> layered wine-purple hair with long side locks, sunglasses resting on her crown, mauve-pink eyes, a white high-collar blouse, an asymmetric black-violet coat with web accents, dark tights with magenta thigh straps, wine-purple gloves, and black ankle boots<br>
       <b>Mood:</b> poised and enigmatic, with the unhurried confidence of someone who already knows how the scene will end<br><br>
-      <a href="honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kafka"><b>Quick install</b></a> · <a href="honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Kafka/kafka-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kafka/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kafka/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1219,7 +1221,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> layered pale-gold hair tied into a low side ponytail, green eyes, a navy-violet long coat with gold piping and shoulder capelet, a white ruffled shirt, rose cravat, lavender waistcoat, white gloves, charcoal trousers, and brown knee-high boots<br>
       <b>Mood:</b> polished and composed, with the quiet authority of someone already considering the next several moves<br><br>
-      <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-otto-apocalypse"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/otto-apocalypse/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/otto-apocalypse/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1241,7 +1243,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> pink twin-tails, black bow roots, lime-green eyes, cropped black-and-white streetwear, orange accents, mismatched stockings, heavy boots, a green Bangboo pouch, and an attached black case<br>
       <b>Mood:</b> sharp, charismatic, and streetwise, with the easy confidence of someone who can turn chaos into a deal<br><br>
-      <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-nicole-demara"><b>Quick install</b></a> · <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/nicole-demara/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/nicole-demara/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1263,7 +1265,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> short black bob with wine-red rear hair, pink rat ears, narrow green eyes, cream fur collar, blue-gray cropped jacket, tactical shorts, asymmetrical stockings and boots, red accents, and one long attached charcoal tail<br>
       <b>Mood:</b> poised, observant, and quietly dangerous, with a knowing expression that always seems one step ahead<br><br>
-      <a href="zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-jane-doe"><b>Quick install</b></a> · <a href="zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/jane-doe/jane-doe-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/jane-doe/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/jane-doe/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1285,7 +1287,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> short silver bob, black headband, amber eyes, lime-and-black tactical jacket, pleated skirt, asymmetrical stockings, sneakers, mechanical backpack rig, and an attached sheathed sword<br>
       <b>Mood:</b> calm, disciplined, and focused, with understated warmth behind her reserved expression<br><br>
-      <a href="zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-anby-demara"><b>Quick install</b></a> · <a href="zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/anby-demara/anby-demara-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/anby-demara/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/anby-demara/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1307,7 +1309,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> bright blue eyes, long white twin braids, star hair clip, white-and-black Valkyrie combat suit with orange accents, and a matched pair of compact pistols<br>
       <b>Mood:</b> bright, brave, and full of forward momentum, with the unmistakable confidence of a Valkyrie who never stops reaching for tomorrow<br><br>
-      <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kiana-kaslana"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kiana-kaslana/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kiana-kaslana/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1329,7 +1331,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> orange hair, vivid blue eyes, red hair ornament and earring, gray-and-white uniform, red scarf, asymmetric shoulder armor, dark gloves and boots, and Hydro Vision<br>
       <b>Mood:</b> confident, playful, and always ready for the next challenge, with a calm smile that keeps his competitive edge close at hand<br><br>
-      <a href="genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-tartaglia"><b>Quick install</b></a> · <a href="genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Tartaglia/tartaglia-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/tartaglia/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/tartaglia/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1351,7 +1353,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> blonde twin ponytails, red-orange eyes, red-and-black goggles, flame-accented cropped biker jacket, red scarf, pleated skirt, asymmetric boots, gold fittings, and an attached compact fuel backpack<br>
       <b>Mood:</b> lively, fearless, and warmly exuberant, with an irrepressible grin and the energy to turn every quiet moment into a celebration<br><br>
-      <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-burnice-white"><b>Quick install</b></a> · <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/burnice-white/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/burnice-white/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1373,7 +1375,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> dark twin tails, crimson bows, vivid magenta eyes, cheek beauty marks, a tilted fox mask, bell choker, and an ornate red-black-white stage outfit with gold cords and patterned sash ends<br>
       <b>Mood:</b> playful and theatrical, with a sly smile that makes every desktop moment feel like part of the performance<br><br>
-      <a href="honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-sparkle"><b>Quick install</b></a> · <a href="honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Sparkle/sparkle-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/sparkle/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/sparkle/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1395,7 +1397,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> teal eyes, navy hair with teal-tipped braids, green bard cap with cream flower and feather, green-and-cream cape, white ruffled shirt, green shorts, white tights, brown shoes, and an attached wooden lyre<br>
       <b>Mood:</b> bright and easygoing, with the playful charm of a bard who always seems to bring a little breeze with him<br><br>
-      <a href="genshin-impact/Venti/venti-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-venti"><b>Quick install</b></a> · <a href="genshin-impact/Venti/venti-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Venti/venti-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/venti/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/venti/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1417,7 +1419,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> cyan eyes, red rectangular glasses, slate blue-violet hair, a low side ponytail with a red bead, blue-and-white Accipiter combat tunic, dark fitted trousers, and brown lace-up boots<br>
       <b>Mood:</b> calm and disciplined, with the measured confidence of a martial artist who never wastes a movement<br><br>
-      <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-fu-hua"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/fu-hua/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/fu-hua/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1439,7 +1441,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> tousled dark teal hair, dark sunglasses, a long red scarf, charcoal biker jacket, dark green trousers, gold hardware, armored boots, and an oversized gold mechanical gauntlet<br>
       <b>Mood:</b> coolheaded, self-assured, and quietly competitive<br><br>
-      <a href="zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-lighter"><b>Quick install</b></a> · <a href="zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Lighter/lighter-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/lighter/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/lighter/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1461,7 +1463,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> violet eyes, long braided purple hair, violet flower hairpiece with gold ornaments, red neck ribbon, layered white-and-violet Inazuman robes, braided obi cords, and purple-gold trim<br>
       <b>Mood:</b> serene and authoritative, with a calm gaze and an unmistakable Electro presence<br><br>
-      <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-raiden-shogun"><b>Quick install</b></a> · <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/raiden-shogun/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/raiden-shogun/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1483,7 +1485,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> silver-gray drill twin-tails, large navy bows, gray eyes, a deep-blue military jacket and pleated skirt, red accents, gold shoulder braid, white mechanical gauntlets, and white-red armored boots<br>
       <b>Mood:</b> calm, exacting, and quietly resolute<br><br>
-      <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-bronya-zaychik"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/bronya-zaychik/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/bronya-zaychik/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1505,7 +1507,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> amber-red eyes, charcoal-black high ponytail with an orange-red streak, a cropped blue Public Security jacket, silver shoulder armor, black combat uniform, lime accents, armored boots, holster, and sidearm<br>
       <b>Mood:</b> disciplined, alert, and quietly dependable<br><br>
-      <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-zhu-yuan"><b>Quick install</b></a> · <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/zhu-yuan/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/zhu-yuan/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1527,7 +1529,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> short blue-black bob with cobalt-violet tips, bright blue eyes, white short sleeves, a deep-cobalt fitted vest dress, layered navy-violet butterfly skirt, white thigh-highs, and dark Mary Jane shoes<br>
       <b>Mood:</b> gentle and soft-spoken, with quiet courage beneath her calm gaze<br><br>
-      <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-seele-vollerei"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/seele-vollerei/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/seele-vollerei/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1549,7 +1551,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> long lavender hair, violet eyes, a black-and-lilac gothic dress, layered ruffles, dark stockings, flower accents, and her lilac parasol<br>
       <b>Mood:</b> poised and elegant, with a quietly mischievous charm<br><br>
-      <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-vivian-banshee"><b>Quick install</b></a> · <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/vivian-banshee/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/vivian-banshee/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1571,7 +1573,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> broad white fedora with a black band, narrow crimson eyes, short wavy black hair with curled cheek locks, fitted black tailoring, loose white trousers, and black dress shoes<br>
       <b>Mood:</b> immaculate composure edged with quiet menace<br><br>
-      <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kibutsuji-muzan"><b>Quick install</b></a> · <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kibutsuji-muzan/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kibutsuji-muzan/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1593,7 +1595,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> layered silver-white hair with long curled side locks, vivid cyan-blue eyes, a fitted dark bodice, black gloves, gold cross trim, a tiered white ruffled skirt, pale stockings, and dark ankle boots with gold accents<br>
       <b>Mood:</b> small but resolute, with the calm bearing of a tiny commander<br><br>
-      <a href="honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-theresa"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Theresa/theresa-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/theresa/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/theresa/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1615,7 +1617,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> swept white hair, pointed ears, a large silver-white tail, red eyes, black formalwear, a crimson tie, armored gloves, and mechanical boots<br>
       <b>Mood:</b> impeccably composed, precise, and quietly considerate<br><br>
-      <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-von-lycaon"><b>Quick install</b></a> · <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/von-lycaon/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/von-lycaon/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1637,7 +1639,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> pale lavender-white hair, half-lidded amber-magenta eyes, a butterfly-trimmed violet veil, an ornate purple-black bodysuit, long gloves, patterned sheer stockings, and pointed black boots<br>
       <b>Mood:</b> poised and enigmatic, with the calm gaze of someone who already knows how the story ends<br><br>
-      <a href="honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-black-swan"><b>Quick install</b></a> · <a href="honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Black%20Swan/black-swan-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/black-swan/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/black-swan/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1659,7 +1661,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> a broad indigo-and-gold kasa with turquoise ribbons, violet eyes, an indigo bob, layered navy-and-white robes, and a turquoise chest ornament<br>
       <b>Mood:</b> sharp-eyed and self-possessed, with a light step and a guarded smile<br><br>
-      <a href="genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-wanderer"><b>Quick install</b></a> · <a href="genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Wanderer/wanderer-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/wanderer/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/wanderer/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1681,7 +1683,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> a silver-white braid, blue eyes, cross-shaped hair clips, a white pleated dress and a black jacket with red trim<br>
       <b>Mood:</b> Calm and quick to smile.<br><br>
-      <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-kallen-kaslana"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/kallen-kaslana/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/kallen-kaslana/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1703,7 +1705,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> silver-white hair, red eyes, a navy-and-white dress, a red hip ribbon and an ice-blue sword<br>
       <b>Mood:</b> Quiet and watchful, with an unhurried gaze.<br><br>
-      <a href="honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-jingliu"><b>Quick install</b></a> · <a href="honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Jingliu/jingliu-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/jingliu/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/jingliu/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1725,7 +1727,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> pale-gold hair, turquoise eyes, a small gold star at his neck, and a white-and-navy coat with gold trim<br>
       <b>Mood:</b> Quietly curious, always noticing the little things.<br><br>
-      <a href="genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-albedo"><b>Quick install</b></a> · <a href="genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Albedo/albedo-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/albedo/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/albedo/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1747,7 +1749,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> tousled navy hair, golden eyes, a yellow headband, asymmetric tactical sleeves, and teal waist layers<br>
       <b>Mood:</b> Easygoing, with a watchful glint beneath the fringe.<br><br>
-      <a href="zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-asaba-harumasa"><b>Quick install</b></a> · <a href="zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/asaba-harumasa/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/asaba-harumasa/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1769,7 +1771,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> an ash-brown bob, a wine-red eye, a rose-trimmed maid headband, and a black-and-white frilled dress<br>
       <b>Mood:</b> Soft-spoken and composed, with a watchful eye.<br><br>
-      <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip"><b>⬇️ Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-rita-rossweisse"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/rita-rossweisse/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/rita-rossweisse/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1791,7 +1793,7 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> silver-gray hair, a blue-tipped ponytail, violet goggles and a fur-collared cropped jacket<br>
       <b>Mood:</b> Relaxed, with a competitive streak.<br><br>
-      <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-silver-wolf"><b>Quick install</b></a> · <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/silver-wolf/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/silver-wolf/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1808,12 +1810,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/diluc.webp" width="190" alt="Diluc idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/diluc.webp?v=idle66" width="190" alt="Diluc idle animation"></td>
     <td>
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> crimson hair in a low ponytail, red eyes, a black fur-collared coat and an off-white waistcoat<br>
       <b>Mood:</b> Reserved, watchful, and steady.<br><br>
-      <a href="genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-diluc"><b>Quick install</b></a> · <a href="genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Diluc/diluc-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/diluc/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/diluc/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1830,12 +1832,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/march-7th.webp" width="190" alt="March 7th idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/march-7th.webp?v=idle66" width="190" alt="March 7th idle animation"></td>
     <td>
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> pink hair, pink-and-blue eyes, a blue-and-white outfit, and a turquoise camera at her hip<br>
       <b>Mood:</b> cheerful and curious, always spotting something worth a photo<br><br>
-      <a href="honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-march-7th"><b>Quick install</b></a> · <a href="honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/March%207th/march-7th-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/march-7th/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/march-7th/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1852,12 +1854,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/caesar-king.webp" width="190" alt="Caesar idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/caesar-king.webp?v=idle66" width="190" alt="Caesar idle animation"></td>
     <td>
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> sage-green hair, amber eyes, a black-and-red fur-collared biker outfit, a mechanical left arm, a gold-star belt, and pale ankle boots<br>
       <b>Mood:</b> Warm and confident.<br><br>
-      <a href="zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-caesar-king"><b>Quick install</b></a> · <a href="zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Caesar%20King/caesar-king-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/caesar-king/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/caesar-king/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1874,12 +1876,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/durandal.webp" width="190" alt="Durandal idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/durandal.webp?v=idle66" width="190" alt="Durandal idle animation"></td>
     <td>
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> long blonde hair with peach-pink tips, blue eyes, orange sunglasses, a blue summer top and white shorts<br>
       <b>Mood:</b> Calm, with an easy smile.<br><br>
-      <a href="honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-durandal"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Durandal/durandal-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/durandal/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/durandal/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1896,12 +1898,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/arlecchino.webp" width="190" alt="Arlecchino idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/arlecchino.webp?v=idle66" width="190" alt="Arlecchino idle animation"></td>
     <td>
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> silver hair with a black fringe, red cross-shaped pupils, a white formal coat with crimson lining, dark trousers and pointed boots<br>
       <b>Mood:</b> Composed, with a measured gaze.<br><br>
-      <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-arlecchino"><b>Quick install</b></a> · <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Arlecchino/arlecchino-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/arlecchino/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/arlecchino/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1918,12 +1920,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp?v=59" width="190" alt="Yae Sakura idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-sakura.webp?v=idle66" width="190" alt="Yae Sakura idle animation"></td>
     <td>
       <b>Style:</b> 2D anime sticker<br>
       <b>Signature details:</b> cherry-pink hair, tall fox ears, violet-blue eyes, white and crimson shrine attire, a fox mask and a sheathed katana at her hips<br>
       <b>Mood:</b> Gentle and watchful.<br><br>
-      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-yae-sakura"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1940,12 +1942,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/evelyn-chevalier.webp" width="190" alt="Evelyn idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/evelyn-chevalier.webp?v=idle66" width="190" alt="Evelyn idle animation"></td>
     <td>
       <b>Style:</b> 2D anime chibi<br>
       <b>Signature details:</b> a blonde braid and ponytail, violet eyes, a gold tie, black trousers, and a red-lined cape<br>
       <b>Mood:</b> Calm and alert.<br><br>
-      <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-evelyn-chevalier"><b>Quick install</b></a> · <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/evelyn-chevalier/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/evelyn-chevalier/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1962,12 +1964,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/nahida.webp" width="190" alt="Nahida idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/nahida.webp?v=idle66" width="190" alt="Nahida idle animation"></td>
     <td>
       <b>Style:</b> 2D anime chibi<br>
       <b>Signature details:</b> silver-green hair, clover-patterned eyes, pointed ears, and a white, green and gold leaf dress<br>
       <b>Mood:</b> Gentle and curious, with a quiet tilt of the head.<br><br>
-      <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-nahida"><b>Quick install</b></a> · <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Nahida/nahida-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/nahida/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/nahida/2d/look-directions.png">16 look directions</a>
     </td>
@@ -1984,12 +1986,12 @@ The 3D edition describes the rendered look. Like every pet here, it is delivered
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yunguo.webp" width="190" alt="Yunguo idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yunguo.webp?v=idle66" width="190" alt="Yunguo idle animation"></td>
     <td>
       <b>Style:</b> 2D storybook cartoon<br>
       <b>Signature details:</b> a curled orange forelock, cream-edged ears, ribbon-tied braids, a teal pinafore and a fluffy red-panda tail<br>
       <b>Mood:</b> Shy at first, quick to perk up.<br><br>
-      <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-yunguo"><b>Quick install</b></a> · <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Yunguo/yunguo-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/yunguo/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/yunguo/2d/look-directions.png">16 look directions</a>
     </td>
@@ -2010,19 +2012,21 @@ Two outfits, the same warm storybook look.
 <table>
   <tr><th align="center">62A · Original</th><th align="center">62B · Cheongsam</th></tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp" width="190" alt="Mobai Original idle animation"></td>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp" width="190" alt="Mobai Cheongsam idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp?v=idle66" width="190" alt="Mobai Original idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp?v=idle66" width="190" alt="Mobai Cheongsam idle animation"></td>
   </tr>
   <tr>
     <td align="center">
       <sub>A jade-green jacket and a small brown cap.</sub><br><br>
-      <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><b>Download Original</b></a><br>
+      <b>2D · Original</b><br>
+      <a href="docs/install.md#install-mobai"><b>Quick install</b></a> · <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Mobai/mobai-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/mobai/2d/look-directions.png">16 look directions</a>
     </td>
     <td align="center">
       <sub>A floral ivory cheongsam, straw hat, sunglasses and round fan.</sub><br><br>
-      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><b>Download Cheongsam</b></a><br>
+      <b>2D · Cheongsam</b><br>
+      <a href="docs/install.md#install-mobai-cheongsam"><b>Quick install</b></a> · <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/mobai-cheongsam/2d/look-directions.png">16 look directions</a>
     </td>
@@ -2039,12 +2043,12 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yanagi.webp" width="190" alt="Yanagi idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yanagi.webp?v=idle66" width="190" alt="Yanagi idle animation"></td>
     <td>
       <b>Style:</b> 2D anime chibi<br>
       <b>Signature details:</b> long pink hair, black glasses, violet eyes, a white blouse and dark asymmetric skirt, with teal Section 6 details<br>
       <b>Mood:</b> A quiet smile and an attentive glance.<br><br>
-      <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-yanagi"><b>Quick install</b></a> · <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Yanagi/yanagi-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/yanagi/2d/look-directions.png">16 look directions</a>
     </td>
@@ -2061,12 +2065,12 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobius.webp" width="190" alt="Mobius idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobius.webp?v=idle66" width="190" alt="Mobius idle animation"></td>
     <td>
       <b>Style:</b> 2D anime chibi<br>
       <b>Signature details:</b> wavy pale-green hair, a black-and-gold crown, mint eyes, and a white-and-black outfit with dark gloves<br>
       <b>Mood:</b> A knowing smile and a watchful glance.<br><br>
-      <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-mobius"><b>Quick install</b></a> · <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/mobius/mobius-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/mobius/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/mobius/2d/look-directions.png">16 look directions</a>
     </td>
@@ -2083,12 +2087,12 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp" width="190" alt="Hugo Vlad idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp?v=idle66" width="190" alt="Hugo Vlad idle animation"></td>
     <td>
       <b>Style:</b> 2D anime chibi<br>
       <b>Signature details:</b> a blond ponytail, mismatched eyes, an indigo tailcoat, and sun-and-moon brooches<br>
       <b>Mood:</b> A slight smirk, even at rest.<br><br>
-      <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-hugo-vlad"><b>Quick install</b></a> · <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/hugo-vlad/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/hugo-vlad/2d/look-directions.png">16 look directions</a>
     </td>
@@ -2105,12 +2109,12 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/lunar-vow-crimson-love.webp" width="190" alt="Luna idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/lunar-vow-crimson-love.webp?v=idle66" width="190" alt="Luna idle animation"></td>
     <td>
       <b>Style:</b> 2D anime chibi · Lunar Vow: Crimson Love<br>
       <b>Signature details:</b> long silver hair, ruby eyes, and a crimson rose pinned to a black dress with scarlet hems<br>
       <b>Mood:</b> A soft smile and a steady gaze.<br><br>
-      <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-lunar-vow-crimson-love"><b>Quick install</b></a> · <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/qa/lunar-vow-crimson-love/2d/contact-sheet-extended.png">Animation sheet</a> ·
       <a href="assets/readme/qa/lunar-vow-crimson-love/2d/look-directions.png">16 look directions</a>
     </td>
@@ -2127,11 +2131,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/medowlyn.webp" width="190" alt="Medowlyn idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/medowlyn.webp?v=idle66" width="190" alt="Medowlyn idle animation"></td>
     <td>
       <b>2D storybook · Petit Planet</b><br>
       Medowlyn designs plush toys. Look for her blue gingham bow, buttoned sewing pouch, and mismatched socks.<br><br>
-      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-medowlyn"><b>Quick install</b></a> · <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Medowlyn/medowlyn-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/medowlyn/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/medowlyn/look-directions.png">16 look directions</a>
     </td>
@@ -2148,11 +2152,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/esassani.webp" width="190" alt="Esassani idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/esassani.webp?v=idle66" width="190" alt="Esassani idle animation"></td>
     <td>
       <b>2D storybook · Petit Planet</b><br>
       The Starsea racer wears her goggles between her star-speckled ears. A gold star pins her cream scarf.<br><br>
-      <a href="tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-esassani"><b>Quick install</b></a> · <a href="tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Esassani/esassani-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/esassani/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/esassani/look-directions.png">16 look directions</a>
     </td>
@@ -2169,11 +2173,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/glenn.webp" width="190" alt="Glenn idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/glenn.webp?v=idle66" width="190" alt="Glenn idle animation"></td>
     <td>
       <b>2D storybook · Petit Planet</b><br>
       Glenn runs the neighborhood shop. You’ll spot him by the feather in his cap and the cream stars on his bushy tail.<br><br>
-      <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-glenn"><b>Quick install</b></a> · <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Glenn/glenn-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/glenn/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/glenn/look-directions.png">16 look directions</a>
     </td>
@@ -2190,11 +2194,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/pardofelis.webp" width="190" alt="Pardofelis idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/pardofelis.webp?v=idle66" width="190" alt="Pardofelis idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai Impact 3rd</b><br>
       Cat ears, a violet sash, and a lilac-tipped tail make Pardofelis easy to spot. Look closer for her two-tone eyes.<br><br>
-      <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-pardofelis"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/pardofelis/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/pardofelis/look-directions.png">16 look directions</a>
     </td>
@@ -2211,11 +2215,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/stelle.webp" width="190" alt="Stelle idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/stelle.webp?v=idle66" width="190" alt="Stelle idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai: Star Rail</b><br>
       Stelle’s black coat has gold trim, and her ash-gray hair frames a pair of amber eyes. Her coat tails swing out as she runs.<br><br>
-      <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-stelle"><b>Quick install</b></a> · <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Stelle/stelle-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/stelle/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/stelle/look-directions.png">16 look directions</a>
     </td>
@@ -2232,11 +2236,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/navia.webp" width="190" alt="Navia idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/navia.webp?v=idle66" width="190" alt="Navia idle animation"></td>
     <td>
       <b>2D anime sticker · Genshin Impact</b><br>
       A blue rose sits on Navia’s wide-brimmed hat. Her blonde curls and black-and-gold skirt swing with each stride.<br><br>
-      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-navia"><b>Quick install</b></a> · <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Navia/navia-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/navia/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/navia/look-directions.png">16 look directions</a>
     </td>
@@ -2253,11 +2257,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mors.webp" width="190" alt="Mors idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mors.webp?v=idle66" width="190" alt="Mors idle animation"></td>
     <td>
       <b>2D storybook · Petit Planet</b><br>
       A brass-rimmed blue lens sits on Mors’s navy cap. His ivory coat opens over a teal vest, with a finned tail peeking out behind him.<br><br>
-      <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-mors"><b>Quick install</b></a> · <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Mors/mors-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/mors/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/mors/look-directions.png">16 look directions</a>
     </td>
@@ -2274,11 +2278,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/frostia.webp" width="190" alt="Frostia idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/frostia.webp?v=idle66" width="190" alt="Frostia idle animation"></td>
     <td>
       <b>2D storybook · Petit Planet</b><br>
       A blue flower sits on Frostia’s tiny crescent hat. Her peach curls and fan-shaped tail offset a midnight-blue dress full of stars.<br><br>
-      <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-frostia"><b>Quick install</b></a> · <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Frostia/frostia-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/frostia/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/frostia/look-directions.png">16 look directions</a>
     </td>
@@ -2295,11 +2299,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp" width="190" alt="Billy Kid idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp?v=idle66" width="190" alt="Billy Kid idle animation"></td>
     <td>
       <b>2D anime sticker · Zenless Zone Zero</b><br>
       White spikes, a red biker jacket, and two yellow lights in a steel mask. Look for the silver plate on Billy’s right knee as he runs.<br><br>
-      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-billy-kid"><b>Quick install</b></a> · <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/billy-kid/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/billy-kid/look-directions.png">16 look directions</a>
     </td>
@@ -2316,11 +2320,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/caelus.webp" width="190" alt="Caelus idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/caelus.webp?v=idle66" width="190" alt="Caelus idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai: Star Rail</b><br>
       Ash-gray hair, amber eyes, and a long black coat trimmed in gold. When he’s working, Caelus glances down to adjust his glove.<br><br>
-      <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-caelus"><b>Quick install</b></a> · <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Caelus/caelus-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/caelus/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/caelus/look-directions.png">16 look directions</a>
     </td>
@@ -2337,11 +2341,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/neuvillette.webp" width="190" alt="Neuvillette idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/neuvillette.webp?v=idle66" width="190" alt="Neuvillette idle animation"></td>
     <td>
       <b>2D anime sticker · Genshin Impact</b><br>
       Silver hair, pale violet eyes, and a gold-trimmed court coat. When Neuvillette gets to work, he straightens his ruffled cuff.<br><br>
-      <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-neuvillette"><b>Quick install</b></a> · <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/neuvillette/neuvillette-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/neuvillette/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/neuvillette/look-directions.png">16 look directions</a>
     </td>
@@ -2358,11 +2362,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yoimiya.webp" width="190" alt="Yoimiya idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yoimiya.webp?v=idle66" width="190" alt="Yoimiya idle animation"></td>
     <td>
       <b>2D anime sticker · Genshin Impact</b><br>
       Inazuma’s fireworks maker has a golden ponytail and a big red rope bow. When she gets to work, she tightens the wrap on her left arm.<br><br>
-      <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-yoimiya"><b>Quick install</b></a> · <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Yoimiya/yoimiya-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/yoimiya/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/yoimiya/look-directions.png">16 look directions</a>
     </td>
@@ -2379,11 +2383,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp" width="190" alt="Eden idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp?v=idle66" width="190" alt="Eden idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai Impact 3rd</b><br>
       Wine-red hair, a gold feather, and a dark stage costume lined in red. When Eden gets to work, she adjusts her flower-shaped cuff.<br><br>
-      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-eden"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Eden/eden-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/eden/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/eden/look-directions.png">16 look directions</a>
     </td>
@@ -2400,11 +2404,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/isaki.webp" width="190" alt="Isaki idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/isaki.webp?v=idle66" width="190" alt="Isaki idle animation"></td>
     <td>
       <b>2D storybook · Petit Planet</b><br>
       Before he gets to work, Isaki gives his orange neckerchief a little tug. A gold beetle peeks out just below the knot.<br><br>
-      <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-isaki"><b>Quick install</b></a> · <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="tiny%20planet/Isaki/isaki-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/isaki/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/isaki/look-directions.png">16 look directions</a>
     </td>
@@ -2421,11 +2425,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/griseo.webp" width="190" alt="Griseo idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/griseo.webp?v=idle66" width="190" alt="Griseo idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai Impact 3rd</b><br>
       When work begins, Griseo traces a curve in the air with one finger. She rests a finger on her chin and tilts her head to study it.<br><br>
-      <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-griseo"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Griseo/griseo-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/griseo/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/griseo/look-directions.png">16 look directions</a>
     </td>
@@ -2442,11 +2446,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp" width="190" alt="Qingyi idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp?v=idle66" width="190" alt="Qingyi idle animation"></td>
     <td>
       <b>2D anime sticker · Zenless Zone Zero</b><br>
       Qingyi taps her wrist guard twice, then gets to work. When it’s time to check the result, she rests a hand under her chin and looks it over.<br><br>
-      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-qingyi"><b>Quick install</b></a> · <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Qingyi/qingyi-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/qingyi/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/qingyi/look-directions.png">16 look directions</a>
     </td>
@@ -2463,11 +2467,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-sentience.webp" width="190" alt="Herrscher of Sentience idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-sentience.webp?v=idle66" width="190" alt="Herrscher of Sentience idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai Impact 3rd</b><br>
       The Herrscher of Sentience brings her palms together and closes her eyes. One slip, and that knowing grin turns into a facepalm.<br><br>
-      <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-herrscher-of-sentience"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/herrscher-of-sentience/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/herrscher-of-sentience/look-directions.png">16 look directions</a>
     </td>
@@ -2484,11 +2488,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-the-void.webp" width="190" alt="Herrscher of the Void idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/herrscher-of-the-void.webp?v=idle66" width="190" alt="Herrscher of the Void idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai Impact 3rd</b><br>
       The Herrscher of the Void studies her open palm, curls her fingers into a fist, then lets go. A hand under her chin means she’s looking over your work.<br><br>
-      <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-herrscher-of-the-void"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/herrscher-of-the-void/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/herrscher-of-the-void/look-directions.png">16 look directions</a>
     </td>
@@ -2505,11 +2509,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/dainsleif.webp" width="190" alt="Dainsleif idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/dainsleif.webp?v=idle66" width="190" alt="Dainsleif idle animation"></td>
     <td>
       <b>2D anime sticker · Genshin Impact</b><br>
       Dainsleif tightens his glove before getting to work. When he checks the result, he rests a hand on his chin, looks it over from both sides, then gives a small nod.<br><br>
-      <a href="genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-dainsleif"><b>Quick install</b></a> · <a href="genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Dainsleif/dainsleif-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/dainsleif/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/dainsleif/look-directions.png">16 look directions</a>
     </td>
@@ -2526,11 +2530,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/feixiao.webp" width="190" alt="Feixiao idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/feixiao.webp?v=idle66" width="190" alt="Feixiao idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai: Star Rail</b><br>
       When Feixiao hits a snag, her ears droop before she bows her head. A moment later, they spring right back up.<br><br>
-      <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-feixiao"><b>Quick install</b></a> · <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Feixiao/feixiao-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/feixiao/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/feixiao/look-directions.png">16 look directions</a>
     </td>
@@ -2547,11 +2551,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp" width="190" alt="Klee idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp?v=idle66" width="190" alt="Klee idle animation"></td>
     <td>
       <b>2D anime sticker · Genshin Impact</b><br>
       Klee crouches, springs up with both knees tucked, and lands on the very same spot. The white feather on her cap bobs along for the ride.<br><br>
-      <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-klee"><b>Quick install</b></a> · <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Klee/klee-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/klee/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/klee/look-directions.png">16 look directions</a>
     </td>
@@ -2568,11 +2572,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp" width="190" alt="Welt idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp?v=idle66" width="190" alt="Welt idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai: Star Rail</b><br>
       Welt nudges his glasses up with one finger, gives the result a second look, then closes his eyes for a little nod.<br><br>
-      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-welt"><b>Quick install</b></a> · <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Welt/welt-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/welt/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/welt/look-directions.png">16 look directions</a>
     </td>
@@ -2589,11 +2593,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp" width="190" alt="Himeko idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp?v=idle66" width="190" alt="Himeko idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai: Star Rail</b><br>
       Himeko cradles her coffee in both hands and closes her eyes for a sip. When she tilts her head and holds out a hand, it’s your turn.<br><br>
-      <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-himeko"><b>Quick install</b></a> · <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-star-rail/Himeko/himeko-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/himeko/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/himeko/look-directions.png">16 look directions</a>
     </td>
@@ -2610,11 +2614,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/clorinde.webp" width="190" alt="Clorinde idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/clorinde.webp?v=idle66" width="190" alt="Clorinde idle animation"></td>
     <td>
       <b>2D anime sticker · Genshin Impact</b><br>
       Clorinde touches the brim of her hat in greeting. Between duels, she closes her eyes for a sip of tea.<br><br>
-      <a href="genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-clorinde"><b>Quick install</b></a> · <a href="genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="genshin-impact/Clorinde/clorinde-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/clorinde/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/clorinde/look-directions.png">16 look directions</a>
     </td>
@@ -2631,11 +2635,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp" width="190" alt="Astra Yao idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp?v=idle66" width="190" alt="Astra Yao idle animation"></td>
     <td>
       <b>2D anime sticker · Zenless Zone Zero</b><br>
       Astra Yao blows you a kiss with a wink. When she picks up her gold microphone, she closes her eyes for a few bars.<br><br>
-      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-astra-yao"><b>Quick install</b></a> · <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/astra-yao/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/astra-yao/look-directions.png">16 look directions</a>
     </td>
@@ -2652,11 +2656,11 @@ Two outfits, the same warm storybook look.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sushang.webp" width="190" alt="Li Sushang idle animation"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sushang.webp?v=idle66" width="190" alt="Li Sushang idle animation"></td>
     <td>
       <b>2D anime sticker · Honkai Impact 3rd</b><br>
       Li Sushang cups a fist in her palm and bows with a smile. When work begins, she closes her eyes and traces a sword gesture with two fingers.<br><br>
-      <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="docs/install.md#install-sushang"><b>Quick install</b></a> · <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip">Desktop ZIP</a> · <a href="honkai-impact-3rd/Sushang/sushang-2d-web.png">Web PNG</a><br>
       <a href="assets/readme/sheets/sushang/animations.png">Animation sheet</a> ·
       <a href="assets/readme/sheets/sushang/look-directions.png">16 look directions</a>
     </td>
@@ -2673,37 +2677,39 @@ Two outfits, the same warm storybook look.
 
 ## Downloads
 
-The packages are grouped by series. Open a group to see its characters and download links.
+Open a series and choose **Quick install**. Copy the full link for your edition into your browser’s address bar, press Enter, then confirm in the desktop app.
+
+Prefer to pick by portrait? [Download the desktop install list](docs/quick-install.zip), unzip it and open `Install.en.html` in your browser. Select a character to start the install.
 
 <a id="downloads-genshin-impact"></a>
 <details>
 <summary><b>Genshin Impact</b> · 23 companions　<kbd>Open</kbd></summary>
 
-| Character | Edition | Pet ID | Package |
-| --- | --- | --- | --- |
-| Xiao | 2D | `xiao` | [Download ZIP](genshin-impact/xiao/xiao-2d.zip) |
-| Zhongli | 2D | `zhongli` | [Download ZIP](genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip) |
-| Yae Miko | 2D | `yae-miko` | [Download ZIP](genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip) |
-| Furina | 2D | `furina` | [Download ZIP](genshin-impact/furina/furina-2d-codex-pet-v2.zip) |
-| Hu Tao | 2D | `hu-tao` | [Download ZIP](genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip) |
-| Kaeya | 2D | `kaeya` | [Download ZIP](genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip) |
-| Kamisato Ayaka | 2D | `kamisato-ayaka` | [Download ZIP](genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip) |
-| Kaedehara Kazuha | 2D | `kazuha-chibi` | [Download ZIP](genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip) |
-| Ganyu | 2D | `ganyu` | [Download ZIP](genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip) |
-| Tartaglia | 2D | `tartaglia` | [Download ZIP](genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip) |
-| Venti | 2D | `venti` | [Download ZIP](genshin-impact/Venti/venti-2d-codex-pet-v2.zip) |
-| Raiden Shogun | 2D | `raiden-shogun` | [Download ZIP](genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip) |
-| Wanderer | 2D | `wanderer` | [Download ZIP](genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip) |
-| Albedo | 2D | `albedo` | [Download ZIP](genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip) |
-| Diluc | 2D | `diluc` | [Download ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
-| Arlecchino | 2D | `arlecchino` | [Download ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
-| Nahida | 2D | `nahida` | [Download ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
-| Navia | 2D | `navia` | [Download ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
-| Neuvillette | 2D | `neuvillette` | [Download ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
-| Yoimiya | 2D | `yoimiya` | [Download ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
-| Dainsleif | 2D | `dainsleif` | [Download ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) |
-| Klee | 2D | `klee` | [Download ZIP](genshin-impact/Klee/klee-2d-codex-pet-v2.zip) |
-| Clorinde | 2D | `clorinde` | [Download ZIP](genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip) |
+| Character | Edition | Pet ID | Desktop | Web |
+| --- | --- | --- | --- | --- |
+| Xiao | 2D | `xiao` | [Quick install](docs/install.md#install-xiao) · [ZIP](genshin-impact/xiao/xiao-2d.zip) | [PNG](genshin-impact/xiao/xiao-2d-web.png) |
+| Zhongli | 2D | `zhongli` | [Quick install](docs/install.md#install-zhongli) · [ZIP](genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip) | [PNG](genshin-impact/zhongli/zhongli-2d-web.png) |
+| Yae Miko | 2D | `yae-miko` | [Quick install](docs/install.md#install-yae-miko) · [ZIP](genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip) | [PNG](genshin-impact/yae-miko/yae-miko-2d-web.png) |
+| Furina | 2D | `furina` | [Quick install](docs/install.md#install-furina) · [ZIP](genshin-impact/furina/furina-2d-codex-pet-v2.zip) | [PNG](genshin-impact/furina/furina-2d-web.png) |
+| Hu Tao | 2D | `hu-tao` | [Quick install](docs/install.md#install-hu-tao) · [ZIP](genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip) | [PNG](genshin-impact/hu-tao/hu-tao-2d-web.png) |
+| Kaeya | 2D | `kaeya` | [Quick install](docs/install.md#install-kaeya) · [ZIP](genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip) | [PNG](genshin-impact/kaeya/kaeya-2d-web.png) |
+| Kamisato Ayaka | 2D | `kamisato-ayaka` | [Quick install](docs/install.md#install-kamisato-ayaka) · [ZIP](genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip) | [PNG](genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-web.png) |
+| Kaedehara Kazuha | 2D | `kazuha-chibi` | [Quick install](docs/install.md#install-kazuha-chibi) · [ZIP](genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip) | [PNG](genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-web.png) |
+| Ganyu | 2D | `ganyu` | [Quick install](docs/install.md#install-ganyu) · [ZIP](genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip) | [PNG](genshin-impact/ganyu/ganyu-2d-web.png) |
+| Tartaglia | 2D | `tartaglia` | [Quick install](docs/install.md#install-tartaglia) · [ZIP](genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Tartaglia/tartaglia-2d-web.png) |
+| Venti | 2D | `venti` | [Quick install](docs/install.md#install-venti) · [ZIP](genshin-impact/Venti/venti-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Venti/venti-2d-web.png) |
+| Raiden Shogun | 2D | `raiden-shogun` | [Quick install](docs/install.md#install-raiden-shogun) · [ZIP](genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip) | [PNG](genshin-impact/raiden-shogun/raiden-shogun-2d-web.png) |
+| Wanderer | 2D | `wanderer` | [Quick install](docs/install.md#install-wanderer) · [ZIP](genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Wanderer/wanderer-2d-web.png) |
+| Albedo | 2D | `albedo` | [Quick install](docs/install.md#install-albedo) · [ZIP](genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Albedo/albedo-2d-web.png) |
+| Diluc | 2D | `diluc` | [Quick install](docs/install.md#install-diluc) · [ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Diluc/diluc-2d-web.png) |
+| Arlecchino | 2D | `arlecchino` | [Quick install](docs/install.md#install-arlecchino) · [ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Arlecchino/arlecchino-2d-web.png) |
+| Nahida | 2D | `nahida` | [Quick install](docs/install.md#install-nahida) · [ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Nahida/nahida-2d-web.png) |
+| Navia | 2D | `navia` | [Quick install](docs/install.md#install-navia) · [ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Navia/navia-2d-web.png) |
+| Neuvillette | 2D | `neuvillette` | [Quick install](docs/install.md#install-neuvillette) · [ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) | [PNG](genshin-impact/neuvillette/neuvillette-2d-web.png) |
+| Yoimiya | 2D | `yoimiya` | [Quick install](docs/install.md#install-yoimiya) · [ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Yoimiya/yoimiya-2d-web.png) |
+| Dainsleif | 2D | `dainsleif` | [Quick install](docs/install.md#install-dainsleif) · [ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Dainsleif/dainsleif-2d-web.png) |
+| Klee | 2D | `klee` | [Quick install](docs/install.md#install-klee) · [ZIP](genshin-impact/Klee/klee-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Klee/klee-2d-web.png) |
+| Clorinde | 2D | `clorinde` | [Quick install](docs/install.md#install-clorinde) · [ZIP](genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Clorinde/clorinde-2d-web.png) |
 
 </details>
 
@@ -2711,28 +2717,28 @@ The packages are grouped by series. Open a group to see its characters and downl
 <details>
 <summary><b>Honkai: Star Rail</b> · 20 companions　<kbd>Open</kbd></summary>
 
-| Character | Edition | Pet ID | Package |
-| --- | --- | --- | --- |
-| Dan Heng · Imbibitor Lunae | 2D | `dan-heng-imbibitor-lunae` | [Download ZIP](honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip) |
-| Jing Yuan | 2D | `jing-yuan` | [Download ZIP](honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip) |
-| Acheron | 2D | `acheron` | [Download ZIP](honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip) |
-| Robin | 2D | `robin` | [Download ZIP](honkai-star-rail/robin/robin-2d-codex-pet-v2.zip) |
-| Firefly | 2D | `firefly` | [Download ZIP](honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip) |
-| Blade | 2D | `blade` | [Download ZIP](honkai-star-rail/blade/blade-2d-codex-pet-v2.zip) |
-| Ruan Mei | 2D | `ruan-mei` | [Download ZIP](honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip) |
-| Aventurine | 2D | `aventurine` | [Download ZIP](honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip) |
-| Sunday | 2D | `sunday` | [Download ZIP](honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip) |
-| Kafka | 2D | `kafka` | [Download ZIP](honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip) |
-| Sparkle | 2D | `sparkle` | [Download ZIP](honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip) |
-| Black Swan | 2D | `black-swan` | [Download ZIP](honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip) |
-| Jingliu | 2D | `jingliu` | [Download ZIP](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) |
-| Silver Wolf | 2D | `silver-wolf` | [Download ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
-| March 7th | 2D | `march-7th` | [Download ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
-| Stelle | 2D | `stelle` | [Download ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
-| Caelus | 2D | `caelus` | [Download ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
-| Feixiao | 2D | `feixiao` | [Download ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
-| Welt | 2D | `welt` | [Download ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) |
-| Himeko | 2D | `himeko` | [Download ZIP](honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip) |
+| Character | Edition | Pet ID | Desktop | Web |
+| --- | --- | --- | --- | --- |
+| Dan Heng · Imbibitor Lunae | 2D | `dan-heng-imbibitor-lunae` | [Quick install](docs/install.md#install-dan-heng-imbibitor-lunae) · [ZIP](honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-web.png) |
+| Jing Yuan | 2D | `jing-yuan` | [Quick install](docs/install.md#install-jing-yuan) · [ZIP](honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/jing-yuan/jing-yuan-2d-web.png) |
+| Acheron | 2D | `acheron` | [Quick install](docs/install.md#install-acheron) · [ZIP](honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/acheron/acheron-2d-web.png) |
+| Robin | 2D | `robin` | [Quick install](docs/install.md#install-robin) · [ZIP](honkai-star-rail/robin/robin-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/robin/robin-2d-web.png) |
+| Firefly | 2D | `firefly` | [Quick install](docs/install.md#install-firefly) · [ZIP](honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/firefly/firefly-2d-web.png) |
+| Blade | 2D | `blade` | [Quick install](docs/install.md#install-blade) · [ZIP](honkai-star-rail/blade/blade-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/blade/blade-2d-web.png) |
+| Ruan Mei | 2D | `ruan-mei` | [Quick install](docs/install.md#install-ruan-mei) · [ZIP](honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/ruan-mei/ruan-mei-2d-web.png) |
+| Aventurine | 2D | `aventurine` | [Quick install](docs/install.md#install-aventurine) · [ZIP](honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/aventurine/aventurine-2d-web.png) |
+| Sunday | 2D | `sunday` | [Quick install](docs/install.md#install-sunday) · [ZIP](honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/sunday/sunday-2d-web.png) |
+| Kafka | 2D | `kafka` | [Quick install](docs/install.md#install-kafka) · [ZIP](honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Kafka/kafka-2d-web.png) |
+| Sparkle | 2D | `sparkle` | [Quick install](docs/install.md#install-sparkle) · [ZIP](honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Sparkle/sparkle-2d-web.png) |
+| Black Swan | 2D | `black-swan` | [Quick install](docs/install.md#install-black-swan) · [ZIP](honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Black%20Swan/black-swan-2d-web.png) |
+| Jingliu | 2D | `jingliu` | [Quick install](docs/install.md#install-jingliu) · [ZIP](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Jingliu/jingliu-2d-web.png) |
+| Silver Wolf | 2D | `silver-wolf` | [Quick install](docs/install.md#install-silver-wolf) · [ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-web.png) |
+| March 7th | 2D | `march-7th` | [Quick install](docs/install.md#install-march-7th) · [ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/March%207th/march-7th-2d-web.png) |
+| Stelle | 2D | `stelle` | [Quick install](docs/install.md#install-stelle) · [ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Stelle/stelle-2d-web.png) |
+| Caelus | 2D | `caelus` | [Quick install](docs/install.md#install-caelus) · [ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Caelus/caelus-2d-web.png) |
+| Feixiao | 2D | `feixiao` | [Quick install](docs/install.md#install-feixiao) · [ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Feixiao/feixiao-2d-web.png) |
+| Welt | 2D | `welt` | [Quick install](docs/install.md#install-welt) · [ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Welt/welt-2d-web.png) |
+| Himeko | 2D | `himeko` | [Quick install](docs/install.md#install-himeko) · [ZIP](honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Himeko/himeko-2d-web.png) |
 
 </details>
 
@@ -2740,29 +2746,29 @@ The packages are grouped by series. Open a group to see its characters and downl
 <details>
 <summary><b>Honkai Impact 3rd</b> · 20 characters / 21 editions　<kbd>Open</kbd></summary>
 
-| Character | Edition | Pet ID | Package |
-| --- | --- | --- | --- |
-| Raiden Mei | 2D | `raiden-mei` | [Download ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip) |
-| Raiden Mei | 3D-rendered | `raiden-mei-3d` | [Download ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip) |
-| Kevin Kaslana | 2D | `kevin-kaslana` | [Download ZIP](honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip) |
-| Otto Apocalypse | 2D | `otto-apocalypse` | [Download ZIP](honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip) |
-| Kiana Kaslana | 2D | `kiana-kaslana` | [Download ZIP](honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip) |
-| Fu Hua | 2D | `fu-hua` | [Download ZIP](honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip) |
-| Bronya | 2D | `bronya-zaychik` | [Download ZIP](honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip) |
-| Seele Vollerei | 2D | `seele-vollerei` | [Download ZIP](honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip) |
-| Theresa | 2D | `theresa` | [Download ZIP](honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip) |
-| Kallen | 2D | `kallen-kaslana` | [Download ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) |
-| Rita | 2D | `rita-rossweisse` | [Download ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
-| Durandal | 2D | `durandal` | [Download ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
-| Yae Sakura | 2D | `yae-sakura` | [Download ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
-| Mobius | 2D | `mobius` | [Download ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
-| Luna | 2D | `lunar-vow-crimson-love` | [Download ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
-| Pardofelis | 2D | `pardofelis` | [Download ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
-| Eden | 2D | `eden` | [Download ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
-| Griseo | 2D | `griseo` | [Download ZIP](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) |
-| Herrscher of Sentience | 2D | `herrscher-of-sentience` | [Download ZIP](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) |
-| Herrscher of the Void | 2D | `herrscher-of-the-void` | [Download ZIP](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) |
-| Li Sushang | 2D | `sushang` | [Download ZIP](honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip) |
+| Character | Edition | Pet ID | Desktop | Web |
+| --- | --- | --- | --- | --- |
+| Raiden Mei | 2D | `raiden-mei` | [Quick install](docs/install.md#install-raiden-mei) · [ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/raiden-mei/raiden-mei-2d-web.png) |
+| Raiden Mei | 3D-rendered | `raiden-mei-3d` | [Quick install](docs/install.md#install-raiden-mei-3d) · [ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/raiden-mei/raiden-mei-3d-web.png) |
+| Kevin Kaslana | 2D | `kevin-kaslana` | [Quick install](docs/install.md#install-kevin-kaslana) · [ZIP](honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-web.png) |
+| Otto Apocalypse | 2D | `otto-apocalypse` | [Quick install](docs/install.md#install-otto-apocalypse) · [ZIP](honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-web.png) |
+| Kiana Kaslana | 2D | `kiana-kaslana` | [Quick install](docs/install.md#install-kiana-kaslana) · [ZIP](honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-web.png) |
+| Fu Hua | 2D | `fu-hua` | [Quick install](docs/install.md#install-fu-hua) · [ZIP](honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Fu%20Hua/fu-hua-2d-web.png) |
+| Bronya | 2D | `bronya-zaychik` | [Quick install](docs/install.md#install-bronya-zaychik) · [ZIP](honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-web.png) |
+| Seele Vollerei | 2D | `seele-vollerei` | [Quick install](docs/install.md#install-seele-vollerei) · [ZIP](honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-web.png) |
+| Theresa | 2D | `theresa` | [Quick install](docs/install.md#install-theresa) · [ZIP](honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Theresa/theresa-2d-web.png) |
+| Kallen | 2D | `kallen-kaslana` | [Quick install](docs/install.md#install-kallen-kaslana) · [ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-web.png) |
+| Rita | 2D | `rita-rossweisse` | [Quick install](docs/install.md#install-rita-rossweisse) · [ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-web.png) |
+| Durandal | 2D | `durandal` | [Quick install](docs/install.md#install-durandal) · [ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Durandal/durandal-2d-web.png) |
+| Yae Sakura | 2D | `yae-sakura` | [Quick install](docs/install.md#install-yae-sakura) · [ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-web.png) |
+| Mobius | 2D | `mobius` | [Quick install](docs/install.md#install-mobius) · [ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/mobius/mobius-2d-web.png) |
+| Luna | 2D | `lunar-vow-crimson-love` | [Quick install](docs/install.md#install-lunar-vow-crimson-love) · [ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-web.png) |
+| Pardofelis | 2D | `pardofelis` | [Quick install](docs/install.md#install-pardofelis) · [ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Pardofelis/pardofelis-2d-web.png) |
+| Eden | 2D | `eden` | [Quick install](docs/install.md#install-eden) · [ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Eden/eden-2d-web.png) |
+| Griseo | 2D | `griseo` | [Quick install](docs/install.md#install-griseo) · [ZIP](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Griseo/griseo-2d-web.png) |
+| Herrscher of Sentience | 2D | `herrscher-of-sentience` | [Quick install](docs/install.md#install-herrscher-of-sentience) · [ZIP](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-web.png) |
+| Herrscher of the Void | 2D | `herrscher-of-the-void` | [Quick install](docs/install.md#install-herrscher-of-the-void) · [ZIP](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-web.png) |
+| Li Sushang | 2D | `sushang` | [Quick install](docs/install.md#install-sushang) · [ZIP](honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Sushang/sushang-2d-web.png) |
 
 </details>
 
@@ -2770,26 +2776,26 @@ The packages are grouped by series. Open a group to see its characters and downl
 <details>
 <summary><b>Zenless Zone Zero</b> · 18 companions　<kbd>Open</kbd></summary>
 
-| Character | Edition | Pet ID | Package |
-| --- | --- | --- | --- |
-| Ellen Joe | 2D | `ellen-joe` | [Download ZIP](zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip) |
-| Hoshimi Miyabi | 2D | `miyabi` | [Download ZIP](zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip) |
-| Nicole Demara | 2D | `nicole-demara` | [Download ZIP](zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip) |
-| Jane Doe | 2D | `jane-doe` | [Download ZIP](zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip) |
-| Anby Demara | 2D | `anby-demara` | [Download ZIP](zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip) |
-| Burnice White | 2D | `burnice-white` | [Download ZIP](zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip) |
-| Lighter | 2D | `lighter` | [Download ZIP](zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip) |
-| Zhu Yuan | 2D | `zhu-yuan` | [Download ZIP](zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip) |
-| Vivian Banshee | 2D | `vivian-banshee` | [Download ZIP](zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip) |
-| Von Lycaon | 2D | `von-lycaon` | [Download ZIP](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) |
-| Harumasa | 2D | `asaba-harumasa` | [Download ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
-| Caesar | 2D | `caesar-king` | [Download ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
-| Evelyn | 2D | `evelyn-chevalier` | [Download ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
-| Yanagi | 2D | `yanagi` | [Download ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
-| Hugo Vlad | 2D | `hugo-vlad` | [Download ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
-| Billy Kid | 2D | `billy-kid` | [Download ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
-| Qingyi | 2D | `qingyi` | [Download ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
-| Astra Yao | 2D | `astra-yao` | [Download ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) |
+| Character | Edition | Pet ID | Desktop | Web |
+| --- | --- | --- | --- | --- |
+| Ellen Joe | 2D | `ellen-joe` | [Quick install](docs/install.md#install-ellen-joe) · [ZIP](zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/ellen-joe/ellen-joe-2d-web.png) |
+| Hoshimi Miyabi | 2D | `miyabi` | [Quick install](docs/install.md#install-miyabi) · [ZIP](zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/hoshimi-miyabi/miyabi-2d-web.png) |
+| Nicole Demara | 2D | `nicole-demara` | [Quick install](docs/install.md#install-nicole-demara) · [ZIP](zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/nicole-demara/nicole-demara-2d-web.png) |
+| Jane Doe | 2D | `jane-doe` | [Quick install](docs/install.md#install-jane-doe) · [ZIP](zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/jane-doe/jane-doe-2d-web.png) |
+| Anby Demara | 2D | `anby-demara` | [Quick install](docs/install.md#install-anby-demara) · [ZIP](zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/anby-demara/anby-demara-2d-web.png) |
+| Burnice White | 2D | `burnice-white` | [Quick install](docs/install.md#install-burnice-white) · [ZIP](zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Burnice%20White/burnice-white-2d-web.png) |
+| Lighter | 2D | `lighter` | [Quick install](docs/install.md#install-lighter) · [ZIP](zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Lighter/lighter-2d-web.png) |
+| Zhu Yuan | 2D | `zhu-yuan` | [Quick install](docs/install.md#install-zhu-yuan) · [ZIP](zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-web.png) |
+| Vivian Banshee | 2D | `vivian-banshee` | [Quick install](docs/install.md#install-vivian-banshee) · [ZIP](zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-web.png) |
+| Von Lycaon | 2D | `von-lycaon` | [Quick install](docs/install.md#install-von-lycaon) · [ZIP](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-web.png) |
+| Harumasa | 2D | `asaba-harumasa` | [Quick install](docs/install.md#install-asaba-harumasa) · [ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-web.png) |
+| Caesar | 2D | `caesar-king` | [Quick install](docs/install.md#install-caesar-king) · [ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Caesar%20King/caesar-king-2d-web.png) |
+| Evelyn | 2D | `evelyn-chevalier` | [Quick install](docs/install.md#install-evelyn-chevalier) · [ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-web.png) |
+| Yanagi | 2D | `yanagi` | [Quick install](docs/install.md#install-yanagi) · [ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Yanagi/yanagi-2d-web.png) |
+| Hugo Vlad | 2D | `hugo-vlad` | [Quick install](docs/install.md#install-hugo-vlad) · [ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-web.png) |
+| Billy Kid | 2D | `billy-kid` | [Quick install](docs/install.md#install-billy-kid) · [ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Billy%20Kid/billy-kid-2d-web.png) |
+| Qingyi | 2D | `qingyi` | [Quick install](docs/install.md#install-qingyi) · [ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Qingyi/qingyi-2d-web.png) |
+| Astra Yao | 2D | `astra-yao` | [Quick install](docs/install.md#install-astra-yao) · [ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Astra%20Yao/astra-yao-2d-web.png) |
 
 </details>
 
@@ -2797,17 +2803,17 @@ The packages are grouped by series. Open a group to see its characters and downl
 <details>
 <summary><b>Petit Planet</b> · 8 companions · 9 editions　<kbd>Open</kbd></summary>
 
-| Character | Edition | Pet ID | Package |
-| --- | --- | --- | --- |
-| Yunguo | 2D | `yunguo` | [Download ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
-| Mobai | 2D · Original | `mobai` | [Download ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
-| Mobai | 2D · Cheongsam | `mobai-cheongsam` | [Download ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
-| Medowlyn | 2D | `medowlyn` | [Download ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
-| Esassani | 2D | `esassani` | [Download ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
-| Glenn | 2D | `glenn` | [Download ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
-| Mors | 2D | `mors` | [Download ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
-| Frostia | 2D | `frostia` | [Download ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
-| Isaki | 2D | `isaki` | [Download ZIP](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) |
+| Character | Edition | Pet ID | Desktop | Web |
+| --- | --- | --- | --- | --- |
+| Yunguo | 2D | `yunguo` | [Quick install](docs/install.md#install-yunguo) · [ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Yunguo/yunguo-2d-web.png) |
+| Mobai | 2D · Original | `mobai` | [Quick install](docs/install.md#install-mobai) · [ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Mobai/mobai-2d-web.png) |
+| Mobai | 2D · Cheongsam | `mobai-cheongsam` | [Quick install](docs/install.md#install-mobai-cheongsam) · [ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-web.png) |
+| Medowlyn | 2D | `medowlyn` | [Quick install](docs/install.md#install-medowlyn) · [ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Medowlyn/medowlyn-2d-web.png) |
+| Esassani | 2D | `esassani` | [Quick install](docs/install.md#install-esassani) · [ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Esassani/esassani-2d-web.png) |
+| Glenn | 2D | `glenn` | [Quick install](docs/install.md#install-glenn) · [ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Glenn/glenn-2d-web.png) |
+| Mors | 2D | `mors` | [Quick install](docs/install.md#install-mors) · [ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Mors/mors-2d-web.png) |
+| Frostia | 2D | `frostia` | [Quick install](docs/install.md#install-frostia) · [ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Frostia/frostia-2d-web.png) |
+| Isaki | 2D | `isaki` | [Quick install](docs/install.md#install-isaki) · [ZIP](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Isaki/isaki-2d-web.png) |
 
 </details>
 
@@ -2815,15 +2821,15 @@ The packages are grouped by series. Open a group to see its characters and downl
 <details>
 <summary><b>Others</b> · 3 companions　<kbd>Open</kbd></summary>
 
-| Character | Edition | Pet ID | Package |
-| --- | --- | --- | --- |
-| Obanai | 2D | `obanai` | [Download ZIP](others/obanai-iguro/obanai-2d-codex-pet-v2.zip) |
-| Mitsuri Kanroji | 2D | `mitsuri-kanroji` | [Download ZIP](others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip) |
-| Kibutsuji Muzan | 2D | `kibutsuji-muzan` | [Download ZIP](others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip) |
+| Character | Edition | Pet ID | Desktop | Web |
+| --- | --- | --- | --- | --- |
+| Obanai | 2D | `obanai` | [Quick install](docs/install.md#install-obanai) · [ZIP](others/obanai-iguro/obanai-2d-codex-pet-v2.zip) | [PNG](others/obanai-iguro/obanai-2d-web.png) |
+| Mitsuri Kanroji | 2D | `mitsuri-kanroji` | [Quick install](docs/install.md#install-mitsuri-kanroji) · [ZIP](others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip) | [PNG](others/mitsuri-kanroji/mitsuri-kanroji-2d-web.png) |
+| Kibutsuji Muzan | 2D | `kibutsuji-muzan` | [Quick install](docs/install.md#install-kibutsuji-muzan) · [ZIP](others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip) | [PNG](others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-web.png) |
 
 </details>
 
-Each archive is ready to unpack:
+Each character ZIP for manual desktop installation contains:
 
 ```text
 pet.json
@@ -2831,7 +2837,17 @@ spritesheet.webp
 README.md
 ```
 
+<a id="pet-setup"></a>
+
 ## Install
+
+### ChatGPT on the web
+
+Choose **PNG** in [Downloads](#downloads) and download the original file from GitHub. In ChatGPT, open **Settings → Personalization → Pet → Select pet → Upload pet** and select that file. Availability depends on your account and workspace. [Pet settings](https://learn.chatgpt.com/docs/pets)
+
+### Codex desktop
+
+[Quick install](docs/install.md) needs an internet connection and permission to open Codex from your browser. If you don’t see a confirmation prompt, use the character’s **ZIP** instead.
 
 Using Xiao as an example:
 
@@ -2861,7 +2877,7 @@ In the desktop app, open **Settings → Pets**, click **Refresh**, select the ch
 
 ## Animation system
 
-A good desktop companion reads clearly at a glance, moves smoothly, and carries the character's personality from one state to the next.
+Idle animations in the gallery, archive and new arrivals banner loop every **6.6 seconds**. The app controls playback and transitions. The web PNG (`1536×1872`) includes the nine animations. The 16 look directions below are part of the desktop edition.
 
 | Detail | Codex v2 format |
 | --- | --- |

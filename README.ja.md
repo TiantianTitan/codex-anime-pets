@@ -9,7 +9,7 @@
   <a href="README.ja.md"><kbd><b>日本語</b></kbd></a>
 </p>
 
-<p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
+<p><b>お気に入りのキャラクターを、デスクトップ版 Codex でもウェブ版 ChatGPT でも。</b></p>
 
 <p>
   <code>92 キャラクター</code>
@@ -18,11 +18,11 @@
   <code>16 視線方向</code>
 </p>
 
-<sub>キャラクターを選ぶ · パッケージを入手する · Codex に追加する</sub>
+<a href="#downloads"><kbd>作品別ダウンロード</kbd></a>　<a href="docs/quick-install.zip"><kbd>デスクトップ用かんたんインストール</kbd></a>　<a href="#pet-setup"><kbd>導入方法</kbd></a>
 
 </div>
 
-> **デスクトップ版のみ：** カスタムペットパッケージは、現在 Codex デスクトップアプリでのみ利用できます。Codex モバイルアプリではペットを表示できず、モバイルへのインストールやデバイス間でのペット同期にも対応していません。
+> **デスクトップ版**はかんたんインストールまたは ZIP、**ウェブ版 ChatGPT** は PNG を使います。それぞれの環境で個別に追加してください。モバイル版 Codex ではペットの表示やインストールはできません。
 
 <p align="center">
   <img src="assets/readme/companion-run-parade.gif" width="100%" alt="月夜の下、7人のアニメーションキャラクターが右から左へ走る隊列">
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v92.ja.webp" width="100%" alt="新着エディション：クロリンデ、アストラ、李素裳">
+  <img src="assets/readme/new-arrivals-stage-v92.ja.webp?v=idle66" width="100%" alt="新着エディション：クロリンデ、アストラ、李素裳">
 </p>
 
 <p align="center">
@@ -211,229 +211,229 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>53</sub><br>
-      <a href="genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip"><img src="assets/readme/idle/diluc.webp" width="155" alt="ディルックの待機アニメーション"></a><br>
+      <a href="genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip"><img src="assets/readme/idle/diluc.webp?v=idle66" width="155" alt="ディルックの待機アニメーション"></a><br>
       <b>ディルック</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>54</sub><br>
-      <a href="honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip"><img src="assets/readme/idle/march-7th.webp" width="155" alt="三月なのかの待機アニメーション"></a><br>
+      <a href="honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip"><img src="assets/readme/idle/march-7th.webp?v=idle66" width="155" alt="三月なのかの待機アニメーション"></a><br>
       <b>三月なのか</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>55</sub><br>
-      <a href="zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip"><img src="assets/readme/idle/caesar-king.webp" width="155" alt="シーザーの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip"><img src="assets/readme/idle/caesar-king.webp?v=idle66" width="155" alt="シーザーの待機アニメーション"></a><br>
       <b>「シーザー」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>56</sub><br>
-      <a href="honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip"><img src="assets/readme/idle/durandal.webp" width="155" alt="デュランダルの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip"><img src="assets/readme/idle/durandal.webp?v=idle66" width="155" alt="デュランダルの待機アニメーション"></a><br>
       <b>デュランダル</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>57</sub><br>
-      <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip"><img src="assets/readme/idle/arlecchino.webp" width="155" alt="アルレッキーノの待機アニメーション"></a><br>
+      <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip"><img src="assets/readme/idle/arlecchino.webp?v=idle66" width="155" alt="アルレッキーノの待機アニメーション"></a><br>
       <b>ア&#8288;ル&#8288;レ&#8288;ッ&#8288;キ&#8288;ー&#8288;ノ</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>58</sub><br>
-      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yae-sakura.webp?v=59" width="155" alt="八重桜の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yae-sakura.webp?v=idle66" width="155" alt="八重桜の待機アニメーション"></a><br>
       <b>八重桜</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>59</sub><br>
-      <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><img src="assets/readme/idle/evelyn-chevalier.webp" width="155" alt="イヴリンの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip"><img src="assets/readme/idle/evelyn-chevalier.webp?v=idle66" width="155" alt="イヴリンの待機アニメーション"></a><br>
       <b>イ&#8288;ヴ&#8288;リ&#8288;ン</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>60</sub><br>
-      <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip"><img src="assets/readme/idle/nahida.webp" width="155" alt="ナヒーダの待機アニメーション"></a><br>
+      <a href="genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip"><img src="assets/readme/idle/nahida.webp?v=idle66" width="155" alt="ナヒーダの待機アニメーション"></a><br>
       <b>ナ&#8288;ヒ&#8288;ー&#8288;ダ</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>61</sub><br>
-      <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yunguo.webp" width="155" alt="ユンカの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yunguo.webp?v=idle66" width="155" alt="ユンカの待機アニメーション"></a><br>
       <b>ユ&#8288;ン&#8288;カ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobai-cheongsam.webp" width="155" alt="モーバのチャイナ服の待機アニメーション"></a><br>
+      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobai-cheongsam.webp?v=idle66" width="155" alt="モーバのチャイナ服の待機アニメーション"></a><br>
       <b>モ&#8288;ー&#8288;バ</b><br>
       <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>62A · 通常</kbd></a> <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><kbd>62B · チャイナ服</kbd></a>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>63</sub><br>
-      <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yanagi.webp" width="155" alt="柳の待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yanagi.webp?v=idle66" width="155" alt="柳の待機アニメーション"></a><br>
       <b>柳</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>64</sub><br>
-      <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobius.webp" width="155" alt="メビウスの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobius.webp?v=idle66" width="155" alt="メビウスの待機アニメーション"></a><br>
       <b>メ&#8288;ビ&#8288;ウ&#8288;ス</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>65</sub><br>
-      <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><img src="assets/readme/idle/hugo-vlad.webp" width="155" alt="ヒューゴの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><img src="assets/readme/idle/hugo-vlad.webp?v=idle66" width="155" alt="ヒューゴの待機アニメーション"></a><br>
       <b>ヒ&#8288;ュ&#8288;ー&#8288;ゴ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>66</sub><br>
-      <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><img src="assets/readme/idle/lunar-vow-crimson-love.webp" width="155" alt="月下の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip"><img src="assets/readme/idle/lunar-vow-crimson-love.webp?v=idle66" width="155" alt="月下の待機アニメーション"></a><br>
       <b>「 月下 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>67</sub><br>
-      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><img src="assets/readme/idle/medowlyn.webp" width="155" alt="メードリンの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip"><img src="assets/readme/idle/medowlyn.webp?v=idle66" width="155" alt="メードリンの待機アニメーション"></a><br>
       <b>メ&#8288;ー&#8288;ド&#8288;リ&#8288;ン</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>68</sub><br>
-      <a href="tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip"><img src="assets/readme/idle/esassani.webp" width="155" alt="エササーニの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip"><img src="assets/readme/idle/esassani.webp?v=idle66" width="155" alt="エササーニの待機アニメーション"></a><br>
       <b>エ&#8288;サ&#8288;サ&#8288;ー&#8288;ニ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>69</sub><br>
-      <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><img src="assets/readme/idle/glenn.webp" width="155" alt="グレンの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip"><img src="assets/readme/idle/glenn.webp?v=idle66" width="155" alt="グレンの待機アニメーション"></a><br>
       <b>グレン</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>70</sub><br>
-      <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><img src="assets/readme/idle/pardofelis.webp" width="155" alt="パルドフェリスの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip"><img src="assets/readme/idle/pardofelis.webp?v=idle66" width="155" alt="パルドフェリスの待機アニメーション"></a><br>
       <b>パルド</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>71</sub><br>
-      <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><img src="assets/readme/idle/stelle.webp" width="155" alt="開拓者・星の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip"><img src="assets/readme/idle/stelle.webp?v=idle66" width="155" alt="開拓者・星の待機アニメーション"></a><br>
       <b>星</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>72</sub><br>
-      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><img src="assets/readme/idle/navia.webp" width="155" alt="ナヴィアの待機アニメーション"></a><br>
+      <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip"><img src="assets/readme/idle/navia.webp?v=idle66" width="155" alt="ナヴィアの待機アニメーション"></a><br>
       <b>ナヴィア</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>73</sub><br>
-      <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mors.webp" width="155" alt="モルスの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Mors/mors-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mors.webp?v=idle66" width="155" alt="モルスの待機アニメーション"></a><br>
       <b>モルス</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>74</sub><br>
-      <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><img src="assets/readme/idle/frostia.webp" width="155" alt="フロスティアの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip"><img src="assets/readme/idle/frostia.webp?v=idle66" width="155" alt="フロスティアの待機アニメーション"></a><br>
       <b>フロスティア</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>75</sub><br>
-      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><img src="assets/readme/idle/billy-kid.webp" width="155" alt="ビリーの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><img src="assets/readme/idle/billy-kid.webp?v=idle66" width="155" alt="ビリーの待機アニメーション"></a><br>
       <b>ビリー</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>76</sub><br>
-      <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><img src="assets/readme/idle/caelus.webp" width="155" alt="開拓者・穹の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip"><img src="assets/readme/idle/caelus.webp?v=idle66" width="155" alt="開拓者・穹の待機アニメーション"></a><br>
       <b>穹</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>77</sub><br>
-      <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><img src="assets/readme/idle/neuvillette.webp" width="155" alt="ヌヴィレットの待機アニメーション"></a><br>
+      <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip"><img src="assets/readme/idle/neuvillette.webp?v=idle66" width="155" alt="ヌヴィレットの待機アニメーション"></a><br>
       <b>ヌヴィレット</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>78</sub><br>
-      <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yoimiya.webp" width="155" alt="宵宮の待機アニメーション"></a><br>
+      <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yoimiya.webp?v=idle66" width="155" alt="宵宮の待機アニメーション"></a><br>
       <b>宵宮</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>79</sub><br>
-      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><img src="assets/readme/idle/eden.webp" width="155" alt="エデンの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><img src="assets/readme/idle/eden.webp?v=idle66" width="155" alt="エデンの待機アニメーション"></a><br>
       <b>エデン</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>80</sub><br>
-      <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><img src="assets/readme/idle/isaki.webp" width="155" alt="イサキの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip"><img src="assets/readme/idle/isaki.webp?v=idle66" width="155" alt="イサキの待機アニメーション"></a><br>
       <b>イサキ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>81</sub><br>
-      <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/griseo.webp" width="155" alt="グレーシュの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/griseo.webp?v=idle66" width="155" alt="グレーシュの待機アニメーション"></a><br>
       <b>グレーシュ</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>82</sub><br>
-      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/qingyi.webp" width="155" alt="青衣の待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/qingyi.webp?v=idle66" width="155" alt="青衣の待機アニメーション"></a><br>
       <b>青衣</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>83</sub><br>
-      <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><img src="assets/readme/idle/herrscher-of-sentience.webp" width="155" alt="識の律者の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip"><img src="assets/readme/idle/herrscher-of-sentience.webp?v=idle66" width="155" alt="識の律者の待機アニメーション"></a><br>
       <b>識の律者</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>84</sub><br>
-      <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><img src="assets/readme/idle/herrscher-of-the-void.webp" width="155" alt="空の律者の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip"><img src="assets/readme/idle/herrscher-of-the-void.webp?v=idle66" width="155" alt="空の律者の待機アニメーション"></a><br>
       <b>空の律者</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>85</sub><br>
-      <a href="genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip"><img src="assets/readme/idle/dainsleif.webp" width="155" alt="ダインスレイヴの待機アニメーション"></a><br>
+      <a href="genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip"><img src="assets/readme/idle/dainsleif.webp?v=idle66" width="155" alt="ダインスレイヴの待機アニメーション"></a><br>
       <b>ダインスレイヴ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>86</sub><br>
-      <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip"><img src="assets/readme/idle/feixiao.webp" width="155" alt="飛霄の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip"><img src="assets/readme/idle/feixiao.webp?v=idle66" width="155" alt="飛霄の待機アニメーション"></a><br>
       <b>飛霄</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>87</sub><br>
-      <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><img src="assets/readme/idle/klee.webp" width="155" alt="クレーの待機アニメーション"></a><br>
+      <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><img src="assets/readme/idle/klee.webp?v=idle66" width="155" alt="クレーの待機アニメーション"></a><br>
       <b>クレー</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>88</sub><br>
-      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><img src="assets/readme/idle/welt.webp" width="155" alt="ヴェルトの待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><img src="assets/readme/idle/welt.webp?v=idle66" width="155" alt="ヴェルトの待機アニメーション"></a><br>
       <b>ヴェルト</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>89</sub><br>
-      <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip"><img src="assets/readme/idle/himeko.webp" width="155" alt="姫子の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip"><img src="assets/readme/idle/himeko.webp?v=idle66" width="155" alt="姫子の待機アニメーション"></a><br>
       <b>姫子</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>90</sub><br>
-      <a href="genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip"><img src="assets/readme/idle/clorinde.webp" width="155" alt="クロリンデの待機アニメーション"></a><br>
+      <a href="genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip"><img src="assets/readme/idle/clorinde.webp?v=idle66" width="155" alt="クロリンデの待機アニメーション"></a><br>
       <b>クロリンデ</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>91</sub><br>
-      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><img src="assets/readme/idle/astra-yao.webp" width="155" alt="アストラの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><img src="assets/readme/idle/astra-yao.webp?v=idle66" width="155" alt="アストラの待機アニメーション"></a><br>
       <b>アストラ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>92</sub><br>
-      <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip"><img src="assets/readme/idle/sushang.webp" width="155" alt="李素裳の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip"><img src="assets/readme/idle/sushang.webp?v=idle66" width="155" alt="李素裳の待機アニメーション"></a><br>
       <b>李素裳</b><br>
     </td>
     <td width="33%"></td>
@@ -458,37 +458,39 @@
 
 ## キャラクター一覧とダウンロード
 
-パッケージは作品別にまとめています。各グループを開くと、キャラクターとダウンロード先を確認できます。
+作品名を開き、使いたいキャラクターの **導入リンク** を選びます。リンク全体をブラウザーのアドレスバーに貼り付けて Enter キーを押し、デスクトップアプリで承認してください。
+
+画像から選ぶには、[インストール一覧](docs/quick-install.zip) をダウンロードして展開し、ブラウザーで `Install.ja.html` を開きます。キャラクターを選ぶとインストールを開始できます。
 
 <a id="downloads-genshin-impact"></a>
 <details>
 <summary><b>原神</b> · 23キャラクター　<kbd>開く</kbd></summary>
 
-| キャラクター | 形式 | ID | ダウンロード |
-| --- | --- | --- | --- |
-| 魈 | 2D | `xiao` | [ZIP](genshin-impact/xiao/xiao-2d.zip) |
-| 鍾離 | 2D | `zhongli` | [ZIP](genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip) |
-| 八重神子 | 2D | `yae-miko` | [ZIP](genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip) |
-| フリーナ | 2D | `furina` | [ZIP](genshin-impact/furina/furina-2d-codex-pet-v2.zip) |
-| 胡桃 | 2D | `hu-tao` | [ZIP](genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip) |
-| ガイア | 2D | `kaeya` | [ZIP](genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip) |
-| 神里綾華 | 2D | `kamisato-ayaka` | [ZIP](genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip) |
-| 楓原万葉 | 2D | `kazuha-chibi` | [ZIP](genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip) |
-| 甘雨 | 2D | `ganyu` | [ZIP](genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip) |
-| タルタリヤ | 2D | `tartaglia` | [ZIP](genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip) |
-| ウェンティ | 2D | `venti` | [ZIP](genshin-impact/Venti/venti-2d-codex-pet-v2.zip) |
-| 雷電将軍 | 2D | `raiden-shogun` | [ZIP](genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip) |
-| 放浪者 | 2D | `wanderer` | [ZIP](genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip) |
-| アルベド | 2D | `albedo` | [ZIP](genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip) |
-| ディルック | 2D | `diluc` | [ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) |
-| アルレッキーノ | 2D | `arlecchino` | [ZIP をダウンロード](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) |
-| ナヒーダ | 2D | `nahida` | [ZIP をダウンロード](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) |
-| ナヴィア | 2D | `navia` | [ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) |
-| ヌヴィレット | 2D | `neuvillette` | [ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
-| 宵宮 | 2D | `yoimiya` | [ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
-| ダインスレイヴ | 2D | `dainsleif` | [ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) |
-| クレー | 2D | `klee` | [ZIP](genshin-impact/Klee/klee-2d-codex-pet-v2.zip) |
-| クロリンデ | 2D | `clorinde` | [ZIP](genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip) |
+| キャラクター | 形式 | ID | デスクトップ | ウェブ |
+| --- | --- | --- | --- | --- |
+| 魈 | 2D | `xiao` | [導入リンク](docs/install.ja.md#install-xiao) · [ZIP](genshin-impact/xiao/xiao-2d.zip) | [PNG](genshin-impact/xiao/xiao-2d-web.png) |
+| 鍾離 | 2D | `zhongli` | [導入リンク](docs/install.ja.md#install-zhongli) · [ZIP](genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip) | [PNG](genshin-impact/zhongli/zhongli-2d-web.png) |
+| 八重神子 | 2D | `yae-miko` | [導入リンク](docs/install.ja.md#install-yae-miko) · [ZIP](genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip) | [PNG](genshin-impact/yae-miko/yae-miko-2d-web.png) |
+| フリーナ | 2D | `furina` | [導入リンク](docs/install.ja.md#install-furina) · [ZIP](genshin-impact/furina/furina-2d-codex-pet-v2.zip) | [PNG](genshin-impact/furina/furina-2d-web.png) |
+| 胡桃 | 2D | `hu-tao` | [導入リンク](docs/install.ja.md#install-hu-tao) · [ZIP](genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip) | [PNG](genshin-impact/hu-tao/hu-tao-2d-web.png) |
+| ガイア | 2D | `kaeya` | [導入リンク](docs/install.ja.md#install-kaeya) · [ZIP](genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip) | [PNG](genshin-impact/kaeya/kaeya-2d-web.png) |
+| 神里綾華 | 2D | `kamisato-ayaka` | [導入リンク](docs/install.ja.md#install-kamisato-ayaka) · [ZIP](genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip) | [PNG](genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-web.png) |
+| 楓原万葉 | 2D | `kazuha-chibi` | [導入リンク](docs/install.ja.md#install-kazuha-chibi) · [ZIP](genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip) | [PNG](genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-web.png) |
+| 甘雨 | 2D | `ganyu` | [導入リンク](docs/install.ja.md#install-ganyu) · [ZIP](genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip) | [PNG](genshin-impact/ganyu/ganyu-2d-web.png) |
+| タルタリヤ | 2D | `tartaglia` | [導入リンク](docs/install.ja.md#install-tartaglia) · [ZIP](genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Tartaglia/tartaglia-2d-web.png) |
+| ウェンティ | 2D | `venti` | [導入リンク](docs/install.ja.md#install-venti) · [ZIP](genshin-impact/Venti/venti-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Venti/venti-2d-web.png) |
+| 雷電将軍 | 2D | `raiden-shogun` | [導入リンク](docs/install.ja.md#install-raiden-shogun) · [ZIP](genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip) | [PNG](genshin-impact/raiden-shogun/raiden-shogun-2d-web.png) |
+| 放浪者 | 2D | `wanderer` | [導入リンク](docs/install.ja.md#install-wanderer) · [ZIP](genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Wanderer/wanderer-2d-web.png) |
+| アルベド | 2D | `albedo` | [導入リンク](docs/install.ja.md#install-albedo) · [ZIP](genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Albedo/albedo-2d-web.png) |
+| ディルック | 2D | `diluc` | [導入リンク](docs/install.ja.md#install-diluc) · [ZIP](genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Diluc/diluc-2d-web.png) |
+| アルレッキーノ | 2D | `arlecchino` | [導入リンク](docs/install.ja.md#install-arlecchino) · [ZIP](genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Arlecchino/arlecchino-2d-web.png) |
+| ナヒーダ | 2D | `nahida` | [導入リンク](docs/install.ja.md#install-nahida) · [ZIP](genshin-impact/Nahida/nahida-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Nahida/nahida-2d-web.png) |
+| ナヴィア | 2D | `navia` | [導入リンク](docs/install.ja.md#install-navia) · [ZIP](genshin-impact/Navia/navia-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Navia/navia-2d-web.png) |
+| ヌヴィレット | 2D | `neuvillette` | [導入リンク](docs/install.ja.md#install-neuvillette) · [ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) | [PNG](genshin-impact/neuvillette/neuvillette-2d-web.png) |
+| 宵宮 | 2D | `yoimiya` | [導入リンク](docs/install.ja.md#install-yoimiya) · [ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Yoimiya/yoimiya-2d-web.png) |
+| ダインスレイヴ | 2D | `dainsleif` | [導入リンク](docs/install.ja.md#install-dainsleif) · [ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Dainsleif/dainsleif-2d-web.png) |
+| クレー | 2D | `klee` | [導入リンク](docs/install.ja.md#install-klee) · [ZIP](genshin-impact/Klee/klee-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Klee/klee-2d-web.png) |
+| クロリンデ | 2D | `clorinde` | [導入リンク](docs/install.ja.md#install-clorinde) · [ZIP](genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip) | [PNG](genshin-impact/Clorinde/clorinde-2d-web.png) |
 
 </details>
 
@@ -496,28 +498,28 @@
 <details>
 <summary><b>崩壊：スターレイル</b> · 20キャラクター　<kbd>開く</kbd></summary>
 
-| キャラクター | 形式 | ID | ダウンロード |
-| --- | --- | --- | --- |
-| 丹恒・飲月 | 2D | `dan-heng-imbibitor-lunae` | [ZIP](honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip) |
-| 景元 | 2D | `jing-yuan` | [ZIP](honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip) |
-| 黄泉 | 2D | `acheron` | [ZIP](honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip) |
-| ロビン | 2D | `robin` | [ZIP](honkai-star-rail/robin/robin-2d-codex-pet-v2.zip) |
-| ホタル | 2D | `firefly` | [ZIP](honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip) |
-| 刃 | 2D | `blade` | [ZIP](honkai-star-rail/blade/blade-2d-codex-pet-v2.zip) |
-| ルアン・メェイ | 2D | `ruan-mei` | [ZIP](honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip) |
-| アベンチュリン | 2D | `aventurine` | [ZIP](honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip) |
-| サンデー | 2D | `sunday` | [ZIP](honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip) |
-| カフカ | 2D | `kafka` | [ZIP](honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip) |
-| 花火 | 2D | `sparkle` | [ZIP](honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip) |
-| ブラックスワン | 2D | `black-swan` | [ZIP](honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip) |
-| 鏡流 | 2D | `jingliu` | [ZIP](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) |
-| 銀狼 | 2D | `silver-wolf` | [ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) |
-| 三月なのか | 2D | `march-7th` | [ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) |
-| 星 | 2D | `stelle` | [ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
-| 穹 | 2D | `caelus` | [ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
-| 飛霄 | 2D | `feixiao` | [ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
-| ヴェルト | 2D | `welt` | [ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) |
-| 姫子 | 2D | `himeko` | [ZIP](honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip) |
+| キャラクター | 形式 | ID | デスクトップ | ウェブ |
+| --- | --- | --- | --- | --- |
+| 丹恒・飲月 | 2D | `dan-heng-imbibitor-lunae` | [導入リンク](docs/install.ja.md#install-dan-heng-imbibitor-lunae) · [ZIP](honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-web.png) |
+| 景元 | 2D | `jing-yuan` | [導入リンク](docs/install.ja.md#install-jing-yuan) · [ZIP](honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/jing-yuan/jing-yuan-2d-web.png) |
+| 黄泉 | 2D | `acheron` | [導入リンク](docs/install.ja.md#install-acheron) · [ZIP](honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/acheron/acheron-2d-web.png) |
+| ロビン | 2D | `robin` | [導入リンク](docs/install.ja.md#install-robin) · [ZIP](honkai-star-rail/robin/robin-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/robin/robin-2d-web.png) |
+| ホタル | 2D | `firefly` | [導入リンク](docs/install.ja.md#install-firefly) · [ZIP](honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/firefly/firefly-2d-web.png) |
+| 刃 | 2D | `blade` | [導入リンク](docs/install.ja.md#install-blade) · [ZIP](honkai-star-rail/blade/blade-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/blade/blade-2d-web.png) |
+| ルアン・メェイ | 2D | `ruan-mei` | [導入リンク](docs/install.ja.md#install-ruan-mei) · [ZIP](honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/ruan-mei/ruan-mei-2d-web.png) |
+| アベンチュリン | 2D | `aventurine` | [導入リンク](docs/install.ja.md#install-aventurine) · [ZIP](honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/aventurine/aventurine-2d-web.png) |
+| サンデー | 2D | `sunday` | [導入リンク](docs/install.ja.md#install-sunday) · [ZIP](honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/sunday/sunday-2d-web.png) |
+| カフカ | 2D | `kafka` | [導入リンク](docs/install.ja.md#install-kafka) · [ZIP](honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Kafka/kafka-2d-web.png) |
+| 花火 | 2D | `sparkle` | [導入リンク](docs/install.ja.md#install-sparkle) · [ZIP](honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Sparkle/sparkle-2d-web.png) |
+| ブラックスワン | 2D | `black-swan` | [導入リンク](docs/install.ja.md#install-black-swan) · [ZIP](honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Black%20Swan/black-swan-2d-web.png) |
+| 鏡流 | 2D | `jingliu` | [導入リンク](docs/install.ja.md#install-jingliu) · [ZIP](honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Jingliu/jingliu-2d-web.png) |
+| 銀狼 | 2D | `silver-wolf` | [導入リンク](docs/install.ja.md#install-silver-wolf) · [ZIP](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Silver%20Wolf/silver-wolf-2d-web.png) |
+| 三月なのか | 2D | `march-7th` | [導入リンク](docs/install.ja.md#install-march-7th) · [ZIP](honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/March%207th/march-7th-2d-web.png) |
+| 星 | 2D | `stelle` | [導入リンク](docs/install.ja.md#install-stelle) · [ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Stelle/stelle-2d-web.png) |
+| 穹 | 2D | `caelus` | [導入リンク](docs/install.ja.md#install-caelus) · [ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Caelus/caelus-2d-web.png) |
+| 飛霄 | 2D | `feixiao` | [導入リンク](docs/install.ja.md#install-feixiao) · [ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Feixiao/feixiao-2d-web.png) |
+| ヴェルト | 2D | `welt` | [導入リンク](docs/install.ja.md#install-welt) · [ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Welt/welt-2d-web.png) |
+| 姫子 | 2D | `himeko` | [導入リンク](docs/install.ja.md#install-himeko) · [ZIP](honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip) | [PNG](honkai-star-rail/Himeko/himeko-2d-web.png) |
 
 </details>
 
@@ -525,29 +527,29 @@
 <details>
 <summary><b>崩壊3rd</b> · 20キャラクター / 21エディション　<kbd>開く</kbd></summary>
 
-| キャラクター | 形式 | ID | ダウンロード |
-| --- | --- | --- | --- |
-| 雷電芽衣 | 2D | `raiden-mei` | [ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip) |
-| 雷電芽衣 | 3Dレンダー | `raiden-mei-3d` | [ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip) |
-| ケビン・カスラナ | 2D | `kevin-kaslana` | [ZIP](honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip) |
-| オットー・アポカリプス | 2D | `otto-apocalypse` | [ZIP](honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip) |
-| キアナ・カスラナ | 2D | `kiana-kaslana` | [ZIP](honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip) |
-| フカ | 2D | `fu-hua` | [ZIP](honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip) |
-| ブローニャ | 2D | `bronya-zaychik` | [ZIP](honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip) |
-| ゼーレ | 2D | `seele-vollerei` | [ZIP](honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip) |
-| テレサ | 2D | `theresa` | [ZIP](honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip) |
-| カレン | 2D | `kallen-kaslana` | [ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) |
-| リタ | 2D | `rita-rossweisse` | [ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) |
-| デュランダル | 2D | `durandal` | [ZIP をダウンロード](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) |
-| 八重桜 | 2D | `yae-sakura` | [ZIP をダウンロード](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) |
-| メビウス | 2D | `mobius` | [ZIP をダウンロード](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) |
-| 月下 | 2D | `lunar-vow-crimson-love` | [ZIP をダウンロード](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) |
-| パルドフェリス | 2D | `pardofelis` | [ZIP をダウンロード](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) |
-| エデン | 2D | `eden` | [ZIP をダウンロード](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) |
-| グレーシュ | 2D | `griseo` | [ZIP をダウンロード](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) |
-| 識の律者 | 2D | `herrscher-of-sentience` | [ZIP をダウンロード](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) |
-| 空の律者 | 2D | `herrscher-of-the-void` | [ZIP をダウンロード](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) |
-| 李素裳 | 2D | `sushang` | [ZIP](honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip) |
+| キャラクター | 形式 | ID | デスクトップ | ウェブ |
+| --- | --- | --- | --- | --- |
+| 雷電芽衣 | 2D | `raiden-mei` | [導入リンク](docs/install.ja.md#install-raiden-mei) · [ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/raiden-mei/raiden-mei-2d-web.png) |
+| 雷電芽衣 | 3Dレンダー | `raiden-mei-3d` | [導入リンク](docs/install.ja.md#install-raiden-mei-3d) · [ZIP](honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/raiden-mei/raiden-mei-3d-web.png) |
+| ケビン・カスラナ | 2D | `kevin-kaslana` | [導入リンク](docs/install.ja.md#install-kevin-kaslana) · [ZIP](honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-web.png) |
+| オットー・アポカリプス | 2D | `otto-apocalypse` | [導入リンク](docs/install.ja.md#install-otto-apocalypse) · [ZIP](honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-web.png) |
+| キアナ・カスラナ | 2D | `kiana-kaslana` | [導入リンク](docs/install.ja.md#install-kiana-kaslana) · [ZIP](honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-web.png) |
+| フカ | 2D | `fu-hua` | [導入リンク](docs/install.ja.md#install-fu-hua) · [ZIP](honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Fu%20Hua/fu-hua-2d-web.png) |
+| ブローニャ | 2D | `bronya-zaychik` | [導入リンク](docs/install.ja.md#install-bronya-zaychik) · [ZIP](honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-web.png) |
+| ゼーレ | 2D | `seele-vollerei` | [導入リンク](docs/install.ja.md#install-seele-vollerei) · [ZIP](honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-web.png) |
+| テレサ | 2D | `theresa` | [導入リンク](docs/install.ja.md#install-theresa) · [ZIP](honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Theresa/theresa-2d-web.png) |
+| カレン | 2D | `kallen-kaslana` | [導入リンク](docs/install.ja.md#install-kallen-kaslana) · [ZIP](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-web.png) |
+| リタ | 2D | `rita-rossweisse` | [導入リンク](docs/install.ja.md#install-rita-rossweisse) · [ZIP](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-web.png) |
+| デュランダル | 2D | `durandal` | [導入リンク](docs/install.ja.md#install-durandal) · [ZIP](honkai-impact-3rd/Durandal/durandal-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Durandal/durandal-2d-web.png) |
+| 八重桜 | 2D | `yae-sakura` | [導入リンク](docs/install.ja.md#install-yae-sakura) · [ZIP](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-web.png) |
+| メビウス | 2D | `mobius` | [導入リンク](docs/install.ja.md#install-mobius) · [ZIP](honkai-impact-3rd/mobius/mobius-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/mobius/mobius-2d-web.png) |
+| 月下 | 2D | `lunar-vow-crimson-love` | [導入リンク](docs/install.ja.md#install-lunar-vow-crimson-love) · [ZIP](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/apocalypse/lunar-vow-crimson-love-2d-web.png) |
+| パルドフェリス | 2D | `pardofelis` | [導入リンク](docs/install.ja.md#install-pardofelis) · [ZIP](honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Pardofelis/pardofelis-2d-web.png) |
+| エデン | 2D | `eden` | [導入リンク](docs/install.ja.md#install-eden) · [ZIP](honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Eden/eden-2d-web.png) |
+| グレーシュ | 2D | `griseo` | [導入リンク](docs/install.ja.md#install-griseo) · [ZIP](honkai-impact-3rd/Griseo/griseo-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Griseo/griseo-2d-web.png) |
+| 識の律者 | 2D | `herrscher-of-sentience` | [導入リンク](docs/install.ja.md#install-herrscher-of-sentience) · [ZIP](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Herrscher%20of%20Sentience/herrscher-of-sentience-2d-web.png) |
+| 空の律者 | 2D | `herrscher-of-the-void` | [導入リンク](docs/install.ja.md#install-herrscher-of-the-void) · [ZIP](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-web.png) |
+| 李素裳 | 2D | `sushang` | [導入リンク](docs/install.ja.md#install-sushang) · [ZIP](honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip) | [PNG](honkai-impact-3rd/Sushang/sushang-2d-web.png) |
 
 </details>
 
@@ -555,26 +557,26 @@
 <details>
 <summary><b>ゼンレスゾーンゼロ</b> · 18キャラクター　<kbd>開く</kbd></summary>
 
-| キャラクター | 形式 | ID | ダウンロード |
-| --- | --- | --- | --- |
-| エレン・ジョー | 2D | `ellen-joe` | [ZIP](zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip) |
-| 星見雅 | 2D | `miyabi` | [ZIP](zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip) |
-| ニコ・デマラ | 2D | `nicole-demara` | [ZIP](zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip) |
-| ジェーン・ドゥ | 2D | `jane-doe` | [ZIP](zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip) |
-| アンビー・デマラ | 2D | `anby-demara` | [ZIP](zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip) |
-| バーニス | 2D | `burnice-white` | [ZIP](zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip) |
-| ライト | 2D | `lighter` | [ZIP](zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip) |
-| 朱鳶 | 2D | `zhu-yuan` | [ZIP](zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip) |
-| ビビアン | 2D | `vivian-banshee` | [ZIP](zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip) |
-| ライカン | 2D | `von-lycaon` | [ZIP](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) |
-| ハルマサ | 2D | `asaba-harumasa` | [ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) |
-| シーザー | 2D | `caesar-king` | [ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) |
-| イヴリン | 2D | `evelyn-chevalier` | [ZIP をダウンロード](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) |
-| 柳 | 2D | `yanagi` | [ZIP をダウンロード](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) |
-| ヒューゴ | 2D | `hugo-vlad` | [ZIP をダウンロード](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
-| ビリー | 2D | `billy-kid` | [ZIP をダウンロード](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
-| 青衣 | 2D | `qingyi` | [ZIP をダウンロード](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
-| アストラ | 2D | `astra-yao` | [ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) |
+| キャラクター | 形式 | ID | デスクトップ | ウェブ |
+| --- | --- | --- | --- | --- |
+| エレン・ジョー | 2D | `ellen-joe` | [導入リンク](docs/install.ja.md#install-ellen-joe) · [ZIP](zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/ellen-joe/ellen-joe-2d-web.png) |
+| 星見雅 | 2D | `miyabi` | [導入リンク](docs/install.ja.md#install-miyabi) · [ZIP](zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/hoshimi-miyabi/miyabi-2d-web.png) |
+| ニコ・デマラ | 2D | `nicole-demara` | [導入リンク](docs/install.ja.md#install-nicole-demara) · [ZIP](zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/nicole-demara/nicole-demara-2d-web.png) |
+| ジェーン・ドゥ | 2D | `jane-doe` | [導入リンク](docs/install.ja.md#install-jane-doe) · [ZIP](zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/jane-doe/jane-doe-2d-web.png) |
+| アンビー・デマラ | 2D | `anby-demara` | [導入リンク](docs/install.ja.md#install-anby-demara) · [ZIP](zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/anby-demara/anby-demara-2d-web.png) |
+| バーニス | 2D | `burnice-white` | [導入リンク](docs/install.ja.md#install-burnice-white) · [ZIP](zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Burnice%20White/burnice-white-2d-web.png) |
+| ライト | 2D | `lighter` | [導入リンク](docs/install.ja.md#install-lighter) · [ZIP](zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Lighter/lighter-2d-web.png) |
+| 朱鳶 | 2D | `zhu-yuan` | [導入リンク](docs/install.ja.md#install-zhu-yuan) · [ZIP](zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-web.png) |
+| ビビアン | 2D | `vivian-banshee` | [導入リンク](docs/install.ja.md#install-vivian-banshee) · [ZIP](zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-web.png) |
+| ライカン | 2D | `von-lycaon` | [導入リンク](docs/install.ja.md#install-von-lycaon) · [ZIP](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-web.png) |
+| ハルマサ | 2D | `asaba-harumasa` | [導入リンク](docs/install.ja.md#install-asaba-harumasa) · [ZIP](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Asaba%20Harumasa/asaba-harumasa-2d-web.png) |
+| シーザー | 2D | `caesar-king` | [導入リンク](docs/install.ja.md#install-caesar-king) · [ZIP](zenless-zone-zero/Caesar%20King/caesar-king-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Caesar%20King/caesar-king-2d-web.png) |
+| イヴリン | 2D | `evelyn-chevalier` | [導入リンク](docs/install.ja.md#install-evelyn-chevalier) · [ZIP](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Evelyn%20Chevalier/evelyn-chevalier-2d-web.png) |
+| 柳 | 2D | `yanagi` | [導入リンク](docs/install.ja.md#install-yanagi) · [ZIP](zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Yanagi/yanagi-2d-web.png) |
+| ヒューゴ | 2D | `hugo-vlad` | [導入リンク](docs/install.ja.md#install-hugo-vlad) · [ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-web.png) |
+| ビリー | 2D | `billy-kid` | [導入リンク](docs/install.ja.md#install-billy-kid) · [ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Billy%20Kid/billy-kid-2d-web.png) |
+| 青衣 | 2D | `qingyi` | [導入リンク](docs/install.ja.md#install-qingyi) · [ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Qingyi/qingyi-2d-web.png) |
+| アストラ | 2D | `astra-yao` | [導入リンク](docs/install.ja.md#install-astra-yao) · [ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) | [PNG](zenless-zone-zero/Astra%20Yao/astra-yao-2d-web.png) |
 
 </details>
 
@@ -582,17 +584,17 @@
 <details>
 <summary><b>プチプラネット</b> · 8キャラクター · 9エディション　<kbd>開く</kbd></summary>
 
-| キャラクター | 形式 | ID | ダウンロード |
-| --- | --- | --- | --- |
-| ユンカ | 2D | `yunguo` | [ZIP をダウンロード](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) |
-| モーバ | 2D・通常 | `mobai` | [ZIP をダウンロード](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) |
-| モーバ | 2D・チャイナ服 | `mobai-cheongsam` | [ZIP をダウンロード](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) |
-| メードリン | 2D | `medowlyn` | [ZIP をダウンロード](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) |
-| エササーニ | 2D | `esassani` | [ZIP をダウンロード](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) |
-| グレン | 2D | `glenn` | [ZIP をダウンロード](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) |
-| モルス | 2D | `mors` | [ZIP をダウンロード](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) |
-| フロスティア | 2D | `frostia` | [ZIP をダウンロード](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) |
-| イサキ | 2D | `isaki` | [ZIP をダウンロード](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) |
+| キャラクター | 形式 | ID | デスクトップ | ウェブ |
+| --- | --- | --- | --- | --- |
+| ユンカ | 2D | `yunguo` | [導入リンク](docs/install.ja.md#install-yunguo) · [ZIP](tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Yunguo/yunguo-2d-web.png) |
+| モーバ | 2D・通常 | `mobai` | [導入リンク](docs/install.ja.md#install-mobai) · [ZIP](tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Mobai/mobai-2d-web.png) |
+| モーバ | 2D・チャイナ服 | `mobai-cheongsam` | [導入リンク](docs/install.ja.md#install-mobai-cheongsam) · [ZIP](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-web.png) |
+| メードリン | 2D | `medowlyn` | [導入リンク](docs/install.ja.md#install-medowlyn) · [ZIP](tiny%20planet/Medowlyn/medowlyn-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Medowlyn/medowlyn-2d-web.png) |
+| エササーニ | 2D | `esassani` | [導入リンク](docs/install.ja.md#install-esassani) · [ZIP](tiny%20planet/Esassani/esassani-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Esassani/esassani-2d-web.png) |
+| グレン | 2D | `glenn` | [導入リンク](docs/install.ja.md#install-glenn) · [ZIP](tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Glenn/glenn-2d-web.png) |
+| モルス | 2D | `mors` | [導入リンク](docs/install.ja.md#install-mors) · [ZIP](tiny%20planet/Mors/mors-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Mors/mors-2d-web.png) |
+| フロスティア | 2D | `frostia` | [導入リンク](docs/install.ja.md#install-frostia) · [ZIP](tiny%20planet/Frostia/frostia-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Frostia/frostia-2d-web.png) |
+| イサキ | 2D | `isaki` | [導入リンク](docs/install.ja.md#install-isaki) · [ZIP](tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip) | [PNG](tiny%20planet/Isaki/isaki-2d-web.png) |
 
 </details>
 
@@ -600,15 +602,15 @@
 <details>
 <summary><b>その他</b> · 3キャラクター　<kbd>開く</kbd></summary>
 
-| キャラクター | 形式 | ID | ダウンロード |
-| --- | --- | --- | --- |
-| 伊黒小芭内 | 2D | `obanai` | [ZIP](others/obanai-iguro/obanai-2d-codex-pet-v2.zip) |
-| 甘露寺蜜璃 | 2D | `mitsuri-kanroji` | [ZIP](others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip) |
-| 鬼舞辻無惨 | 2D | `kibutsuji-muzan` | [ZIP](others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip) |
+| キャラクター | 形式 | ID | デスクトップ | ウェブ |
+| --- | --- | --- | --- | --- |
+| 伊黒小芭内 | 2D | `obanai` | [導入リンク](docs/install.ja.md#install-obanai) · [ZIP](others/obanai-iguro/obanai-2d-codex-pet-v2.zip) | [PNG](others/obanai-iguro/obanai-2d-web.png) |
+| 甘露寺蜜璃 | 2D | `mitsuri-kanroji` | [導入リンク](docs/install.ja.md#install-mitsuri-kanroji) · [ZIP](others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip) | [PNG](others/mitsuri-kanroji/mitsuri-kanroji-2d-web.png) |
+| 鬼舞辻無惨 | 2D | `kibutsuji-muzan` | [導入リンク](docs/install.ja.md#install-kibutsuji-muzan) · [ZIP](others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip) | [PNG](others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-web.png) |
 
 </details>
 
-各アーカイブには、次のファイルが含まれています。
+手動でインストールする場合、各キャラクターの ZIP には次のファイルが入っています。
 
 ```text
 pet.json
@@ -616,7 +618,17 @@ spritesheet.webp
 README.md
 ```
 
+<a id="pet-setup"></a>
+
 ## インストール
+
+### ウェブ版 ChatGPT
+
+[ダウンロード欄](#downloads) の **PNG** から、GitHub 上の元の画像を保存します。ChatGPT の **設定 → パーソナライズ → ペット → ペットを選択 → ペットをアップロード** でその画像を選んでください。利用できるかどうかはアカウントやワークスペースによって異なります。[公式ガイド](https://learn.chatgpt.com/docs/pets)
+
+### デスクトップ版 Codex
+
+[かんたんインストール](docs/install.ja.md) にはインターネット接続と、ブラウザーから Codex を開く許可が必要です。確認画面が表示されない場合はキャラクターの **ZIP** をお使いください。
 
 魈を例にすると、次のコマンドでインストールできます。
 
@@ -643,6 +655,8 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 [各バージョンの修正記録とオフライン HTML 比較](docs/pet-compatibility-2026-11-06.md)。
 
 ## Codex v2 仕様
+
+キャラクター一覧と新着バナーの待機アニメーションは **1 周 6.6 秒** です。実際の再生や切り替えはアプリが制御します。ウェブ用 PNG（`1536×1872`）には 9 種類の動作が入っています。以下の 16 方向の視線はデスクトップ版の仕様です。
 
 | 項目 | 内容 |
 | --- | --- |
