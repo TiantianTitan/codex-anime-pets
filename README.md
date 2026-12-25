@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>88 CHARACTERS</code>
-  <code>90 EDITIONS</code>
+  <code>89 CHARACTERS</code>
+  <code>91 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v88.webp" width="100%" alt="New arrivals: Feixiao, Klee, and Welt">
+  <img src="assets/readme/new-arrivals-stage-v89.webp" width="100%" alt="New arrivals: Klee, Welt, and Himeko">
 </p>
 
 <p align="center">
-  <a href="#character-86-feixiao"><kbd>Feixiao</kbd></a>
   <a href="#character-87-klee"><kbd>Klee</kbd></a>
   <a href="#character-88-welt"><kbd>Welt</kbd></a>
+  <a href="#character-89-himeko"><kbd>Himeko</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v88.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 88 characters and 90 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v89.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 89 characters and 91 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,7 +81,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 22</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 19</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 20</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
@@ -89,7 +89,7 @@
 </p>
 
 <details>
-<summary><b>Full roster · 88 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 89 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -595,11 +595,15 @@
     </td>
   </tr>
   <tr>
-    <td width="33%"></td>
     <td align="center" valign="top" width="33%">
       <sub>88</sub><br>
       <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp" width="155" alt="Welt idle animation"></a><br>
       <b>Welt</b><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <sub>89</sub><br>
+      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp" width="155" alt="Himeko idle animation"></a><br>
+      <b>Himeko</b><br>
     </td>
     <td width="33%"></td>
   </tr>
@@ -2560,6 +2564,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-89-himeko" name="character-89-himeko"></a>
+<details>
+<summary><b>89 · Himeko</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp" width="190" alt="Himeko idle animation"></td>
+    <td>
+      <b>2D anime sticker · Honkai: Star Rail</b><br>
+      Himeko cradles her coffee in both hands and closes her eyes for a sip. When she tilts her head and holds out a hand, it’s your turn.<br><br>
+      <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/himeko/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/himeko/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2603,7 +2628,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>Honkai: Star Rail</b> · 19 companions　<kbd>Open</kbd></summary>
+<summary><b>Honkai: Star Rail</b> · 20 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2626,6 +2651,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Caelus | 2D | `caelus` | [Download ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 | Feixiao | 2D | `feixiao` | [Download ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
 | Welt | 2D | `welt` | [Download ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) |
+| Himeko | 2D | `himeko` | [Download ZIP](honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2742,7 +2768,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 90 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 91 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
