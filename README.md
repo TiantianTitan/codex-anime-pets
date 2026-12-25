@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>90 CHARACTERS</code>
-  <code>92 EDITIONS</code>
+  <code>91 CHARACTERS</code>
+  <code>93 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v90.webp" width="100%" alt="New arrivals: Welt, Himeko, and Clorinde">
+  <img src="assets/readme/new-arrivals-stage-v91.webp" width="100%" alt="New arrivals: Himeko, Clorinde, and Astra Yao">
 </p>
 
 <p align="center">
-  <a href="#character-88-welt"><kbd>Welt</kbd></a>
   <a href="#character-89-himeko"><kbd>Himeko</kbd></a>
   <a href="#character-90-clorinde"><kbd>Clorinde</kbd></a>
+  <a href="#character-91-astra-yao"><kbd>Astra Yao</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v90.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 90 characters and 92 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v91.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 91 characters and 93 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -83,13 +83,13 @@
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 23</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 20</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 18</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
   <a href="#downloads-others"><kbd>Others · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Full roster · 90 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 91 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -610,6 +610,15 @@
       <a href="#character-90-clorinde"><img src="assets/readme/idle/clorinde.webp" width="155" alt="Clorinde idle animation"></a><br>
       <b>Clorinde</b><br>
     </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>91</sub><br>
+      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp" width="155" alt="Astra Yao idle animation"></a><br>
+      <b>Astra Yao</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2610,6 +2619,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-91-astra-yao" name="character-91-astra-yao"></a>
+<details>
+<summary><b>91 · Astra Yao</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp" width="190" alt="Astra Yao idle animation"></td>
+    <td>
+      <b>2D anime sticker · Zenless Zone Zero</b><br>
+      Astra Yao blows you a kiss with a wink. When she picks up her gold microphone, she closes her eyes for a few bars.<br><br>
+      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/astra-yao/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/astra-yao/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2712,7 +2742,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 17 companions　<kbd>Open</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 18 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2733,6 +2763,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Hugo Vlad | 2D | `hugo-vlad` | [Download ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
 | Billy Kid | 2D | `billy-kid` | [Download ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
 | Qingyi | 2D | `qingyi` | [Download ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
+| Astra Yao | 2D | `astra-yao` | [Download ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2794,7 +2825,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 92 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 93 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 

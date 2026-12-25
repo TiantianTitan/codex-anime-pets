@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>90 个角色</code>
-  <code>92 个版本</code>
+  <code>91 个角色</code>
+  <code>93 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v90.zh-CN.webp" width="100%" alt="最新加入：瓦尔特、姬子与克洛琳德">
+  <img src="assets/readme/new-arrivals-stage-v91.zh-CN.webp" width="100%" alt="最新加入：姬子、克洛琳德与耀嘉音">
 </p>
 
 <p align="center">
-  <a href="#character-88-welt"><kbd>瓦尔特</kbd></a>
   <a href="#character-89-himeko"><kbd>姬子</kbd></a>
   <a href="#character-90-clorinde"><kbd>克洛琳德</kbd></a>
+  <a href="#character-91-astra-yao"><kbd>耀嘉音</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v90.zh-CN.webp" width="100%" alt="收录六部作品、90 位角色和 92 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v91.zh-CN.webp" width="100%" alt="收录六部作品、91 位角色和 93 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>原神 · 23</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 20</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 19</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 17</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 18</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 8</kbd></a>
   <a href="#downloads-others"><kbd>其他 · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>完整收藏 · 90 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 91 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -608,6 +608,15 @@
       <a href="#character-90-clorinde"><img src="assets/readme/idle/clorinde.webp" width="155" alt="克洛琳德的待机动画"></a><br>
       <b>克洛琳德</b><br>
     </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>91</sub><br>
+      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp" width="155" alt="耀嘉音的待机动画"></a><br>
+      <b>耀嘉音</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2608,6 +2617,27 @@
 
 </details>
 
+<a id="character-91-astra-yao" name="character-91-astra-yao"></a>
+<details>
+<summary><b>91 · 耀嘉音</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp" width="190" alt="耀嘉音的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 绝区零</b><br>
+      耀嘉音眨眨眼，朝你送来一个飞吻。轮到她开嗓时，她会举起金色麦克风，闭上眼睛轻唱几句。<br><br>
+      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/astra-yao/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/astra-yao/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2710,7 +2740,7 @@
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>绝区零</b> · 17 位角色　<kbd>展开</kbd></summary>
+<summary><b>绝区零</b> · 18 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2731,6 +2761,7 @@
 | 雨果 | 2D | `hugo-vlad` | [下载 ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
 | 比利 | 2D | `billy-kid` | [下载 ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
 | 青衣 | 2D | `qingyi` | [下载 ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
+| 耀嘉音 | 2D | `astra-yao` | [下载 ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2792,7 +2823,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 92 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 93 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 

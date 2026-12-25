@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>90 PERSONNAGES</code>
-  <code>92 ÉDITIONS</code>
+  <code>91 PERSONNAGES</code>
+  <code>93 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v90.fr.webp" width="100%" alt="Nouveaux compagnons : Welt, Himeko et Clorinde">
+  <img src="assets/readme/new-arrivals-stage-v91.fr.webp" width="100%" alt="Nouveaux compagnons : Himeko, Clorinde et Astra Yao">
 </p>
 
 <p align="center">
-  <a href="#character-88-welt"><kbd>Welt</kbd></a>
   <a href="#character-89-himeko"><kbd>Himeko</kbd></a>
   <a href="#character-90-clorinde"><kbd>Clorinde</kbd></a>
+  <a href="#character-91-astra-yao"><kbd>Astra Yao</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v90.fr.webp" width="100%" alt="Collection complète de six séries, 90 personnages et 92 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v91.fr.webp" width="100%" alt="Collection complète de six séries, 91 personnages et 93 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -81,13 +81,13 @@
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 23</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 20</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
-  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
+  <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 18</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
   <a href="#downloads-others"><kbd>Autres · 3</kbd></a>
 </p>
 
 <details>
-<summary><b>Collection complète · 90 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 91 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -608,6 +608,15 @@
       <a href="#character-90-clorinde"><img src="assets/readme/idle/clorinde.webp" width="155" alt="Animation d’attente de Clorinde"></a><br>
       <b>Clorinde</b><br>
     </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>91</sub><br>
+      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp" width="155" alt="Animation d’attente d’Astra Yao"></a><br>
+      <b>Astra Yao</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2608,6 +2617,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-91-astra-yao" name="character-91-astra-yao"></a>
+<details>
+<summary><b>91 · Astra Yao</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp" width="190" alt="Animation d’attente d’Astra Yao"></td>
+    <td>
+      <b>Illustration 2D · Zenless Zone Zero</b><br>
+      Astra Yao vous envoie un baiser avec un clin d’œil. Puis elle porte son micro doré à ses lèvres et chante quelques mesures les yeux fermés.<br><br>
+      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/astra-yao/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/astra-yao/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2710,7 +2740,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-zenless-zone-zero"></a>
 <details>
-<summary><b>Zenless Zone Zero</b> · 17 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Zenless Zone Zero</b> · 18 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2731,6 +2761,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Hugo Vlad | 2D | `hugo-vlad` | [Télécharger le ZIP](zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip) |
 | Billy Kid | 2D | `billy-kid` | [Télécharger le ZIP](zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip) |
 | Qingyi | 2D | `qingyi` | [Télécharger le ZIP](zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip) |
+| Astra Yao | 2D | `astra-yao` | [Télécharger le ZIP](zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2792,7 +2823,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 92 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 93 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 
