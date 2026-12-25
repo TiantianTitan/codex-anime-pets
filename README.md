@@ -12,8 +12,8 @@
 <p><b>Your favorite characters, reimagined as lively companions for Codex.</b></p>
 
 <p>
-  <code>86 CHARACTERS</code>
-  <code>88 EDITIONS</code>
+  <code>87 CHARACTERS</code>
+  <code>89 EDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 LOOK DIRECTIONS</code>
 </p>
@@ -43,13 +43,13 @@
 
 <a id="new-arrivals"></a>
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v86.webp" width="100%" alt="New arrivals: Herrscher of the Void, Dainsleif, and Feixiao">
+  <img src="assets/readme/new-arrivals-stage-v87.webp" width="100%" alt="New arrivals: Dainsleif, Feixiao, and Klee">
 </p>
 
 <p align="center">
-  <a href="#character-84-herrscher-of-the-void"><kbd>Herrscher of the Void</kbd></a>
   <a href="#character-85-dainsleif"><kbd>Dainsleif</kbd></a>
   <a href="#character-86-feixiao"><kbd>Feixiao</kbd></a>
+  <a href="#character-87-klee"><kbd>Klee</kbd></a>
 </p>
 
 <div align="center">
@@ -61,7 +61,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v86.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 86 characters and 88 editions across six series"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v87.webp" width="100%" alt="Complete Codex Anime Pets collection wall with 87 characters and 89 editions across six series"></a>
 </p>
 
 <table align="center" width="100%">
@@ -80,7 +80,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 21</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 22</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 18</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
@@ -89,7 +89,7 @@
 </p>
 
 <details>
-<summary><b>Full roster · 86 characters</b>　<kbd>Open character gallery</kbd></summary>
+<summary><b>Full roster · 87 characters</b>　<kbd>Open character gallery</kbd></summary>
 
 <br>
 
@@ -588,7 +588,11 @@
       <a href="#character-86-feixiao"><img src="assets/readme/idle/feixiao.webp" width="155" alt="Feixiao idle animation"></a><br>
       <b>Feixiao</b><br>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>87</sub><br>
+      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp" width="155" alt="Klee idle animation"></a><br>
+      <b>Klee</b><br>
+    </td>
   </tr>
 </table>
 
@@ -2505,6 +2509,27 @@ Two outfits, the same warm storybook look.
 
 </details>
 
+<a id="character-87-klee" name="character-87-klee"></a>
+<details>
+<summary><b>87 · Klee</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp" width="190" alt="Klee idle animation"></td>
+    <td>
+      <b>2D anime sticker · Genshin Impact</b><br>
+      Klee crouches, springs up with both knees tucked, and lands on the very same spot. The white feather on her cap bobs along for the ride.<br><br>
+      <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><b>Download 2D edition</b></a> ·
+      <a href="assets/readme/sheets/klee/animations.png">Animation sheet</a> ·
+      <a href="assets/readme/sheets/klee/look-directions.png">16 look directions</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Five animated companions hopping from left to right beneath a twilight sky">
 </p>
@@ -2517,7 +2542,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>Genshin Impact</b> · 21 companions　<kbd>Open</kbd></summary>
+<summary><b>Genshin Impact</b> · 22 companions　<kbd>Open</kbd></summary>
 
 | Character | Edition | Pet ID | Package |
 | --- | --- | --- | --- |
@@ -2542,6 +2567,7 @@ The packages are grouped by series. Open a group to see its characters and downl
 | Neuvillette | 2D | `neuvillette` | [Download ZIP](genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip) |
 | Yoimiya | 2D | `yoimiya` | [Download ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
 | Dainsleif | 2D | `dainsleif` | [Download ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) |
+| Klee | 2D | `klee` | [Download ZIP](genshin-impact/Klee/klee-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2685,7 +2711,7 @@ The resulting folder should look like this:
 
 To keep both Raiden Mei editions, install them in `raiden-mei/` and `raiden-mei-3d/`. Their IDs are separate.
 
-All 88 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
+All 89 edition ZIPs use the flat layout above and can be extracted directly into the character's directory. The manifest must be at `~/.codex/pets/<pet-id>/pet.json`. Remove any extra wrapping folder when using an older archive. On Windows, use `%USERPROFILE%\.codex\pets\<pet-id>\`; if you set `CODEX_HOME`, use its `pets/` directory.
 
 In the desktop app, open **Settings → Pets**, click **Refresh**, select the character, and enter `/pet` to show it. If it is missing, check the folder depth and that both package files were copied.
 
