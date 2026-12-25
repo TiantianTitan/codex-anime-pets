@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>89 个角色</code>
-  <code>91 个版本</code>
+  <code>90 个角色</code>
+  <code>92 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v89.zh-CN.webp" width="100%" alt="最新加入：可莉、瓦尔特与姬子">
+  <img src="assets/readme/new-arrivals-stage-v90.zh-CN.webp" width="100%" alt="最新加入：瓦尔特、姬子与克洛琳德">
 </p>
 
 <p align="center">
-  <a href="#character-87-klee"><kbd>可莉</kbd></a>
   <a href="#character-88-welt"><kbd>瓦尔特</kbd></a>
   <a href="#character-89-himeko"><kbd>姬子</kbd></a>
+  <a href="#character-90-clorinde"><kbd>克洛琳德</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v89.zh-CN.webp" width="100%" alt="收录六部作品、89 位角色和 91 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v90.zh-CN.webp" width="100%" alt="收录六部作品、90 位角色和 92 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -78,7 +78,7 @@
 </table>
 
 <p align="center">
-  <a href="#downloads-genshin-impact"><kbd>原神 · 22</kbd></a>
+  <a href="#downloads-genshin-impact"><kbd>原神 · 23</kbd></a>
   <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 20</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 17</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>完整收藏 · 89 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 90 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -603,7 +603,11 @@
       <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp" width="155" alt="姬子的待机动画"></a><br>
       <b>姬子</b><br>
     </td>
-    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>90</sub><br>
+      <a href="#character-90-clorinde"><img src="assets/readme/idle/clorinde.webp" width="155" alt="克洛琳德的待机动画"></a><br>
+      <b>克洛琳德</b><br>
+    </td>
   </tr>
 </table>
 
@@ -2583,6 +2587,27 @@
 
 </details>
 
+<a id="character-90-clorinde" name="character-90-clorinde"></a>
+<details>
+<summary><b>90 · 克洛琳德</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/clorinde.webp" width="190" alt="克洛琳德的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 原神</b><br>
+      克洛琳德抬手轻触帽檐，向你致意。决斗间隙，她会双手捧起茶杯，闭眼抿上一口。<br><br>
+      <a href="genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/clorinde/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/clorinde/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2595,7 +2620,7 @@
 
 <a id="downloads-genshin-impact"></a>
 <details>
-<summary><b>原神</b> · 22 位角色　<kbd>展开</kbd></summary>
+<summary><b>原神</b> · 23 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2621,6 +2646,7 @@
 | 宵宫 | 2D | `yoimiya` | [下载 ZIP](genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip) |
 | 戴因斯雷布 | 2D | `dainsleif` | [下载 ZIP](genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip) |
 | 可莉 | 2D | `klee` | [下载 ZIP](genshin-impact/Klee/klee-2d-codex-pet-v2.zip) |
+| 克洛琳德 | 2D | `clorinde` | [下载 ZIP](genshin-impact/Clorinde/clorinde-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2766,7 +2792,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 91 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 92 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 
