@@ -12,8 +12,8 @@
 <p><b>Vos personnages préférés deviennent de petits compagnons animés pour Codex.</b></p>
 
 <p>
-  <code>87 PERSONNAGES</code>
-  <code>89 ÉDITIONS</code>
+  <code>88 PERSONNAGES</code>
+  <code>90 ÉDITIONS</code>
   <code>9 ANIMATIONS</code>
   <code>16 DIRECTIONS</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v87.fr.webp" width="100%" alt="Nouveaux compagnons : Dainsleif, Feixiao et Klee">
+  <img src="assets/readme/new-arrivals-stage-v88.fr.webp" width="100%" alt="Nouveaux compagnons : Feixiao, Klee et Welt">
 </p>
 
 <p align="center">
-  <a href="#character-85-dainsleif"><kbd>Dainsleif</kbd></a>
   <a href="#character-86-feixiao"><kbd>Feixiao</kbd></a>
   <a href="#character-87-klee"><kbd>Klee</kbd></a>
+  <a href="#character-88-welt"><kbd>Welt</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v87.fr.webp" width="100%" alt="Collection complète de six séries, 87 personnages et 89 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v88.fr.webp" width="100%" alt="Collection complète de six séries, 88 personnages et 90 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>Genshin Impact · 22</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 18</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>Honkai: Star Rail · 19</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>Honkai Impact 3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>Zenless Zone Zero · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>Petit Planet · 8</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>Collection complète · 87 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
+<summary><b>Collection complète · 88 personnages</b>　<kbd>Ouvrir la galerie</kbd></summary>
 
 <br>
 
@@ -591,6 +591,15 @@
       <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp" width="155" alt="Animation d’attente de Klee"></a><br>
       <b>Klee</b><br>
     </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>88</sub><br>
+      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp" width="155" alt="Animation d’attente de Welt"></a><br>
+      <b>Welt</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2528,6 +2537,27 @@ Deux tenues, le même style illustré chaleureux.
 
 </details>
 
+<a id="character-88-welt" name="character-88-welt"></a>
+<details>
+<summary><b>88 · Welt</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp" width="190" alt="Animation d’attente de Welt"></td>
+    <td>
+      <b>Illustration 2D · Honkai : Star Rail</b><br>
+      Welt remonte ses lunettes du bout du doigt, penche la tête pour examiner le résultat, puis ferme les yeux et hoche doucement la tête.<br><br>
+      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><b>Télécharger l’édition 2D</b></a> ·
+      <a href="assets/readme/sheets/welt/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/welt/look-directions.png">16 directions du regard</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="Cinq compagnons animés bondissent de gauche à droite sous un ciel crépusculaire">
 </p>
@@ -2571,7 +2601,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>Honkai : Star Rail</b> · 18 compagnons　<kbd>Ouvrir</kbd></summary>
+<summary><b>Honkai : Star Rail</b> · 19 compagnons　<kbd>Ouvrir</kbd></summary>
 
 | Personnage | Édition | Pet ID | Archive |
 | --- | --- | --- | --- |
@@ -2593,6 +2623,7 @@ Les packs sont classés par série. Ouvrez un groupe pour afficher ses personnag
 | Stelle | 2D | `stelle` | [Télécharger le ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 | Caelus | 2D | `caelus` | [Télécharger le ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 | Feixiao | 2D | `feixiao` | [Télécharger le ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
+| Welt | 2D | `welt` | [Télécharger le ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2709,7 +2740,7 @@ Vous obtiendrez :
 
 Pour conserver les deux éditions de Raiden Mei, installez-les dans `raiden-mei/` et `raiden-mei-3d/`. Leurs identifiants sont distincts.
 
-Les ZIP des 89 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
+Les ZIP des 90 éditions utilisent la structure sans dossier englobant ci-dessus et se décompressent directement dans le dossier du personnage. Le manifeste doit se trouver dans `~/.codex/pets/<pet-id>/pet.json`. Avec une ancienne archive, supprimez tout niveau supplémentaire. Sous Windows, utilisez `%USERPROFILE%\.codex\pets\<pet-id>\` ; si `CODEX_HOME` est défini, utilisez son sous-dossier `pets/`.
 
 Dans l’application de bureau, ouvrez **Settings → Pets**, cliquez sur **Refresh**, sélectionnez le personnage, puis saisissez `/pet`. S’il n’apparaît pas, vérifiez le niveau du dossier et la présence des deux fichiers.
 

@@ -12,8 +12,8 @@
 <p><b>お気に入りのキャラクターを、Codex と一緒に過ごす動くペットに。</b></p>
 
 <p>
-  <code>87 キャラクター</code>
-  <code>89 エディション</code>
+  <code>88 キャラクター</code>
+  <code>90 エディション</code>
   <code>9 アニメーション</code>
   <code>16 視線方向</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v87.ja.webp" width="100%" alt="新着エディション：ダインスレイヴ、飛霄、クレー">
+  <img src="assets/readme/new-arrivals-stage-v88.ja.webp" width="100%" alt="新着エディション：飛霄、クレー、ヴェルト">
 </p>
 
 <p align="center">
-  <a href="genshin-impact/Dainsleif/dainsleif-2d-codex-pet-v2.zip"><kbd>ダインスレイヴ</kbd></a>
   <a href="honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip"><kbd>飛霄</kbd></a>
   <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><kbd>クレー</kbd></a>
+  <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><kbd>ヴェルト</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v87.ja.webp" width="100%" alt="6作品、87キャラクター、89エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v88.ja.webp" width="100%" alt="6作品、88キャラクター、90エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 22</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 18</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>崩壊：スターレイル · 19</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩壊3rd · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>ゼンレスゾーンゼロ · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>プチプラネット · 8</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>全コレクション · 87キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
+<summary><b>全コレクション · 88キャラクター</b>　<kbd>ギャラリーを開く</kbd></summary>
 
 <br>
 
@@ -408,6 +408,15 @@
       <b>クレー</b><br>
     </td>
   </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>88</sub><br>
+      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><img src="assets/readme/idle/welt.webp" width="155" alt="ヴェルトの待機アニメーション"></a><br>
+      <b>ヴェルト</b><br>
+    </td>
+    <td width="33%"></td>
+  </tr>
 </table>
 
 <p align="center">
@@ -463,7 +472,7 @@
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>崩壊：スターレイル</b> · 18キャラクター　<kbd>開く</kbd></summary>
+<summary><b>崩壊：スターレイル</b> · 19キャラクター　<kbd>開く</kbd></summary>
 
 | キャラクター | 形式 | ID | ダウンロード |
 | --- | --- | --- | --- |
@@ -485,6 +494,7 @@
 | 星 | 2D | `stelle` | [ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 | 穹 | 2D | `caelus` | [ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 | 飛霄 | 2D | `feixiao` | [ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
+| ヴェルト | 2D | `welt` | [ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -599,7 +609,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 └── README.md
 ```
 
-全 89 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
+全 90 エディションの ZIP は上記の構成に統一され、キャラクターのディレクトリへ直接展開できます。`pet.json` は `~/.codex/pets/<pet-id>/pet.json` に配置してください。旧版 ZIP を使う場合は余分な外側のフォルダーを取り除きます。Windows では `%USERPROFILE%\.codex\pets\<pet-id>\`、`CODEX_HOME` を設定している場合はその中の `pets/` を使います。
 
 デスクトップアプリの **Settings → Pets** で **Refresh** を押し、キャラクターを選んで `/pet` を入力すると表示できます。見つからない場合は、フォルダーの階層と両方のファイルがコピーされているかを確認してください。
 

@@ -12,8 +12,8 @@
 <p><b>把喜欢的角色，变成陪在 Codex 身边的动画伙伴。</b></p>
 
 <p>
-  <code>87 个角色</code>
-  <code>89 个版本</code>
+  <code>88 个角色</code>
+  <code>90 个版本</code>
   <code>9 组动画</code>
   <code>16 向视线</code>
 </p>
@@ -41,13 +41,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v87.zh-CN.webp" width="100%" alt="最新加入：戴因斯雷布、飞霄与可莉">
+  <img src="assets/readme/new-arrivals-stage-v88.zh-CN.webp" width="100%" alt="最新加入：飞霄、可莉与瓦尔特">
 </p>
 
 <p align="center">
-  <a href="#character-85-dainsleif"><kbd>戴因斯雷布</kbd></a>
   <a href="#character-86-feixiao"><kbd>飞霄</kbd></a>
   <a href="#character-87-klee"><kbd>可莉</kbd></a>
+  <a href="#character-88-welt"><kbd>瓦尔特</kbd></a>
 </p>
 
 <div align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v87.zh-CN.webp" width="100%" alt="收录六部作品、87 位角色和 89 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v88.zh-CN.webp" width="100%" alt="收录六部作品、88 位角色和 90 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -79,7 +79,7 @@
 
 <p align="center">
   <a href="#downloads-genshin-impact"><kbd>原神 · 22</kbd></a>
-  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 18</kbd></a>
+  <a href="#downloads-honkai-star-rail"><kbd>崩坏：星穹铁道 · 19</kbd></a>
   <a href="#downloads-honkai-impact-3rd"><kbd>崩坏3 · 19</kbd></a>
   <a href="#downloads-zenless-zone-zero"><kbd>绝区零 · 17</kbd></a>
   <a href="#downloads-petit-planet"><kbd>星布谷地 · 8</kbd></a>
@@ -87,7 +87,7 @@
 </p>
 
 <details>
-<summary><b>完整收藏 · 87 位角色</b>　<kbd>展开角色画廊</kbd></summary>
+<summary><b>完整收藏 · 88 位角色</b>　<kbd>展开角色画廊</kbd></summary>
 
 <br>
 
@@ -591,6 +591,15 @@
       <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp" width="155" alt="可莉的待机动画"></a><br>
       <b>可莉</b><br>
     </td>
+  </tr>
+  <tr>
+    <td width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <sub>88</sub><br>
+      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp" width="155" alt="瓦尔特的待机动画"></a><br>
+      <b>瓦尔特</b><br>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
@@ -2528,6 +2537,27 @@
 
 </details>
 
+<a id="character-88-welt" name="character-88-welt"></a>
+<details>
+<summary><b>88 · 瓦尔特</b></summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp" width="190" alt="瓦尔特的待机动画"></td>
+    <td>
+      <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
+      瓦尔特用食指推了推眼镜，偏过头又看了一眼。确认无误后，他闭上眼，轻轻点了点头。<br><br>
+      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><b>下载 2D 版本</b></a> ·
+      <a href="assets/readme/sheets/welt/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/welt/look-directions.png">16 向视线</a>
+    </td>
+  </tr>
+</table>
+
+</details>
+
 <p align="center">
   <img src="assets/readme/companion-hop-parade.gif" width="100%" alt="五位动画角色在暮色下排成队列从左向右跳跃">
 </p>
@@ -2571,7 +2601,7 @@
 
 <a id="downloads-honkai-star-rail"></a>
 <details>
-<summary><b>崩坏：星穹铁道</b> · 18 位角色　<kbd>展开</kbd></summary>
+<summary><b>崩坏：星穹铁道</b> · 19 位角色　<kbd>展开</kbd></summary>
 
 | 角色 | 版本 | Pet ID | 成品包 |
 | --- | --- | --- | --- |
@@ -2593,6 +2623,7 @@
 | 星 | 2D | `stelle` | [下载 ZIP](honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip) |
 | 穹 | 2D | `caelus` | [下载 ZIP](honkai-star-rail/Caelus/caelus-2d-codex-pet-v2.zip) |
 | 飞霄 | 2D | `feixiao` | [下载 ZIP](honkai-star-rail/Feixiao/feixiao-2d-codex-pet-v2.zip) |
+| 瓦尔特 | 2D | `welt` | [下载 ZIP](honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip) |
 
 </details>
 
@@ -2709,7 +2740,7 @@ unzip genshin-impact/xiao/xiao-2d.zip -d ~/.codex/pets/xiao
 
 如果想同时保留雷电芽衣的两个版本，请分别安装到 `raiden-mei/` 和 `raiden-mei-3d/`；它们使用不同的 ID。
 
-全部 89 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
+全部 90 个版本的 ZIP 均为上述结构，可直接解压到对应角色目录。确认文件位于 `~/.codex/pets/<角色ID>/pet.json`；若使用旧版压缩包，请移除多余的外层文件夹。Windows 用户使用 `%USERPROFILE%\.codex\pets\<角色ID>\`；设置过 `CODEX_HOME` 的用户以该目录下的 `pets/` 为准。
 
 复制完成后，在桌面应用的 **设置 → Pets（宠物）** 中点击 **Refresh（刷新）**，选择角色，再输入 `/pet` 显示。未出现时，先检查目录层级和图集是否一起复制。
 
