@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v92.ja.webp?v=idle66" width="100%" alt="新着エディション：クロリンデ、アストラ、李素裳">
+  <img src="assets/readme/new-arrivals-stage-v92.ja.webp?v=b5835e32e1" width="100%" alt="新着エディション：クロリンデ、アストラ、李素裳">
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-list"><img src="assets/readme/character-collection-wall-v92.ja.webp" width="100%" alt="6作品、92キャラクター、94エディションのコレクション一覧"></a>
+  <a href="#character-list"><img src="assets/readme/character-collection-wall-v92.ja.webp?v=181b6a191e" width="100%" alt="6作品、92キャラクター、94エディションのコレクション一覧"></a>
 </p>
 
 <table align="center" width="100%">
@@ -93,81 +93,81 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="33%"><sub>01</sub><br><img src="assets/readme/idle/xiao.webp" width="155" alt="魈の待機アニメーション"><br><b>「 魈 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>01</sub><br><img src="assets/readme/idle/xiao.webp?v=e79f361ff7" width="155" alt="魈の待機アニメーション"><br><b>「 魈 」</b></td>
     <td align="center" valign="top" width="33%"><sub>02</sub><br><img src="assets/readme/idle/dan-heng-imbibitor-lunae.webp" width="155" alt="丹恒・飲月の待機アニメーション"><br><b>「 丹恒 」</b></td>
     <td align="center" valign="top" width="33%"><sub>03</sub><br><img src="assets/readme/idle/jing-yuan.webp" width="155" alt="景元の待機アニメーション"><br><b>「 景元 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub>04</sub><br><img src="assets/readme/idle/zhongli.webp" width="155" alt="鍾離の待機アニメーション"><br><b>「 鍾離 」</b></td>
-    <td align="center" valign="top"><sub>05</sub><br><img src="assets/readme/idle/raiden-mei-2d.webp" width="155" alt="雷電芽衣の待機アニメーション"><br><b>「 雷電芽衣 」</b></td>
-    <td align="center" valign="top"><sub>06</sub><br><img src="assets/readme/idle/obanai.webp" width="155" alt="伊黒小芭内の待機アニメーション"><br><b>「 伊黒小芭内 」</b></td>
+    <td align="center" valign="top"><sub>04</sub><br><img src="assets/readme/idle/zhongli.webp?v=8cf5f2ad2b" width="155" alt="鍾離の待機アニメーション"><br><b>「 鍾離 」</b></td>
+    <td align="center" valign="top"><sub>05</sub><br><img src="assets/readme/idle/raiden-mei-2d.webp?v=b510ec0321" width="155" alt="雷電芽衣の待機アニメーション"><br><b>「 雷電芽衣 」</b></td>
+    <td align="center" valign="top"><sub>06</sub><br><img src="assets/readme/idle/obanai.webp?v=ffdf6dd357" width="155" alt="伊黒小芭内の待機アニメーション"><br><b>「 伊黒小芭内 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub>07</sub><br><img src="assets/readme/idle/yae-miko.webp" width="155" alt="八重神子の待機アニメーション"><br><b>「 八重神子 」</b></td>
-    <td align="center" valign="top"><sub>08</sub><br><img src="assets/readme/idle/furina.webp" width="155" alt="フリーナの待機アニメーション"><br><b>「 フリーナ 」</b></td>
-    <td align="center" valign="top"><sub>09</sub><br><img src="assets/readme/idle/acheron.webp" width="155" alt="黄泉の待機アニメーション"><br><b>「 黄泉 」</b></td>
+    <td align="center" valign="top"><sub>07</sub><br><img src="assets/readme/idle/yae-miko.webp?v=187921a1c9" width="155" alt="八重神子の待機アニメーション"><br><b>「 八重神子 」</b></td>
+    <td align="center" valign="top"><sub>08</sub><br><img src="assets/readme/idle/furina.webp?v=d21380db19" width="155" alt="フリーナの待機アニメーション"><br><b>「 フリーナ 」</b></td>
+    <td align="center" valign="top"><sub>09</sub><br><img src="assets/readme/idle/acheron.webp?v=f6a0dc83cd" width="155" alt="黄泉の待機アニメーション"><br><b>「 黄泉 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub>10</sub><br><img src="assets/readme/idle/ellen-joe.webp" width="155" alt="エレン・ジョーの待機アニメーション"><br><b>「 エレン・ジョー 」</b></td>
+    <td align="center" valign="top"><sub>10</sub><br><img src="assets/readme/idle/ellen-joe.webp?v=a12569b27d" width="155" alt="エレン・ジョーの待機アニメーション"><br><b>「 エレン・ジョー 」</b></td>
     <td align="center" valign="top"><sub>11</sub><br><img src="assets/readme/idle/hu-tao.webp" width="155" alt="胡桃の待機アニメーション"><br><b>「 胡桃 」</b></td>
-    <td align="center" valign="top"><sub>12</sub><br><img src="assets/readme/idle/robin.webp" width="155" alt="ロビンの待機アニメーション"><br><b>「 ロビン 」</b></td>
+    <td align="center" valign="top"><sub>12</sub><br><img src="assets/readme/idle/robin.webp?v=e22f10f011" width="155" alt="ロビンの待機アニメーション"><br><b>「 ロビン 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><sub>13</sub><br><img src="assets/readme/idle/kaeya.webp" width="155" alt="ガイアの待機アニメーション"><br><b>「 ガイア 」</b></td>
-    <td align="center" valign="top"><sub>14</sub><br><img src="assets/readme/idle/firefly.webp" width="155" alt="ホタルの待機アニメーション"><br><b>「 ホタル 」</b></td>
-    <td align="center" valign="top"><sub>15</sub><br><img src="assets/readme/idle/kevin-kaslana.webp" width="155" alt="ケビン・カスラナの待機アニメーション"><br><b>「 ケビン 」</b></td>
+    <td align="center" valign="top"><sub>13</sub><br><img src="assets/readme/idle/kaeya.webp?v=a90851cb16" width="155" alt="ガイアの待機アニメーション"><br><b>「 ガイア 」</b></td>
+    <td align="center" valign="top"><sub>14</sub><br><img src="assets/readme/idle/firefly.webp?v=acf2ae20f2" width="155" alt="ホタルの待機アニメーション"><br><b>「 ホタル 」</b></td>
+    <td align="center" valign="top"><sub>15</sub><br><img src="assets/readme/idle/kevin-kaslana.webp?v=3be3ebd72e" width="155" alt="ケビン・カスラナの待機アニメーション"><br><b>「 ケビン 」</b></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><sub>16</sub><br><img src="assets/readme/idle/kamisato-ayaka.webp" width="155" alt="神里綾華の待機アニメーション"><br><b>「 綾華 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>17</sub><br><img src="assets/readme/idle/blade.webp" width="155" alt="刃の待機アニメーション"><br><b>「 刃 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>18</sub><br><img src="assets/readme/idle/ruan-mei.webp" width="155" alt="ルアン・メェイの待機アニメーション"><br><b>「 ルアン・メェイ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>17</sub><br><img src="assets/readme/idle/blade.webp?v=372e8f2ecd" width="155" alt="刃の待機アニメーション"><br><b>「 刃 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>18</sub><br><img src="assets/readme/idle/ruan-mei.webp?v=61895e307b" width="155" alt="ルアン・メェイの待機アニメーション"><br><b>「 ルアン・メェイ 」</b></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><sub>19</sub><br><img src="assets/readme/idle/kaedehara-kazuha.webp" width="155" alt="楓原万葉の待機アニメーション"><br><b>「 万葉 」</b></td>
     <td align="center" valign="top" width="33%"><sub>20</sub><br><img src="assets/readme/idle/hoshimi-miyabi.webp" width="155" alt="星見雅の待機アニメーション"><br><b>「 雅 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>21</sub><br><img src="assets/readme/idle/aventurine.webp" width="155" alt="アベンチュリンの待機アニメーション"><br><b>「 アベンチュリン 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>21</sub><br><img src="assets/readme/idle/aventurine.webp?v=9e06ebccda" width="155" alt="アベンチュリンの待機アニメーション"><br><b>「 アベンチュリン 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><sub>22</sub><br><img src="assets/readme/idle/ganyu.webp" width="155" alt="甘雨の待機アニメーション"><br><b>「 甘雨 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>23</sub><br><img src="assets/readme/idle/sunday.webp" width="155" alt="サンデーの待機アニメーション"><br><b>「 サンデー 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>22</sub><br><img src="assets/readme/idle/ganyu.webp?v=e95d86e615" width="155" alt="甘雨の待機アニメーション"><br><b>「 甘雨 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>23</sub><br><img src="assets/readme/idle/sunday.webp?v=c8ff5ca34e" width="155" alt="サンデーの待機アニメーション"><br><b>「 サンデー 」</b></td>
     <td align="center" valign="top" width="33%"><sub>24</sub><br><img src="assets/readme/idle/mitsuri-kanroji.webp" width="155" alt="甘露寺蜜璃の待機アニメーション"><br><b>「 蜜璃 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><sub>25</sub><br><img src="assets/readme/idle/kafka.webp" width="155" alt="カフカの待機アニメーション"><br><b>「 カフカ 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>26</sub><br><img src="assets/readme/idle/otto-apocalypse.webp" width="155" alt="オットー・アポカリプスの待機アニメーション"><br><b>「 オットー 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>27</sub><br><img src="assets/readme/idle/nicole-demara.webp" width="155" alt="ニコ・デマラの待機アニメーション"><br><b>「 ニコ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>25</sub><br><img src="assets/readme/idle/kafka.webp?v=06b3426ff9" width="155" alt="カフカの待機アニメーション"><br><b>「 カフカ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>26</sub><br><img src="assets/readme/idle/otto-apocalypse.webp?v=54b935cf86" width="155" alt="オットー・アポカリプスの待機アニメーション"><br><b>「 オットー 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>27</sub><br><img src="assets/readme/idle/nicole-demara.webp?v=1d3d431f1a" width="155" alt="ニコ・デマラの待機アニメーション"><br><b>「 ニコ 」</b></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><sub>28</sub><br><img src="assets/readme/idle/jane-doe.webp" width="155" alt="ジェーンの待機アニメーション"><br><b>「 ジェーン 」</b></td>
     <td align="center" valign="top" width="33%"><sub>29</sub><br><img src="assets/readme/idle/anby-demara.webp" width="155" alt="アンビー・デマラの待機アニメーション"><br><b>「 アンビー 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>30</sub><br><img src="assets/readme/idle/kiana-kaslana.webp" width="155" alt="キアナ・カスラナの待機アニメーション"><br><b>「 キアナ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>30</sub><br><img src="assets/readme/idle/kiana-kaslana.webp?v=9546557819" width="155" alt="キアナ・カスラナの待機アニメーション"><br><b>「 キアナ 」</b></td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><sub>31</sub><br><img src="assets/readme/idle/tartaglia.webp" width="155" alt="タルタリヤの待機アニメーション"><br><b>「 タルタリヤ 」</b></td>
     <td align="center" valign="top" width="33%"><sub>32</sub><br><a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip"><img src="assets/readme/idle/burnice-white.webp" width="155" alt="バーニスの待機アニメーション"></a><br><b>「 バーニス 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>33</sub><br><a href="honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip"><img src="assets/readme/idle/sparkle.webp" width="155" alt="花火の待機アニメーション"></a><br><b>「 花火 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>33</sub><br><a href="honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip"><img src="assets/readme/idle/sparkle.webp?v=fa0277690d" width="155" alt="花火の待機アニメーション"></a><br><b>「 花火 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><sub>34</sub><br><a href="genshin-impact/Venti/venti-2d-codex-pet-v2.zip"><img src="assets/readme/idle/venti.webp" width="155" alt="ウェンティの待機アニメーション"></a><br><b>「 ウェンティ 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>35</sub><br><a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip"><img src="assets/readme/idle/fu-hua.webp" width="155" alt="フカの待機アニメーション"></a><br><b>「 フカ 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>36</sub><br><a href="zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip"><img src="assets/readme/idle/lighter.webp" width="155" alt="ライトの待機アニメーション"></a><br><b>「 ライト 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>34</sub><br><a href="genshin-impact/Venti/venti-2d-codex-pet-v2.zip"><img src="assets/readme/idle/venti.webp?v=9b3e80a293" width="155" alt="ウェンティの待機アニメーション"></a><br><b>「 ウェンティ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>35</sub><br><a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip"><img src="assets/readme/idle/fu-hua.webp?v=b1db46b6af" width="155" alt="フカの待機アニメーション"></a><br><b>「 フカ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>36</sub><br><a href="zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip"><img src="assets/readme/idle/lighter.webp?v=f8147bf6fa" width="155" alt="ライトの待機アニメーション"></a><br><b>「 ライト 」</b></td>
   </tr>
 </table>
 
 <table align="center" width="100%">
   <tr>
     <td align="center" valign="top" width="33%"><sub>37</sub><br><a href="genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip"><img src="assets/readme/idle/raiden-shogun.webp" width="155" alt="雷電将軍の待機アニメーション"></a><br><b>「 雷電将軍 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>38</sub><br><a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip"><img src="assets/readme/idle/bronya-zaychik.webp" width="155" alt="ブローニャの待機アニメーション"></a><br><b>「 ブローニャ 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>39</sub><br><a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip"><img src="assets/readme/idle/zhu-yuan.webp" width="155" alt="朱鳶の待機アニメーション"></a><br><b>「 朱鳶 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>38</sub><br><a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip"><img src="assets/readme/idle/bronya-zaychik.webp?v=71d2c49767" width="155" alt="ブローニャの待機アニメーション"></a><br><b>「 ブローニャ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>39</sub><br><a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip"><img src="assets/readme/idle/zhu-yuan.webp?v=c6fb88c404" width="155" alt="朱鳶の待機アニメーション"></a><br><b>「 朱鳶 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><sub>40</sub><br><a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip"><img src="assets/readme/idle/seele-vollerei.webp" width="155" alt="ゼーレの待機アニメーション"></a><br><b>「 ゼーレ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>40</sub><br><a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip"><img src="assets/readme/idle/seele-vollerei.webp?v=8ae7b95106" width="155" alt="ゼーレの待機アニメーション"></a><br><b>「 ゼーレ 」</b></td>
     <td align="center" valign="top" width="33%"><sub>41</sub><br><a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip"><img src="assets/readme/idle/vivian-banshee.webp" width="155" alt="ビビアンの待機アニメーション"></a><br><b>「 ビビアン 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>42</sub><br><a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip"><img src="assets/readme/idle/kibutsuji-muzan.webp" width="155" alt="無惨の待機アニメーション"></a><br><b>「 無惨 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>42</sub><br><a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip"><img src="assets/readme/idle/kibutsuji-muzan.webp?v=a121b6f590" width="155" alt="無惨の待機アニメーション"></a><br><b>「 無惨 」</b></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><sub>43</sub><br><a href="honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip"><img src="assets/readme/idle/theresa.webp" width="155" alt="テレサの待機アニメーション"></a><br><b>「 テレサ 」</b></td>
-    <td align="center" valign="top" width="33%"><sub>44</sub><br><a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip"><img src="assets/readme/idle/von-lycaon.webp" width="155" alt="ライカンの待機アニメーション"></a><br><b>「 ライカン 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>43</sub><br><a href="honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip"><img src="assets/readme/idle/theresa.webp?v=b7c0976aed" width="155" alt="テレサの待機アニメーション"></a><br><b>「 テレサ 」</b></td>
+    <td align="center" valign="top" width="33%"><sub>44</sub><br><a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip"><img src="assets/readme/idle/von-lycaon.webp?v=72e124c8fe" width="155" alt="ライカンの待機アニメーション"></a><br><b>「 ライカン 」</b></td>
     <td align="center" valign="top" width="33%"><sub>45</sub><br><a href="honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip"><img src="assets/readme/idle/black-swan.webp" width="155" alt="ブラックスワンの待機アニメーション"></a><br><b>「 ブラックスワン 」</b></td>
   </tr>
 </table>
@@ -177,19 +177,19 @@
     <td align="center" valign="top" width="33%"><sub>46</sub><br><a href="genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip"><img src="assets/readme/idle/wanderer.webp" width="155" alt="放浪者の待機アニメーション"></a><br><b>「 放浪者 」</b></td>
     <td align="center" valign="top" width="33%">
       <sub>47</sub><br>
-      <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip"><img src="assets/readme/idle/kallen-kaslana.webp" width="155" alt="カレンの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip"><img src="assets/readme/idle/kallen-kaslana.webp?v=edf3576f3d" width="155" alt="カレンの待機アニメーション"></a><br>
       <b>「 カレン 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>48</sub><br>
-      <a href="honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip"><img src="assets/readme/idle/jingliu.webp" width="155" alt="鏡流の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip"><img src="assets/readme/idle/jingliu.webp?v=9fe4bb33a8" width="155" alt="鏡流の待機アニメーション"></a><br>
       <b>「 鏡流 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>49</sub><br>
-      <a href="genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/albedo.webp" width="155" alt="アルベドの待機アニメーション"></a><br>
+      <a href="genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/albedo.webp?v=be35ba8609" width="155" alt="アルベドの待機アニメーション"></a><br>
       <b>「 アルベド 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -199,14 +199,14 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>51</sub><br>
-      <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip"><img src="assets/readme/idle/rita-rossweisse.webp" width="155" alt="リタの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip"><img src="assets/readme/idle/rita-rossweisse.webp?v=ebba48e033" width="155" alt="リタの待機アニメーション"></a><br>
       <b>「 リタ 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>52</sub><br>
-      <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip"><img src="assets/readme/idle/silver-wolf.webp" width="155" alt="銀狼の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip"><img src="assets/readme/idle/silver-wolf.webp?v=c9a166f215" width="155" alt="銀狼の待機アニメーション"></a><br>
       <b>「 銀狼 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -257,12 +257,12 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>61</sub><br>
-      <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yunguo.webp?v=idle66" width="155" alt="ユンカの待機アニメーション"></a><br>
+      <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip"><img src="assets/readme/idle/yunguo.webp?v=cc2e4d08be" width="155" alt="ユンカの待機アニメーション"></a><br>
       <b>ユ&#8288;ン&#8288;カ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobai-cheongsam.webp?v=idle66" width="155" alt="モーバのチャイナ服の待機アニメーション"></a><br>
+      <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><img src="assets/readme/idle/mobai-cheongsam.webp?v=f89d33854e" width="155" alt="モーバのチャイナ服の待機アニメーション"></a><br>
       <b>モ&#8288;ー&#8288;バ</b><br>
       <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip"><kbd>62A · 通常</kbd></a> <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip"><kbd>62B · チャイナ服</kbd></a>
     </td>
@@ -280,7 +280,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>65</sub><br>
-      <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><img src="assets/readme/idle/hugo-vlad.webp?v=idle66" width="155" alt="ヒューゴの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip"><img src="assets/readme/idle/hugo-vlad.webp?v=4d1025b889" width="155" alt="ヒューゴの待機アニメーション"></a><br>
       <b>ヒ&#8288;ュ&#8288;ー&#8288;ゴ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -336,7 +336,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>75</sub><br>
-      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><img src="assets/readme/idle/billy-kid.webp?v=idle66" width="155" alt="ビリーの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip"><img src="assets/readme/idle/billy-kid.webp?v=6cc77dc18e" width="155" alt="ビリーの待機アニメーション"></a><br>
       <b>ビリー</b><br>
     </td>
   </tr>
@@ -360,7 +360,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>79</sub><br>
-      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><img src="assets/readme/idle/eden.webp?v=idle66" width="155" alt="エデンの待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip"><img src="assets/readme/idle/eden.webp?v=31b5628a12" width="155" alt="エデンの待機アニメーション"></a><br>
       <b>エデン</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -377,7 +377,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>82</sub><br>
-      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/qingyi.webp?v=idle66" width="155" alt="青衣の待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip"><img src="assets/readme/idle/qingyi.webp?v=2068b39603" width="155" alt="青衣の待機アニメーション"></a><br>
       <b>青衣</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -404,19 +404,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>87</sub><br>
-      <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><img src="assets/readme/idle/klee.webp?v=idle66" width="155" alt="クレーの待機アニメーション"></a><br>
+      <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip"><img src="assets/readme/idle/klee.webp?v=81b622051d" width="155" alt="クレーの待機アニメーション"></a><br>
       <b>クレー</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>88</sub><br>
-      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><img src="assets/readme/idle/welt.webp?v=idle66" width="155" alt="ヴェルトの待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip"><img src="assets/readme/idle/welt.webp?v=15dab38941" width="155" alt="ヴェルトの待機アニメーション"></a><br>
       <b>ヴェルト</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>89</sub><br>
-      <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip"><img src="assets/readme/idle/himeko.webp?v=idle66" width="155" alt="姫子の待機アニメーション"></a><br>
+      <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip"><img src="assets/readme/idle/himeko.webp?v=963287c0e0" width="155" alt="姫子の待機アニメーション"></a><br>
       <b>姫子</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -428,12 +428,12 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>91</sub><br>
-      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><img src="assets/readme/idle/astra-yao.webp?v=idle66" width="155" alt="アストラの待機アニメーション"></a><br>
+      <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip"><img src="assets/readme/idle/astra-yao.webp?v=60a30efdfb" width="155" alt="アストラの待機アニメーション"></a><br>
       <b>アストラ</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>92</sub><br>
-      <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip"><img src="assets/readme/idle/sushang.webp?v=idle66" width="155" alt="李素裳の待機アニメーション"></a><br>
+      <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip"><img src="assets/readme/idle/sushang.webp?v=c1aec954c4" width="155" alt="李素裳の待機アニメーション"></a><br>
       <b>李素裳</b><br>
     </td>
     <td width="33%"></td>

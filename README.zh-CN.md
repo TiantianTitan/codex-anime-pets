@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v92.zh-CN.webp?v=idle66" width="100%" alt="最新加入：克洛琳德、耀嘉音与李素裳">
+  <img src="assets/readme/new-arrivals-stage-v92.zh-CN.webp?v=8a9d7a0953" width="100%" alt="最新加入：克洛琳德、耀嘉音与李素裳">
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v92.zh-CN.webp" width="100%" alt="收录六部作品、92 位角色和 94 个版本的角色收藏墙"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v92.zh-CN.webp?v=fe38f6f284" width="100%" alt="收录六部作品、92 位角色和 94 个版本的角色收藏墙"></a>
 </p>
 
 <table align="center" width="100%">
@@ -95,7 +95,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>01</sub><br>
-      <a href="#character-01-xiao"><img src="assets/readme/idle/xiao.webp" width="155" alt="魈的待机动画"></a><br>
+      <a href="#character-01-xiao"><img src="assets/readme/idle/xiao.webp?v=e79f361ff7" width="155" alt="魈的待机动画"></a><br>
       <b>「 魈 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -112,41 +112,41 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>04</sub><br>
-      <a href="#character-04-zhongli"><img src="assets/readme/idle/zhongli.webp" width="155" alt="钟离的待机动画"></a><br>
+      <a href="#character-04-zhongli"><img src="assets/readme/idle/zhongli.webp?v=8cf5f2ad2b" width="155" alt="钟离的待机动画"></a><br>
       <b>「 钟离 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>05</sub><br>
-      <a href="#character-05-raiden-mei"><img src="assets/readme/idle/raiden-mei-2d.webp" width="155" alt="雷电芽衣的待机动画"></a><br>
+      <a href="#character-05-raiden-mei"><img src="assets/readme/idle/raiden-mei-2d.webp?v=b510ec0321" width="155" alt="雷电芽衣的待机动画"></a><br>
       <b>「 雷电芽衣 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>06</sub><br>
-      <a href="#character-06-obanai"><img src="assets/readme/idle/obanai.webp" width="155" alt="伊黑小芭内的待机动画"></a><br>
+      <a href="#character-06-obanai"><img src="assets/readme/idle/obanai.webp?v=ffdf6dd357" width="155" alt="伊黑小芭内的待机动画"></a><br>
       <b>「 伊黑小芭内 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>07</sub><br>
-      <a href="#character-07-yae-miko"><img src="assets/readme/idle/yae-miko.webp" width="155" alt="八重神子的待机动画"></a><br>
+      <a href="#character-07-yae-miko"><img src="assets/readme/idle/yae-miko.webp?v=187921a1c9" width="155" alt="八重神子的待机动画"></a><br>
       <b>「 八重神子 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>08</sub><br>
-      <a href="#character-08-furina"><img src="assets/readme/idle/furina.webp" width="155" alt="芙宁娜的待机动画"></a><br>
+      <a href="#character-08-furina"><img src="assets/readme/idle/furina.webp?v=d21380db19" width="155" alt="芙宁娜的待机动画"></a><br>
       <b>「 芙宁娜 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>09</sub><br>
-      <a href="#character-09-acheron"><img src="assets/readme/idle/acheron.webp" width="155" alt="黄泉的待机动画"></a><br>
+      <a href="#character-09-acheron"><img src="assets/readme/idle/acheron.webp?v=f6a0dc83cd" width="155" alt="黄泉的待机动画"></a><br>
       <b>「 黄泉 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>10</sub><br>
-      <a href="#character-10-ellen-joe"><img src="assets/readme/idle/ellen-joe.webp" width="155" alt="艾莲·乔的待机动画"></a><br>
+      <a href="#character-10-ellen-joe"><img src="assets/readme/idle/ellen-joe.webp?v=a12569b27d" width="155" alt="艾莲·乔的待机动画"></a><br>
       <b>「 艾莲·乔 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -156,24 +156,24 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>12</sub><br>
-      <a href="#character-12-robin"><img src="assets/readme/idle/robin.webp" width="155" alt="知更鸟的待机动画"></a><br>
+      <a href="#character-12-robin"><img src="assets/readme/idle/robin.webp?v=e22f10f011" width="155" alt="知更鸟的待机动画"></a><br>
       <b>「 知更鸟 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>13</sub><br>
-      <a href="#character-13-kaeya"><img src="assets/readme/idle/kaeya.webp" width="155" alt="凯亚的待机动画"></a><br>
+      <a href="#character-13-kaeya"><img src="assets/readme/idle/kaeya.webp?v=a90851cb16" width="155" alt="凯亚的待机动画"></a><br>
       <b>「 凯亚 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>14</sub><br>
-      <a href="#character-14-firefly"><img src="assets/readme/idle/firefly.webp" width="155" alt="流萤的待机动画"></a><br>
+      <a href="#character-14-firefly"><img src="assets/readme/idle/firefly.webp?v=acf2ae20f2" width="155" alt="流萤的待机动画"></a><br>
       <b>「 流萤 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>15</sub><br>
-      <a href="#character-15-kevin-kaslana"><img src="assets/readme/idle/kevin-kaslana.webp" width="155" alt="凯文·卡斯兰娜的待机动画"></a><br>
+      <a href="#character-15-kevin-kaslana"><img src="assets/readme/idle/kevin-kaslana.webp?v=3be3ebd72e" width="155" alt="凯文·卡斯兰娜的待机动画"></a><br>
       <b>「 凯文 」</b><br>
     </td>
   </tr>
@@ -185,12 +185,12 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>17</sub><br>
-      <a href="#character-17-blade"><img src="assets/readme/idle/blade.webp" width="155" alt="刃的待机动画"></a><br>
+      <a href="#character-17-blade"><img src="assets/readme/idle/blade.webp?v=372e8f2ecd" width="155" alt="刃的待机动画"></a><br>
       <b>「 刃 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>18</sub><br>
-      <a href="#character-18-ruan-mei"><img src="assets/readme/idle/ruan-mei.webp" width="155" alt="阮·梅的待机动画"></a><br>
+      <a href="#character-18-ruan-mei"><img src="assets/readme/idle/ruan-mei.webp?v=61895e307b" width="155" alt="阮·梅的待机动画"></a><br>
       <b>「 阮·梅 」</b><br>
     </td>
   </tr>
@@ -207,19 +207,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>21</sub><br>
-      <a href="#character-21-aventurine"><img src="assets/readme/idle/aventurine.webp" width="155" alt="砂金的待机动画"></a><br>
+      <a href="#character-21-aventurine"><img src="assets/readme/idle/aventurine.webp?v=9e06ebccda" width="155" alt="砂金的待机动画"></a><br>
       <b>「 砂金 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>22</sub><br>
-      <a href="#character-22-ganyu"><img src="assets/readme/idle/ganyu.webp" width="155" alt="甘雨的待机动画"></a><br>
+      <a href="#character-22-ganyu"><img src="assets/readme/idle/ganyu.webp?v=e95d86e615" width="155" alt="甘雨的待机动画"></a><br>
       <b>「 甘雨 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>23</sub><br>
-      <a href="#character-23-sunday"><img src="assets/readme/idle/sunday.webp" width="155" alt="星期日的待机动画"></a><br>
+      <a href="#character-23-sunday"><img src="assets/readme/idle/sunday.webp?v=c8ff5ca34e" width="155" alt="星期日的待机动画"></a><br>
       <b>「 星期日 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -231,17 +231,17 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>25</sub><br>
-      <a href="#character-25-kafka"><img src="assets/readme/idle/kafka.webp" width="155" alt="卡芙卡的待机动画"></a><br>
+      <a href="#character-25-kafka"><img src="assets/readme/idle/kafka.webp?v=06b3426ff9" width="155" alt="卡芙卡的待机动画"></a><br>
       <b>「 卡芙卡 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>26</sub><br>
-      <a href="#character-26-otto-apocalypse"><img src="assets/readme/idle/otto-apocalypse.webp" width="155" alt="奥托·阿波卡利斯的待机动画"></a><br>
+      <a href="#character-26-otto-apocalypse"><img src="assets/readme/idle/otto-apocalypse.webp?v=54b935cf86" width="155" alt="奥托·阿波卡利斯的待机动画"></a><br>
       <b>「 奥托 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>27</sub><br>
-      <a href="#character-27-nicole-demara"><img src="assets/readme/idle/nicole-demara.webp" width="155" alt="妮可·德玛拉的待机动画"></a><br>
+      <a href="#character-27-nicole-demara"><img src="assets/readme/idle/nicole-demara.webp?v=1d3d431f1a" width="155" alt="妮可·德玛拉的待机动画"></a><br>
       <b>「 妮可 」</b><br>
     </td>
   </tr>
@@ -258,7 +258,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>30</sub><br>
-      <a href="#character-30-kiana-kaslana"><img src="assets/readme/idle/kiana-kaslana.webp" width="155" alt="琪亚娜·卡斯兰娜的待机动画"></a><br>
+      <a href="#character-30-kiana-kaslana"><img src="assets/readme/idle/kiana-kaslana.webp?v=9546557819" width="155" alt="琪亚娜·卡斯兰娜的待机动画"></a><br>
       <b>「 琪亚娜 」</b><br>
     </td>
   </tr>
@@ -275,24 +275,24 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>33</sub><br>
-      <a href="#character-33-sparkle"><img src="assets/readme/idle/sparkle.webp" width="155" alt="花火的待机动画"></a><br>
+      <a href="#character-33-sparkle"><img src="assets/readme/idle/sparkle.webp?v=fa0277690d" width="155" alt="花火的待机动画"></a><br>
       <b>「 花火 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>34</sub><br>
-      <a href="#character-34-venti"><img src="assets/readme/idle/venti.webp" width="155" alt="温迪的待机动画"></a><br>
+      <a href="#character-34-venti"><img src="assets/readme/idle/venti.webp?v=9b3e80a293" width="155" alt="温迪的待机动画"></a><br>
       <b>「 温迪 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>35</sub><br>
-      <a href="#character-35-fu-hua"><img src="assets/readme/idle/fu-hua.webp" width="155" alt="符华的待机动画"></a><br>
+      <a href="#character-35-fu-hua"><img src="assets/readme/idle/fu-hua.webp?v=b1db46b6af" width="155" alt="符华的待机动画"></a><br>
       <b>「 符华 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>36</sub><br>
-      <a href="#character-36-lighter"><img src="assets/readme/idle/lighter.webp" width="155" alt="莱特的待机动画"></a><br>
+      <a href="#character-36-lighter"><img src="assets/readme/idle/lighter.webp?v=f8147bf6fa" width="155" alt="莱特的待机动画"></a><br>
       <b>「 莱特 」</b><br>
     </td>
   </tr>
@@ -307,19 +307,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>38</sub><br>
-      <a href="#character-38-bronya-zaychik"><img src="assets/readme/idle/bronya-zaychik.webp" width="155" alt="布洛妮娅的待机动画"></a><br>
+      <a href="#character-38-bronya-zaychik"><img src="assets/readme/idle/bronya-zaychik.webp?v=71d2c49767" width="155" alt="布洛妮娅的待机动画"></a><br>
       <b>「 布洛妮娅 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>39</sub><br>
-      <a href="#character-39-zhu-yuan"><img src="assets/readme/idle/zhu-yuan.webp" width="155" alt="朱鸢的待机动画"></a><br>
+      <a href="#character-39-zhu-yuan"><img src="assets/readme/idle/zhu-yuan.webp?v=c6fb88c404" width="155" alt="朱鸢的待机动画"></a><br>
       <b>「 朱鸢 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>40</sub><br>
-      <a href="#character-40-seele-vollerei"><img src="assets/readme/idle/seele-vollerei.webp" width="155" alt="希儿的待机动画"></a><br>
+      <a href="#character-40-seele-vollerei"><img src="assets/readme/idle/seele-vollerei.webp?v=8ae7b95106" width="155" alt="希儿的待机动画"></a><br>
       <b>「 希儿 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -329,19 +329,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>42</sub><br>
-      <a href="#character-42-kibutsuji-muzan"><img src="assets/readme/idle/kibutsuji-muzan.webp" width="155" alt="无惨的待机动画"></a><br>
+      <a href="#character-42-kibutsuji-muzan"><img src="assets/readme/idle/kibutsuji-muzan.webp?v=a121b6f590" width="155" alt="无惨的待机动画"></a><br>
       <b>「 无惨 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>43</sub><br>
-      <a href="#character-43-theresa"><img src="assets/readme/idle/theresa.webp" width="155" alt="德丽莎的待机动画"></a><br>
+      <a href="#character-43-theresa"><img src="assets/readme/idle/theresa.webp?v=b7c0976aed" width="155" alt="德丽莎的待机动画"></a><br>
       <b>「 德丽莎 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>44</sub><br>
-      <a href="#character-44-von-lycaon"><img src="assets/readme/idle/von-lycaon.webp" width="155" alt="莱卡恩的待机动画"></a><br>
+      <a href="#character-44-von-lycaon"><img src="assets/readme/idle/von-lycaon.webp?v=72e124c8fe" width="155" alt="莱卡恩的待机动画"></a><br>
       <b>「 莱卡恩 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -361,19 +361,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>47</sub><br>
-      <a href="#character-47-kallen-kaslana"><img src="assets/readme/idle/kallen-kaslana.webp" width="155" alt="卡莲的待机动画"></a><br>
+      <a href="#character-47-kallen-kaslana"><img src="assets/readme/idle/kallen-kaslana.webp?v=edf3576f3d" width="155" alt="卡莲的待机动画"></a><br>
       <b>「 卡莲 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>48</sub><br>
-      <a href="#character-48-jingliu"><img src="assets/readme/idle/jingliu.webp" width="155" alt="镜流的待机动画"></a><br>
+      <a href="#character-48-jingliu"><img src="assets/readme/idle/jingliu.webp?v=9fe4bb33a8" width="155" alt="镜流的待机动画"></a><br>
       <b>「 镜流 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>49</sub><br>
-      <a href="#character-49-albedo"><img src="assets/readme/idle/albedo.webp" width="155" alt="阿贝多的待机动画"></a><br>
+      <a href="#character-49-albedo"><img src="assets/readme/idle/albedo.webp?v=be35ba8609" width="155" alt="阿贝多的待机动画"></a><br>
       <b>「 阿贝多 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -383,14 +383,14 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>51</sub><br>
-      <a href="#character-51-rita-rossweisse"><img src="assets/readme/idle/rita-rossweisse.webp" width="155" alt="丽塔的待机动画"></a><br>
+      <a href="#character-51-rita-rossweisse"><img src="assets/readme/idle/rita-rossweisse.webp?v=ebba48e033" width="155" alt="丽塔的待机动画"></a><br>
       <b>「 丽塔 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>52</sub><br>
-      <a href="#character-52-silver-wolf"><img src="assets/readme/idle/silver-wolf.webp" width="155" alt="银狼的待机动画"></a><br>
+      <a href="#character-52-silver-wolf"><img src="assets/readme/idle/silver-wolf.webp?v=c9a166f215" width="155" alt="银狼的待机动画"></a><br>
       <b>「 银狼 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -441,12 +441,12 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>61</sub><br>
-      <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp?v=idle66" width="155" alt="云果的待机动画"></a><br>
+      <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp?v=cc2e4d08be" width="155" alt="云果的待机动画"></a><br>
       <b>「 云果 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp?v=idle66" width="155" alt="莫白旗袍皮肤的待机动画"></a><br>
+      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp?v=f89d33854e" width="155" alt="莫白旗袍皮肤的待机动画"></a><br>
       <b>「 莫白 」</b><br>
       <a href="#character-62-mobai"><kbd>62A · 原版</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · 旗袍</kbd></a>
     </td>
@@ -464,7 +464,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>65</sub><br>
-      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp?v=idle66" width="155" alt="雨果的待机动画"></a><br>
+      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp?v=4d1025b889" width="155" alt="雨果的待机动画"></a><br>
       <b>「 雨果 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -520,7 +520,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>75</sub><br>
-      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp?v=idle66" width="155" alt="比利的待机动画"></a><br>
+      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp?v=6cc77dc18e" width="155" alt="比利的待机动画"></a><br>
       <b>比利</b><br>
     </td>
   </tr>
@@ -544,7 +544,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>79</sub><br>
-      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp?v=idle66" width="155" alt="伊甸的待机动画"></a><br>
+      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp?v=31b5628a12" width="155" alt="伊甸的待机动画"></a><br>
       <b>伊甸</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -561,7 +561,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>82</sub><br>
-      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp?v=idle66" width="155" alt="青衣的待机动画"></a><br>
+      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp?v=2068b39603" width="155" alt="青衣的待机动画"></a><br>
       <b>青衣</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -588,19 +588,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>87</sub><br>
-      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp?v=idle66" width="155" alt="可莉的待机动画"></a><br>
+      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp?v=81b622051d" width="155" alt="可莉的待机动画"></a><br>
       <b>可莉</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>88</sub><br>
-      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp?v=idle66" width="155" alt="瓦尔特的待机动画"></a><br>
+      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp?v=15dab38941" width="155" alt="瓦尔特的待机动画"></a><br>
       <b>瓦尔特</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>89</sub><br>
-      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp?v=idle66" width="155" alt="姬子的待机动画"></a><br>
+      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp?v=963287c0e0" width="155" alt="姬子的待机动画"></a><br>
       <b>姬子</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -612,12 +612,12 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>91</sub><br>
-      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp?v=idle66" width="155" alt="耀嘉音的待机动画"></a><br>
+      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp?v=60a30efdfb" width="155" alt="耀嘉音的待机动画"></a><br>
       <b>耀嘉音</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>92</sub><br>
-      <a href="#character-92-sushang"><img src="assets/readme/idle/sushang.webp?v=idle66" width="155" alt="李素裳的待机动画"></a><br>
+      <a href="#character-92-sushang"><img src="assets/readme/idle/sushang.webp?v=c1aec954c4" width="155" alt="李素裳的待机动画"></a><br>
       <b>李素裳</b><br>
     </td>
     <td width="33%"></td>
@@ -649,13 +649,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/xiao.webp" width="190" alt="魈的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/xiao.webp?v=e9ba397726" width="190" alt="魈的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>金色眼睛、额心紫菱、青色发梢、仙人纹身、玉饰与夜叉面具<br>
       <b>气质：</b>警觉而克制，缩小到桌面尺寸后又多了一点柔和<br><br>
       <a href="docs/install.zh-CN.md#install-xiao"><b>快捷安装</b></a> · <a href="genshin-impact/xiao/xiao-2d.zip">桌面 ZIP</a> · <a href="genshin-impact/xiao/xiao-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/xiao/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/xiao/2d/contact-sheet-extended.png?v=7d7762644a">完整动作表</a> ·
       <a href="assets/readme/qa/xiao/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -677,7 +677,7 @@
       <b>标志细节：</b>青色龙角、尖耳、青黑长发、白色披袖与玉金饰件<br>
       <b>气质：</b>清冷、克制，带着不张扬的优雅<br><br>
       <a href="docs/install.zh-CN.md#install-dan-heng-imbibitor-lunae"><b>快捷安装</b></a> · <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/contact-sheet-extended.png?v=eb8893263e">完整动作表</a> ·
       <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -699,7 +699,7 @@
       <b>标志细节：</b>银白长发、金色眼睛、红色发带与黑白红金制服<br>
       <b>气质：</b>从容、敏锐，总有一种游刃有余的松弛感<br><br>
       <a href="docs/install.zh-CN.md#install-jing-yuan"><b>快捷安装</b></a> · <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/jing-yuan/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/jing-yuan/2d/contact-sheet-extended.png?v=a72e872bcf">完整动作表</a> ·
       <a href="assets/readme/qa/jing-yuan/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -715,13 +715,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/zhongli.webp" width="190" alt="钟离的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/zhongli.webp?v=08f340461b" width="190" alt="钟离的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>琥珀色眼睛、古典长衣与温暖的棕金配色<br>
       <b>气质：</b>沉稳、可靠，自然而然带着端庄感<br><br>
       <a href="docs/install.zh-CN.md#install-zhongli"><b>快捷安装</b></a> · <a href="genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/zhongli/zhongli-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/zhongli/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/zhongli/2d/contact-sheet-extended.png?v=aa20bbc27e">完整动作表</a> ·
       <a href="assets/readme/qa/zhongli/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -743,20 +743,20 @@
     <th align="center">3D 渲染 Q 版手办</th>
   </tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-2d.webp" width="190" alt="雷电芽衣 2D 待机动画"></td>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-3d.webp" width="190" alt="雷电芽衣 3D 渲染风待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-2d.webp?v=026f8f90c6" width="190" alt="雷电芽衣 2D 待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-3d.webp?v=3d53966b19" width="190" alt="雷电芽衣 3D 渲染风待机动画"></td>
   </tr>
   <tr>
     <td align="center">
       <b>2D</b><br>
       <a href="docs/install.zh-CN.md#install-raiden-mei"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/raiden-mei/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/raiden-mei/2d/contact-sheet-extended.png?v=66bf591400">完整动作表</a> ·
       <a href="assets/readme/qa/raiden-mei/2d/look-directions.png">16 向视线</a>
     </td>
     <td align="center">
       <b>3D 渲染风</b><br>
       <a href="docs/install.zh-CN.md#install-raiden-mei-3d"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/raiden-mei/3d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/raiden-mei/3d/contact-sheet-extended.png?v=c8e7d0b423">完整动作表</a> ·
       <a href="assets/readme/qa/raiden-mei/3d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -774,13 +774,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/obanai.webp" width="190" alt="伊黑小芭内的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/obanai.webp?v=f8370a10f3" width="190" alt="伊黑小芭内的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>异色瞳、黑白条纹羽织，以及依偎在身旁的镝丸<br>
       <b>气质：</b>安静、警觉，注意力始终很集中<br><br>
       <a href="docs/install.zh-CN.md#install-obanai"><b>快捷安装</b></a> · <a href="others/obanai-iguro/obanai-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="others/obanai-iguro/obanai-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/obanai/2d/contact-sheet.png">完整动作表</a> ·
+      <a href="assets/readme/qa/obanai/2d/contact-sheet.png?v=5811c94c9a">完整动作表</a> ·
       <a href="assets/readme/qa/obanai/2d/direction-qa.png">16 向视线</a>
     </td>
   </tr>
@@ -796,13 +796,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-miko.webp" width="190" alt="八重神子待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-miko.webp?v=746736cd8e" width="190" alt="八重神子待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>樱粉色长发、紫色眼眸、金色发冠与宝石耳饰，以及红白黑紫相间的巫女服<br>
       <b>气质：</b>从容优雅、灵动狡黠，总像藏着一点小心思<br><br>
       <a href="docs/install.zh-CN.md#install-yae-miko"><b>快捷安装</b></a> · <a href="genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/yae-miko/yae-miko-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/yae-miko/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/yae-miko/2d/contact-sheet-extended.png?v=f48e91992d">完整动作表</a> ·
       <a href="assets/readme/qa/yae-miko/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -818,13 +818,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/furina.webp" width="190" alt="芙宁娜待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/furina.webp?v=fc38505d38" width="190" alt="芙宁娜待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>泛着浅青色的白色短发、水滴般的蓝眼睛、冠冕造型的深蓝礼帽、白色荷叶边、蓝宝石与金边枫丹礼服<br>
       <b>气质：</b>从容而富有舞台感，神态里始终闪着灵动俏皮的光<br><br>
       <a href="docs/install.zh-CN.md#install-furina"><b>快捷安装</b></a> · <a href="genshin-impact/furina/furina-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/furina/furina-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/furina/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/furina/2d/contact-sheet-extended.png?v=cc64acbc8f">完整动作表</a> ·
       <a href="assets/readme/qa/furina/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -840,13 +840,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/acheron.webp" width="190" alt="黄泉待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/acheron.webp?v=1173fc5a75" width="190" alt="黄泉待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>深靛紫色长发、遮住一只眼睛的不对称刘海、紫红色眼眸、白紫黑火焰纹服饰，以及贴身携带的长刀<br>
       <b>气质：</b>沉静难测，像一场尚在远方的风暴<br><br>
       <a href="docs/install.zh-CN.md#install-acheron"><b>快捷安装</b></a> · <a href="honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/acheron/acheron-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/acheron/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/acheron/2d/contact-sheet-extended.png?v=f7bced1d81">完整动作表</a> ·
       <a href="assets/readme/qa/acheron/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -862,13 +862,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/ellen-joe.webp" width="190" alt="艾莲·乔待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/ellen-joe.webp?v=a2e7b4cd0a" width="190" alt="艾莲·乔待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>带红色内层的炭黑短发、略显困倦的红色眼眸、带金属尖饰的女仆头饰、黑白工业风制服，以及极具辨识度的鲨鱼尾巴<br>
       <b>气质：</b>平时懒洋洋又很从容，真正开工时却利落得让人措手不及<br><br>
       <a href="docs/install.zh-CN.md#install-ellen-joe"><b>快捷安装</b></a> · <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/ellen-joe/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/ellen-joe/2d/contact-sheet-extended.png?v=899d1b05d4">完整动作表</a> ·
       <a href="assets/readme/qa/ellen-joe/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -890,7 +890,7 @@
       <b>标志特征：</b>梅花形赤色眼眸、带符纹与梅枝装饰的深色高帽、由深棕渐向暗红的长发，以及棕黑、赤红与金色交织的制服<br>
       <b>气质：</b>灵动、爱逗人又无所畏惧，安静下来时也藏不住眼里的小小火花<br><br>
       <a href="docs/install.zh-CN.md#install-hu-tao"><b>快捷安装</b></a> · <a href="genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/hu-tao/hu-tao-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/hu-tao/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/hu-tao/2d/contact-sheet-extended.png?v=6198864ecd">完整动作表</a> ·
       <a href="assets/readme/qa/hu-tao/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -906,13 +906,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/robin.webp" width="190" alt="知更鸟待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/robin.webp?v=951340b696" width="190" alt="知更鸟待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>银蓝长发与后方玫瑰发髻、青绿渐紫的眼眸、花枝状金色光环、耳侧白色羽翼，以及白色、深靛紫、浅紫与金色交叠的舞台礼服<br>
       <b>气质：</b>宁静优雅，带着歌者从容而温暖的舞台光芒<br><br>
       <a href="docs/install.zh-CN.md#install-robin"><b>快捷安装</b></a> · <a href="honkai-star-rail/robin/robin-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/robin/robin-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/robin/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/robin/2d/contact-sheet-extended.png?v=9b63ed4e20">完整动作表</a> ·
       <a href="assets/readme/qa/robin/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -928,13 +928,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kaeya.webp" width="190" alt="凯亚待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kaeya.webp?v=31bc145cd6" width="190" alt="凯亚待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>带冷蓝挑染的深海军蓝短发、暖棕肤色、浅紫色眼眸与黑色眼罩、白色毛领、蓝紫双色披风，以及带金色细节的深色骑兵制服<br>
       <b>气质：</b>松弛而自信，谈笑间带着一点狡黠，也始终留意着周围的动静<br><br>
       <a href="docs/install.zh-CN.md#install-kaeya"><b>快捷安装</b></a> · <a href="genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/kaeya/kaeya-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kaeya/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kaeya/2d/contact-sheet-extended.png?v=f547d2f441">完整动作表</a> ·
       <a href="assets/readme/qa/kaeya/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -950,13 +950,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/firefly.webp" width="190" alt="流萤待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/firefly.webp?v=11c78f9833" width="190" alt="流萤待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>末端泛着冷灰的珍珠银长发、粉青渐变眼睛、黑色发带、薄荷色叶形发饰与深蓝蝴蝶结、黑金短披肩、橙金胸饰、薄荷渐变短裙，以及带青色点缀的白色短靴<br>
       <b>气质：</b>温柔而明亮，安静的勇气藏在每个小动作里，也始终向往能够选择自己的道路<br><br>
       <a href="docs/install.zh-CN.md#install-firefly"><b>快捷安装</b></a> · <a href="honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/firefly/firefly-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/firefly/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/firefly/2d/contact-sheet-extended.png?v=8cd8532a56">完整动作表</a> ·
       <a href="assets/readme/qa/firefly/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -972,13 +972,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kevin-kaslana.webp" width="190" alt="凯文·卡斯兰娜待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kevin-kaslana.webp?v=856246cc99" width="190" alt="凯文·卡斯兰娜待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>凌乱白色短发、冰蓝眼眸、带金色滚边与扣件的黑白高领长战斗服、胸口与腰间的青色光点，以及不对称的黑色装甲袖<br>
       <b>气质：</b>沉静而极具压迫感，仿佛庞大的力量始终被收束在近乎静止的从容之中<br><br>
       <a href="docs/install.zh-CN.md#install-kevin-kaslana"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/contact-sheet-extended.png?v=1a8c490431">完整动作表</a> ·
       <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1000,7 +1000,7 @@
       <b>标志特征：</b>冰蓝色高马尾与齐刘海、黑金冠形发饰、粉色侧结、清澈蓝眸、深蓝与浅蓝叠成的和服裙装、金色滚边与樱花纹样、品红腰绳、裙侧甲片，以及动作间自然收展的折扇<br>
       <b>气质：</b>端庄而从容，霜蓝色的清雅里始终带着温柔亲近的暖意<br><br>
       <a href="docs/install.zh-CN.md#install-kamisato-ayaka"><b>快捷安装</b></a> · <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kamisato-ayaka/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kamisato-ayaka/2d/contact-sheet-extended.png?v=77435ef4fa">完整动作表</a> ·
       <a href="assets/readme/qa/kamisato-ayaka/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1016,13 +1016,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/blade.webp" width="190" alt="刃的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/blade.webp?v=597738524a" width="190" alt="刃的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>深蓝长发与紫红发梢、刘海下的赤色眼眸、带金色扣饰与暗红内衬的黑色长衣、银色甲片、缠着绷带的双手，以及始终随身的暗色长剑<br>
       <b>气质：</b>寡言而危险，克制的每一次呼吸与动作里，都藏着不肯折断的执念<br><br>
       <a href="docs/install.zh-CN.md#install-blade"><b>快捷安装</b></a> · <a href="honkai-star-rail/blade/blade-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/blade/blade-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/blade/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/blade/2d/contact-sheet-extended.png?v=f5bb7378e7">完整动作表</a> ·
       <a href="assets/readme/qa/blade/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1038,13 +1038,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/ruan-mei.webp" width="190" alt="阮·梅的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/ruan-mei.webp?v=9f25a5423e" width="190" alt="阮·梅的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志特征：</b>深棕长发与青色眼眸、金珠花形发饰、白色披帛、带精细金纹的青蓝与深蓝礼服、腰间粉花、深色长手套，以及纹饰华美的蓝色阮琴<br>
       <b>气质：</b>安静而敏锐，既有学者洞察万物的从容，也有乐者收放有度的清雅<br><br>
       <a href="docs/install.zh-CN.md#install-ruan-mei"><b>快捷安装</b></a> · <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/ruan-mei/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/ruan-mei/2d/contact-sheet-extended.png?v=5385c8bdd7">完整动作表</a> ·
       <a href="assets/readme/qa/ruan-mei/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1066,7 +1066,7 @@
       <b>标志特征：</b>象牙白短发与鲜明红色挑染、赤橙色眼眸、短围巾、黑红米白相间的不对称武士装束、暗红袴裤、草履，以及稳固系在腰侧的入鞘佩刀<br>
       <b>气质：</b>安静而敏锐，既有旅人随风而行的从容，也有剑士不动声色的坚定<br><br>
       <a href="docs/install.zh-CN.md#install-kazuha-chibi"><b>快捷安装</b></a> · <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kazuha-chibi/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kazuha-chibi/2d/contact-sheet-extended.png?v=2d514a154b">完整动作表</a> ·
       <a href="assets/readme/qa/kazuha-chibi/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1088,7 +1088,7 @@
       <b>标志细节：</b>高挑的深色狐耳、藏青黑长发、赤红双眼、青绿白黑制服、缠有红绳的非对称机械臂，以及贴近腰侧收好的佩刀<br>
       <b>气质：</b>安静而专注，有种无需急着出手也足以让人屏息的剑士锋芒<br><br>
       <a href="docs/install.zh-CN.md#install-miyabi"><b>快捷安装</b></a> · <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/miyabi/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/miyabi/2d/contact-sheet-extended.png?v=89b653d2e9">完整动作表</a> ·
       <a href="assets/readme/qa/miyabi/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1104,13 +1104,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/aventurine.webp" width="190" alt="砂金的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/aventurine.webp?v=ccfe203f43" width="190" alt="砂金的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>层次分明的浅金短发、洋红到青蓝渐变的眼睛、青色水滴耳饰、白色毛领、黑青金修身外套、白色长裤、黑手套、紫色手链、腰侧饰件与连在衣摆上的蓝色流苏<br>
       <b>气质：</b>从容又带一点玩味，像是早已看清筹码与胜算，仍愿意微笑着等待下一局<br><br>
       <a href="docs/install.zh-CN.md#install-aventurine"><b>快捷安装</b></a> · <a href="honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/aventurine/aventurine-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/aventurine/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/aventurine/2d/contact-sheet-extended.png?v=defe0f4268">完整动作表</a> ·
       <a href="assets/readme/qa/aventurine/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1126,13 +1126,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/ganyu.webp" width="190" alt="甘雨的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/ganyu.webp?v=c2442674d5" width="190" alt="甘雨的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>淡霜蓝色层次长发与翘起发梢、黑红相间的麒麟角、紫粉色双眼、颈前金铃、深棕色上衣、不对称白金前片、白蓝渐变袖套、蓝色后摆，以及带双流苏的红色编绳腰饰<br>
       <b>气质：</b>温柔而专注，带着仙家秘书特有的沉静耐心，也总能留意到那些容易被忽略的小细节<br><br>
       <a href="docs/install.zh-CN.md#install-ganyu"><b>快捷安装</b></a> · <a href="genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/ganyu/ganyu-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/ganyu/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/ganyu/2d/contact-sheet-extended.png?v=cc9afc9c6f">完整动作表</a> ·
       <a href="assets/readme/qa/ganyu/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1148,13 +1148,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sunday.webp" width="190" alt="星期日的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sunday.webp?v=505a7f024e" width="190" alt="星期日的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>层次分明的浅蓝灰色头发、金色双眼、耳侧羽翼状饰件、带菱形尖角的金色日轮，以及白色、钴蓝、深蓝与金色交织的不对称长外套，配以深色手套、修身长裤和长靴<br>
       <b>气质：</b>平静而一丝不乱，不必提高声音，也能像指挥家一样让周围的节奏自然落入他的掌控<br><br>
       <a href="docs/install.zh-CN.md#install-sunday"><b>快捷安装</b></a> · <a href="honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/sunday/sunday-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/sunday/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/sunday/2d/contact-sheet-extended.png?v=f23d8be11e">完整动作表</a> ·
       <a href="assets/readme/qa/sunday/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1176,7 +1176,7 @@
       <b>标志细节：</b>由粉色渐变至草绿色的粗双辫、明亮绿眸、深色队服外的白色羽织、绿色条纹长袜与草履<br>
       <b>气质：</b>真诚热烈、活力十足；她表达喜欢时毫不扭捏，温柔与坚定也同样坦荡<br><br>
       <a href="docs/install.zh-CN.md#install-mitsuri-kanroji"><b>快捷安装</b></a> · <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/mitsuri-kanroji/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/mitsuri-kanroji/2d/contact-sheet-extended.png?v=8b6abdb444">完整动作表</a> ·
       <a href="assets/readme/qa/mitsuri-kanroji/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1192,13 +1192,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kafka.webp" width="190" alt="卡芙卡的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kafka.webp?v=51f3fe38e7" width="190" alt="卡芙卡的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>酒紫色层次短发与修长鬓发、稳稳架在头顶的墨镜、紫粉色双眼、白色高领上衣、带蛛网纹样的黑紫色不对称外套、深色丝袜与洋红色腿带、酒紫色手套和黑色短靴<br>
       <b>气质：</b>优雅而神秘，总是不疾不徐，仿佛故事的结局早已在她掌握之中<br><br>
       <a href="docs/install.zh-CN.md#install-kafka"><b>快捷安装</b></a> · <a href="honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Kafka/kafka-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kafka/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kafka/2d/contact-sheet-extended.png?v=8f420ec8db">完整动作表</a> ·
       <a href="assets/readme/qa/kafka/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1214,13 +1214,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/otto-apocalypse.webp" width="190" alt="奥托·阿波卡利斯的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/otto-apocalypse.webp?v=dcea863d3f" width="190" alt="奥托·阿波卡利斯的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>束成低侧马尾的浅金色层次长发、绿色双眼、带金色滚边与肩饰的深蓝紫长外套、白色荷叶边衬衫、玫瑰色领结、淡紫马甲、白手套、深灰长裤和棕色长靴<br>
       <b>气质：</b>举止优雅而沉着，安静的目光里总像已经想好了接下来的几步<br><br>
       <a href="docs/install.zh-CN.md#install-otto-apocalypse"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/otto-apocalypse/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/otto-apocalypse/2d/contact-sheet-extended.png?v=dc87bc4f87">完整动作表</a> ·
       <a href="assets/readme/qa/otto-apocalypse/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1236,13 +1236,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/nicole-demara.webp" width="190" alt="妮可·德玛拉的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/nicole-demara.webp?v=38784e2575" width="190" alt="妮可·德玛拉的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>粉色双马尾、黑色蝴蝶结、青绿色双眼、黑白短款街头服饰、橙色点缀、不对称长袜、厚底靴、绿色邦布挂包与随身黑色提箱<br>
       <b>气质：</b>机敏、爽朗又很有生意头脑，再乱的场面也能被她谈成一笔委托<br><br>
       <a href="docs/install.zh-CN.md#install-nicole-demara"><b>快捷安装</b></a> · <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/nicole-demara/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/nicole-demara/2d/contact-sheet-extended.png?v=4775aab7a9">完整动作表</a> ·
       <a href="assets/readme/qa/nicole-demara/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1264,7 +1264,7 @@
       <b>标志细节：</b>黑色短发与酒红色后发、粉色鼠耳、狭长绿眸、米白毛领、蓝灰短夹克、战术短裤、不对称长袜与靴子、红色点缀和一条修长的深灰鼠尾<br>
       <b>气质：</b>从容、敏锐又暗藏危险，轻快的姿态里始终保留着观察局势与随时脱身的余裕<br><br>
       <a href="docs/install.zh-CN.md#install-jane-doe"><b>快捷安装</b></a> · <a href="zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/jane-doe/jane-doe-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/jane-doe/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/jane-doe/2d/contact-sheet-extended.png?v=94239e6f04">完整动作表</a> ·
       <a href="assets/readme/qa/jane-doe/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1286,7 +1286,7 @@
       <b>标志细节：</b>银灰色短发、黑色发箍、琥珀色双眼、荧光绿色与黑色的战术短夹克、百褶裙、不对称长袜、运动鞋、机械背包组件和随身佩剑<br>
       <b>气质：</b>冷静自律、专注可靠，克制的神情里保留着一点不动声色的温柔<br><br>
       <a href="docs/install.zh-CN.md#install-anby-demara"><b>快捷安装</b></a> · <a href="zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/anby-demara/anby-demara-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/anby-demara/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/anby-demara/2d/contact-sheet-extended.png?v=1880ae3d25">完整动作表</a> ·
       <a href="assets/readme/qa/anby-demara/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1302,13 +1302,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kiana-kaslana.webp" width="190" alt="琪亚娜·卡斯兰娜的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kiana-kaslana.webp?v=1483bcb934" width="190" alt="琪亚娜·卡斯兰娜的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸风<br>
       <b>标志细节：</b>明亮蓝眸、白色双辫、星形发饰、白黑配色并带橙色点缀的女武神战斗服，以及一对造型统一的紧凑双枪<br>
       <b>气质：</b>明朗勇敢、充满向前的力量，始终保留着女武神奔向明日的坚定与自信<br><br>
       <a href="docs/install.zh-CN.md#install-kiana-kaslana"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kiana-kaslana/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kiana-kaslana/2d/contact-sheet-extended.png?v=fb3acd1675">完整动作表</a> ·
       <a href="assets/readme/qa/kiana-kaslana/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1330,7 +1330,7 @@
       <b>标志细节：</b>橙色短发、明亮蓝眸、红色发饰与耳饰、灰白制服、红围巾、不对称肩甲、深色手套与长靴，以及水元素神之眼<br>
       <b>气质：</b>自信从容又带着好胜心，平静笑意下始终藏着迎接下一场挑战的锋芒<br><br>
       <a href="docs/install.zh-CN.md#install-tartaglia"><b>快捷安装</b></a> · <a href="genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Tartaglia/tartaglia-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/tartaglia/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/tartaglia/2d/contact-sheet-extended.png?v=cf04356f1f">完整动作表</a> ·
       <a href="assets/readme/qa/tartaglia/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1352,7 +1352,7 @@
       <b>标志细节：</b>金色双马尾、橙红色双眼、红黑护目镜、带火焰装饰的短款机车夹克、红围巾、百褶裙、不对称长靴、金色配件与贴身的小型燃料背包<br>
       <b>气质：</b>热烈、无畏又充满感染力，明亮笑意里仿佛随时都能把安静片刻点燃成一场庆祝<br><br>
       <a href="docs/install.zh-CN.md#install-burnice-white"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/burnice-white/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/burnice-white/2d/contact-sheet-extended.png?v=4feb5f4cf0">完整动作表</a> ·
       <a href="assets/readme/qa/burnice-white/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1368,13 +1368,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sparkle.webp" width="190" alt="花火的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sparkle.webp?v=0d4bb15bac" width="190" alt="花火的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>深色双马尾、绯红蝴蝶结、粉紫色眼睛、面颊小痣、斜戴狐面、铃铛颈饰，以及带有金色绳结与纹样飘带的红黑白舞台服装<br>
       <b>神态：</b>俏皮、戏剧感十足，狡黠的笑容让桌面上的每个瞬间都像一场即兴演出<br><br>
       <a href="docs/install.zh-CN.md#install-sparkle"><b>快捷安装</b></a> · <a href="honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Sparkle/sparkle-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/sparkle/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/sparkle/2d/contact-sheet-extended.png?v=eb5b7bd601">完整动作表</a> ·
       <a href="assets/readme/qa/sparkle/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1390,13 +1390,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/venti.webp" width="190" alt="温迪的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/venti.webp?v=c0f744fd30" width="190" alt="温迪的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>青绿色眼睛、带青色发梢的深蓝双辫、饰有米白花朵与羽毛的绿色吟游诗人帽、绿白披风、荷叶领白衫、绿色短裤、白色长袜、棕色鞋子与固定在身侧的木制竖琴<br>
       <b>神态：</b>明快又自在，像一阵随时会带来歌声的蒙德清风<br><br>
       <a href="docs/install.zh-CN.md#install-venti"><b>快捷安装</b></a> · <a href="genshin-impact/Venti/venti-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Venti/venti-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/venti/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/venti/2d/contact-sheet-extended.png?v=9338d221fc">完整动作表</a> ·
       <a href="assets/readme/qa/venti/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1412,13 +1412,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/fu-hua.webp" width="190" alt="符华的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/fu-hua.webp?v=c210cd8fdd" width="190" alt="符华的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>青蓝色眼睛、红色矩形眼镜、蓝紫色短发、带红珠的低侧马尾、蓝白色女武神·迅羽作战服、深色长裤与棕色系带长靴<br>
       <b>神态：</b>沉静而自律，举手投足都带着习武者精准从容的气质<br><br>
       <a href="docs/install.zh-CN.md#install-fu-hua"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/fu-hua/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/fu-hua/2d/contact-sheet-extended.png?v=11458f7e05">完整动作表</a> ·
       <a href="assets/readme/qa/fu-hua/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1434,13 +1434,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/lighter.webp" width="190" alt="莱特的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/lighter.webp?v=d6fcccd36f" width="190" alt="莱特的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>墨绿色凌乱短发、深色墨镜、长款红围巾、炭黑机车夹克、深绿色长裤、金色铆钉与配件、装甲长靴，以及标志性的金色机械拳套<br>
       <b>神态：</b>冷静、自信，带着冠军拳手从容而锋利的气场<br><br>
       <a href="docs/install.zh-CN.md#install-lighter"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Lighter/lighter-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/lighter/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/lighter/2d/contact-sheet-extended.png?v=147c198673">完整动作表</a> ·
       <a href="assets/readme/qa/lighter/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1462,7 +1462,7 @@
       <b>标志细节：</b>紫色眼睛、紫色长发与粗辫、紫花金饰、颈间红绳、层叠的白紫稻妻服饰、编织腰绳，以及紫金色纹样<br>
       <b>神态：</b>沉静而威严，平和目光中带着鲜明的雷元素气息<br><br>
       <a href="docs/install.zh-CN.md#install-raiden-shogun"><b>快捷安装</b></a> · <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/raiden-shogun/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/raiden-shogun/2d/contact-sheet-extended.png?v=edcd8389d7">完整动作表</a> ·
       <a href="assets/readme/qa/raiden-shogun/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1478,13 +1478,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/bronya-zaychik.webp" width="190" alt="布洛妮娅的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/bronya-zaychik.webp?v=0c8e28cb31" width="190" alt="布洛妮娅的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>银灰色钻头双马尾、深蓝色大蝴蝶结、灰色眼睛、深蓝军装短外套与百褶裙、红色饰边、金色肩绳、白色机械护臂，以及白红配色的装甲长靴<br>
       <b>神态：</b>沉着、精准，安静中带着坚定<br><br>
       <a href="docs/install.zh-CN.md#install-bronya-zaychik"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/bronya-zaychik/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/bronya-zaychik/2d/contact-sheet-extended.png?v=99bee45b86">完整动作表</a> ·
       <a href="assets/readme/qa/bronya-zaychik/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1500,13 +1500,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/zhu-yuan.webp" width="190" alt="朱鸢的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/zhu-yuan.webp?v=4fda5274b5" width="190" alt="朱鸢的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>琥珀红眼睛、带橙红挑染的炭黑高马尾、蓝色短款治安局外套、银色肩甲、黑色战斗服、荧光绿点缀、装甲靴、枪套与配枪<br>
       <b>神态：</b>沉着警觉，可靠而不张扬<br><br>
       <a href="docs/install.zh-CN.md#install-zhu-yuan"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/zhu-yuan/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/zhu-yuan/2d/contact-sheet-extended.png?v=d9a40c27f7">完整动作表</a> ·
       <a href="assets/readme/qa/zhu-yuan/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1522,13 +1522,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/seele-vollerei.webp" width="190" alt="希儿的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/seele-vollerei.webp?v=1ca32e5ada" width="190" alt="希儿的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>蓝黑短发与钴紫渐变发梢、明亮蓝瞳、白色短袖、深钴蓝修身背心裙、带蝴蝶纹样的藏蓝紫色叠裙、白色过膝袜和深蓝玛丽珍鞋<br>
       <b>神态：</b>温柔安静，柔和目光里藏着坚定<br><br>
       <a href="docs/install.zh-CN.md#install-seele-vollerei"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/seele-vollerei/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/seele-vollerei/2d/contact-sheet-extended.png?v=f148bd4ee8">完整动作表</a> ·
       <a href="assets/readme/qa/seele-vollerei/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1550,7 +1550,7 @@
       <b>标志细节：</b>薰衣草色长发、紫色眼睛、黑紫配色的哥特连衣裙、层叠荷叶边、深色长袜、花朵饰物与淡紫色阳伞<br>
       <b>神态：</b>优雅从容，安静中带着一丝俏皮<br><br>
       <a href="docs/install.zh-CN.md#install-vivian-banshee"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/vivian-banshee/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/vivian-banshee/2d/contact-sheet-extended.png?v=4fa9dcb29c">完整动作表</a> ·
       <a href="assets/readme/qa/vivian-banshee/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1566,13 +1566,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kibutsuji-muzan.webp" width="190" alt="无惨的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kibutsuji-muzan.webp?v=f42611ff59" width="190" alt="无惨的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>黑色帽带的宽檐白礼帽、狭长的猩红眼睛、带两缕卷曲鬓发的黑色短发、修身黑色西装、宽松白色长裤与黑色礼鞋<br>
       <b>神态：</b>举止无可挑剔，平静里藏着不动声色的压迫感<br><br>
       <a href="docs/install.zh-CN.md#install-kibutsuji-muzan"><b>快捷安装</b></a> · <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kibutsuji-muzan/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kibutsuji-muzan/2d/contact-sheet-extended.png?v=4b83c72658">完整动作表</a> ·
       <a href="assets/readme/qa/kibutsuji-muzan/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1588,13 +1588,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/theresa.webp" width="190" alt="德丽莎的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/theresa.webp?v=b4ed70e362" width="190" alt="德丽莎的待机动画"></td>
     <td>
       <b>风格：</b>2D 动漫贴纸<br>
       <b>标志细节：</b>银白色层次短发、两束长卷侧发、明亮青蓝瞳、深色修身上衣、黑色手套、金色十字饰边、白色层叠荷叶裙、浅色长袜与带金色细节的深色短靴<br>
       <b>神态：</b>身形小巧却坚定，带着小小指挥官的从容<br><br>
       <a href="docs/install.zh-CN.md#install-theresa"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Theresa/theresa-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/theresa/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/theresa/2d/contact-sheet-extended.png?v=85488b1945">完整动作表</a> ·
       <a href="assets/readme/qa/theresa/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1610,13 +1610,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/von-lycaon.webp" width="190" alt="莱卡恩的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/von-lycaon.webp?v=0b696042d3" width="190" alt="莱卡恩的待机动画"></td>
     <td>
       <b>风格：</b>2D 动画贴纸<br>
       <b>标志细节：</b>后梳白发、尖耳、银白大尾、红瞳、黑色礼服、绯红领带、装甲手套与机械长靴<br>
       <b>气质：</b>礼数周全、沉着精准，也藏着不动声色的体贴<br><br>
       <a href="docs/install.zh-CN.md#install-von-lycaon"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/von-lycaon/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/von-lycaon/2d/contact-sheet-extended.png?v=5c64cf1fcf">完整动作表</a> ·
       <a href="assets/readme/qa/von-lycaon/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1638,7 +1638,7 @@
       <b>标志细节：</b>淡紫白色长发、半垂的琥珀紫眼、蝴蝶饰边的深紫头纱、紫黑色礼服式战衣、长手套、纹样丝袜与尖头短靴<br>
       <b>气质：</b>优雅、从容而神秘，仿佛早已知晓故事的结局<br><br>
       <a href="docs/install.zh-CN.md#install-black-swan"><b>快捷安装</b></a> · <a href="honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Black%20Swan/black-swan-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/black-swan/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/black-swan/2d/contact-sheet-extended.png?v=f7181c8169">完整动作表</a> ·
       <a href="assets/readme/qa/black-swan/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1660,7 +1660,7 @@
       <b>标志细节：</b>宽大的蓝金斗笠、青色垂带、靛蓝短发、紫色眼睛、黑白青蓝相间的衣装与金青胸饰<br>
       <b>气质：</b>目光锐利、步伐轻盈，偶尔露出一点不服输的笑意<br><br>
       <a href="docs/install.zh-CN.md#install-wanderer"><b>快捷安装</b></a> · <a href="genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Wanderer/wanderer-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/wanderer/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/wanderer/2d/contact-sheet-extended.png?v=bdf7d827e6">完整动作表</a> ·
       <a href="assets/readme/qa/wanderer/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1676,13 +1676,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kallen-kaslana.webp" width="190" alt="卡莲的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kallen-kaslana.webp?v=03de2472cb" width="190" alt="卡莲的待机动画"></td>
     <td>
       <b>风格：</b> 2D 动漫贴纸<br>
       <b>标志细节：</b> 银白长辫、蓝眼睛和十字发饰，搭配白色百褶裙与黑红外套<br>
       <b>性格：</b> 神情温和，打招呼时会轻轻挥手。<br><br>
       <a href="docs/install.zh-CN.md#install-kallen-kaslana"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/kallen-kaslana/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/kallen-kaslana/2d/contact-sheet-extended.png?v=7337e7346d">完整动作表</a> ·
       <a href="assets/readme/qa/kallen-kaslana/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1698,13 +1698,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/jingliu.webp" width="190" alt="镜流的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/jingliu.webp?v=68095a4600" width="190" alt="镜流的待机动画"></td>
     <td>
       <b>风格：</b> 2D 动漫贴纸<br>
       <b>标志细节：</b> 银白长发、红色眼睛、蓝白衣裙、腰间红绳与冰蓝长剑<br>
       <b>性格：</b> 神情清冷，目光沉静，长剑始终握在手边。<br><br>
       <a href="docs/install.zh-CN.md#install-jingliu"><b>快捷安装</b></a> · <a href="honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Jingliu/jingliu-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/jingliu/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/jingliu/2d/contact-sheet-extended.png?v=156a053406">完整动作表</a> ·
       <a href="assets/readme/qa/jingliu/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1720,13 +1720,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/albedo.webp" width="190" alt="阿贝多的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/albedo.webp?v=4a71a9a87e" width="190" alt="阿贝多的待机动画"></td>
     <td>
       <b>风格：</b> 2D 动漫贴纸<br>
       <b>标志细节：</b> 浅金发、青绿色眼睛、颈间金色星印，以及带金色饰边的白色与藏蓝外衣<br>
       <b>性格：</b> 安静而好奇，总能留意到细微之处。<br><br>
       <a href="docs/install.zh-CN.md#install-albedo"><b>快捷安装</b></a> · <a href="genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Albedo/albedo-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/albedo/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/albedo/2d/contact-sheet-extended.png?v=d4504ef9ae">完整动作表</a> ·
       <a href="assets/readme/qa/albedo/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1764,13 +1764,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/rita-rossweisse.webp" width="190" alt="丽塔的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/rita-rossweisse.webp?v=705bc7a2e8" width="190" alt="丽塔的待机动画"></td>
     <td>
       <b>风格：</b> 2D 动漫贴纸<br>
       <b>外观：</b> 灰棕色短发、酒红色眼睛、玫瑰女仆头饰，搭配黑白荷叶边裙装<br>
       <b>神态：</b> 温和从容，举止间自有分寸。<br><br>
       <a href="docs/install.zh-CN.md#install-rita-rossweisse"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/rita-rossweisse/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/rita-rossweisse/2d/contact-sheet-extended.png?v=96b2be1b46">完整动作表</a> ·
       <a href="assets/readme/qa/rita-rossweisse/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1786,13 +1786,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/silver-wolf.webp" width="190" alt="银狼的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/silver-wolf.webp?v=cd1c663e95" width="190" alt="银狼的待机动画"></td>
     <td>
       <b>风格：</b> 2D 动漫贴纸<br>
       <b>外观：</b> 银灰发色、蓝紫渐变马尾和额上护目镜，搭配白毛领短外套与机能靴<br>
       <b>神态：</b> 悠闲，带点不服输的得意。<br><br>
       <a href="docs/install.zh-CN.md#install-silver-wolf"><b>快捷安装</b></a> · <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/silver-wolf/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/silver-wolf/2d/contact-sheet-extended.png?v=8444548a1c">完整动作表</a> ·
       <a href="assets/readme/qa/silver-wolf/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1814,7 +1814,7 @@
       <b>外观：</b> 赤红长发束成低马尾，红瞳、黑色毛领长外套，内搭米白马甲<br>
       <b>神态：</b> 寡言沉稳，始终留意着周围。<br><br>
       <a href="docs/install.zh-CN.md#install-diluc"><b>快捷安装</b></a> · <a href="genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Diluc/diluc-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/diluc/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/diluc/2d/contact-sheet-extended.png?v=3f1dfa4b1c">完整动作表</a> ·
       <a href="assets/readme/qa/diluc/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1836,7 +1836,7 @@
       <b>外观：</b> 粉色短发、粉蓝渐变双眼，蓝白短外套与百褶裙，腰间挂着青绿色相机<br>
       <b>神态：</b> 活泼好奇，总能发现值得拍下来的一刻。<br><br>
       <a href="docs/install.zh-CN.md#install-march-7th"><b>快捷安装</b></a> · <a href="honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/March%207th/march-7th-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/march-7th/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/march-7th/2d/contact-sheet-extended.png?v=1b2133e3ca">完整动作表</a> ·
       <a href="assets/readme/qa/march-7th/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1902,7 +1902,7 @@
       <b>外观：</b> 带黑色挑染的银发、红色十字瞳，白色礼服长外套配深红内衬、深色长裤与尖头短靴<br>
       <b>神态：</b> 从容克制，目光沉静。<br><br>
       <a href="docs/install.zh-CN.md#install-arlecchino"><b>快捷安装</b></a> · <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Arlecchino/arlecchino-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/arlecchino/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/arlecchino/2d/contact-sheet-extended.png?v=f9e392a452">完整动作表</a> ·
       <a href="assets/readme/qa/arlecchino/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1924,7 +1924,7 @@
       <b>外观：</b> 樱粉长发、高挑狐耳、蓝紫色眼睛，红白巫女服配宽袖与腰绳，狐面和入鞘太刀分置腰侧<br>
       <b>神态：</b> 温柔沉静，目光专注。<br><br>
       <a href="docs/install.zh-CN.md#install-yae-sakura"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png?v=7bb3e2d98b">完整动作表</a> ·
       <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -1984,13 +1984,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yunguo.webp?v=idle66" width="190" alt="云果的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yunguo.webp?v=9c1f80f94b" width="190" alt="云果的待机动画"></td>
     <td>
       <b>风格：</b> 2D 绘本卡通<br>
       <b>外观：</b> 橙色卷额毛、奶油色耳缘、缎带编辫，青绿色背带裙与蓬松的小熊猫尾巴<br>
       <b>神态：</b> 有点腼腆，也总忍不住好奇地竖起耳朵。<br><br>
       <a href="docs/install.zh-CN.md#install-yunguo"><b>快捷安装</b></a> · <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="tiny%20planet/Yunguo/yunguo-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/yunguo/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/yunguo/2d/contact-sheet-extended.png?v=9b6b9d1c2e">完整动作表</a> ·
       <a href="assets/readme/qa/yunguo/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2010,22 +2010,22 @@
 <table>
   <tr><th align="center">62A · 原版</th><th align="center">62B · 旗袍</th></tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp?v=idle66" width="190" alt="莫白原版的待机动画"></td>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp?v=idle66" width="190" alt="莫白旗袍皮肤的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp?v=18917aef94" width="190" alt="莫白原版的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp?v=dc5624e704" width="190" alt="莫白旗袍皮肤的待机动画"></td>
   </tr>
   <tr>
     <td align="center">
       <sub>青绿色外套，配一顶小棕帽。</sub><br><br>
       <b>2D · 原版</b><br>
       <a href="docs/install.zh-CN.md#install-mobai"><b>快捷安装</b></a> · <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="tiny%20planet/Mobai/mobai-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png?v=81377722ea">完整动作表</a> ·
       <a href="assets/readme/qa/mobai/2d/look-directions.png">16 向视线</a>
     </td>
     <td align="center">
       <sub>白色花卉旗袍、草帽、墨镜与团扇。</sub><br><br>
       <b>2D · 旗袍</b><br>
       <a href="docs/install.zh-CN.md#install-mobai-cheongsam"><b>快捷安装</b></a> · <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png?v=b7f6d4ea10">完整动作表</a> ·
       <a href="assets/readme/qa/mobai-cheongsam/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2047,7 +2047,7 @@
       <b>角色细节：</b>粉色长发、黑框眼镜与紫色眼睛，白衬衫、不对称深色短裙和青绿色肩饰<br>
       <b>神态：</b>微微侧头，目光平静。<br><br>
       <a href="docs/install.zh-CN.md#install-yanagi"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Yanagi/yanagi-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png?v=211b83ed43">完整动作表</a> ·
       <a href="assets/readme/qa/yanagi/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2085,13 +2085,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp?v=idle66" width="190" alt="雨果的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp?v=6141dc522c" width="190" alt="雨果的待机动画"></td>
     <td>
       <b>风格：</b>2D 日系 Q 版<br>
       <b>角色细节：</b>金色低马尾、红灰异色瞳，靛蓝燕尾外套配日月胸针和银色领带<br>
       <b>神态：</b>站得端正，嘴角带着笑。<br><br>
       <a href="docs/install.zh-CN.md#install-hugo-vlad"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/qa/hugo-vlad/2d/contact-sheet-extended.png">完整动作表</a> ·
+      <a href="assets/readme/qa/hugo-vlad/2d/contact-sheet-extended.png?v=8b8e68143d">完整动作表</a> ·
       <a href="assets/readme/qa/hugo-vlad/2d/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2176,7 +2176,7 @@
       <b>2D 绘本风 · 星布谷地</b><br>
       格连是星球上的松鼠店长。他戴着插羽毛的棕帽，蓬松的大尾巴上有三颗奶油色星星。<br><br>
       <a href="docs/install.zh-CN.md#install-glenn"><b>快捷安装</b></a> · <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="tiny%20planet/Glenn/glenn-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/glenn/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/glenn/animations.png?v=d692ce3847">完整动作表</a> ·
       <a href="assets/readme/sheets/glenn/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2197,7 +2197,7 @@
       <b>2D 动漫贴纸 · 崩坏3</b><br>
       猫耳、紫色腰饰和浅紫色的尾尖，一眼就能认出帕朵菲莉丝。仔细看，她的两只眼睛颜色也不一样。<br><br>
       <a href="docs/install.zh-CN.md#install-pardofelis"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/pardofelis/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/pardofelis/animations.png?v=42ae8d11f8">完整动作表</a> ·
       <a href="assets/readme/sheets/pardofelis/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2218,7 +2218,7 @@
       <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
       银灰色碎发、金色眼睛，还有开拓者那件黑金外套。跑起来时，星的两片衣摆会跟着步子甩开。<br><br>
       <a href="docs/install.zh-CN.md#install-stelle"><b>快捷安装</b></a> · <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Stelle/stelle-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/stelle/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/stelle/animations.png?v=4a09dd1e56">完整动作表</a> ·
       <a href="assets/readme/sheets/stelle/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2239,7 +2239,7 @@
       <b>2D 动漫贴纸 · 原神</b><br>
       宽檐礼帽上别着一朵蓝玫瑰。娜维娅跑起来时，金色卷发和黑金裙摆会随着步子甩开。<br><br>
       <a href="docs/install.zh-CN.md#install-navia"><b>快捷安装</b></a> · <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Navia/navia-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/navia/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/navia/animations.png?v=da916f655e">完整动作表</a> ·
       <a href="assets/readme/sheets/navia/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2297,12 +2297,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp?v=idle66" width="190" alt="比利的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp?v=09963b7783" width="190" alt="比利的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 绝区零</b><br>
       白发翘起，红色机车夹克敞着，黑色面甲上亮着两道黄光。比利跑起来时，右膝的银色护甲格外显眼。<br><br>
       <a href="docs/install.zh-CN.md#install-billy-kid"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/billy-kid/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/billy-kid/animations.png?v=26407fb719">完整动作表</a> ·
       <a href="assets/readme/sheets/billy-kid/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2344,7 +2344,7 @@
       <b>2D 动漫贴纸 · 原神</b><br>
       银发紫瞳，深蓝礼服镶着金边。工作时，那维莱特会低头把褶边袖口理整齐。<br><br>
       <a href="docs/install.zh-CN.md#install-neuvillette"><b>快捷安装</b></a> · <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/neuvillette/neuvillette-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/neuvillette/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/neuvillette/animations.png?v=bb1d67baf4">完整动作表</a> ·
       <a href="assets/readme/sheets/neuvillette/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2365,7 +2365,7 @@
       <b>2D 动漫贴纸 · 原神</b><br>
       稻妻的烟花匠扎着金色马尾，背后系着红绳结。忙起来时，她会顺手理一理左臂的绷带。<br><br>
       <a href="docs/install.zh-CN.md#install-yoimiya"><b>快捷安装</b></a> · <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Yoimiya/yoimiya-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/yoimiya/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/yoimiya/animations.png?v=d813b5431c">完整动作表</a> ·
       <a href="assets/readme/sheets/yoimiya/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2381,12 +2381,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp?v=idle66" width="190" alt="伊甸的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp?v=05f7b1e6f2" width="190" alt="伊甸的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 崩坏3</b><br>
       酒红长发别着金色羽饰，深色礼服的裙摆露出一抹红。工作时，伊甸会低头理一理花瓣袖口。<br><br>
       <a href="docs/install.zh-CN.md#install-eden"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Eden/eden-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/eden/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/eden/animations.png?v=47b29da7fe">完整动作表</a> ·
       <a href="assets/readme/sheets/eden/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2407,7 +2407,7 @@
       <b>2D 绘本风 · 星布谷地</b><br>
       伊佐奇开工前，总要伸爪理一理橙色领巾。领结下方，正好露出衣襟上的金色甲虫。<br><br>
       <a href="docs/install.zh-CN.md#install-isaki"><b>快捷安装</b></a> · <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="tiny%20planet/Isaki/isaki-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/isaki/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/isaki/animations.png?v=0a1fb20f78">完整动作表</a> ·
       <a href="assets/readme/sheets/isaki/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2444,12 +2444,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp?v=idle66" width="190" alt="青衣的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp?v=d649650e79" width="190" alt="青衣的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 绝区零</b><br>
       青衣低头在护腕上轻点两下。等到检查结果时，她一手托腮，歪着头从左看到右，最后轻轻点了点头。<br><br>
       <a href="docs/install.zh-CN.md#install-qingyi"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Qingyi/qingyi-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/qingyi/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/qingyi/animations.png?v=ff396307ee">完整动作表</a> ·
       <a href="assets/readme/sheets/qingyi/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2491,7 +2491,7 @@
       <b>2D 动漫贴纸 · 崩坏3</b><br>
       空之律者摊开手掌，慢慢握紧，又松开。等到检查结果时，她会托着下巴，歪过头细看。<br><br>
       <a href="docs/install.zh-CN.md#install-herrscher-of-the-void"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/herrscher-of-the-void/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/herrscher-of-the-void/animations.png?v=2bbb393972">完整动作表</a> ·
       <a href="assets/readme/sheets/herrscher-of-the-void/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2549,12 +2549,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp?v=idle66" width="190" alt="可莉的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp?v=533a49ceda" width="190" alt="可莉的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 原神</b><br>
       可莉先蹲了蹲，蹦起来时把两只小靴子都收到了裙摆下。落地时，帽子上的白羽也跟着晃了晃。<br><br>
       <a href="docs/install.zh-CN.md#install-klee"><b>快捷安装</b></a> · <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="genshin-impact/Klee/klee-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/klee/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/klee/animations.png?v=ed5152a3b8">完整动作表</a> ·
       <a href="assets/readme/sheets/klee/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2570,12 +2570,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp?v=idle66" width="190" alt="瓦尔特的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp?v=f4654d4d31" width="190" alt="瓦尔特的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
       瓦尔特用食指推了推眼镜，偏过头又看了一眼。确认无误后，他闭上眼，轻轻点了点头。<br><br>
       <a href="docs/install.zh-CN.md#install-welt"><b>快捷安装</b></a> · <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Welt/welt-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/welt/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/welt/animations.png?v=40615acfe9">完整动作表</a> ·
       <a href="assets/readme/sheets/welt/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2591,12 +2591,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp?v=idle66" width="190" alt="姬子的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp?v=8e2e6a3a3f" width="190" alt="姬子的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 崩坏：星穹铁道</b><br>
       姬子双手捧起咖啡，闭上眼睛轻抿一口。等你拿主意时，她会歪着头，朝你摊开手掌。<br><br>
       <a href="docs/install.zh-CN.md#install-himeko"><b>快捷安装</b></a> · <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-star-rail/Himeko/himeko-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/himeko/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/himeko/animations.png?v=2a0befba7d">完整动作表</a> ·
       <a href="assets/readme/sheets/himeko/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2633,12 +2633,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp?v=idle66" width="190" alt="耀嘉音的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp?v=bf9ee0b768" width="190" alt="耀嘉音的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 绝区零</b><br>
       耀嘉音眨眨眼，朝你送来一个飞吻。轮到她开嗓时，她会举起金色麦克风，闭上眼睛轻唱几句。<br><br>
       <a href="docs/install.zh-CN.md#install-astra-yao"><b>快捷安装</b></a> · <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/astra-yao/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/astra-yao/animations.png?v=2ada97e004">完整动作表</a> ·
       <a href="assets/readme/sheets/astra-yao/look-directions.png">16 向视线</a>
     </td>
   </tr>
@@ -2654,12 +2654,12 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sushang.webp?v=idle66" width="190" alt="李素裳的待机动画"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sushang.webp?v=6c20a97166" width="190" alt="李素裳的待机动画"></td>
     <td>
       <b>2D 动漫贴纸 · 崩坏3</b><br>
       李素裳笑着向你抱拳，微微欠身。等你忙起来，她便并起两指，闭目默练剑诀。<br><br>
       <a href="docs/install.zh-CN.md#install-sushang"><b>快捷安装</b></a> · <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip">桌面 ZIP</a> · <a href="honkai-impact-3rd/Sushang/sushang-2d-web.png">网页 PNG</a><br>
-      <a href="assets/readme/sheets/sushang/animations.png">完整动作表</a> ·
+      <a href="assets/readme/sheets/sushang/animations.png?v=5d81ce240e">完整动作表</a> ·
       <a href="assets/readme/sheets/sushang/look-directions.png">16 向视线</a>
     </td>
   </tr>

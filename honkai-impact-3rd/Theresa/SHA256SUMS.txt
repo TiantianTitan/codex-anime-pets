@@ -1,3 +1,3 @@
-471229016eea0d68c3944ac50c2209da8505eaddce004f11e10bfd3486066e16  theresa-2d-codex-pet-v2.zip
+8279c6b9148b0e8ec1ce9e0115e4b9d81feeaf180401d1806d287fda922331c1  theresa-2d-codex-pet-v2.zip
 ac97dbf91e97068741b300f986228b9d843f88f7209abb12ede9de91c3627369  theresa-2d/pet.json
-5568f90f4c7185a1d76566c95e31b3a2aadd2b7d54d75ad832be23ee7db3b7eb  theresa-2d/spritesheet.webp
+f5b8513cd0181643d52cb26cb4db33fbd18720b2686f0f138b0bb882c1c2a81a  theresa-2d/spritesheet.webp

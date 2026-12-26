@@ -1,3 +1,3 @@
 52c665af863f5c841c62f23753b42e696de8953ee0c8ae74cc57da570519932d  kiana-kaslana-2d/pet.json
-d968378a54cee8bc987c3c8bb310fbe61cae14ff529ca01c2fb33d5f6bd4fd39  kiana-kaslana-2d/spritesheet.webp
-a8e3a4274b9d64b49abc1cd803b44ba2f9dd655d68674c0c6a7f7aed84182f71  kiana-kaslana-2d-codex-pet-v2.zip
+6077419264ce125e592e15d73f9e2bb8b3956c68796ab3e87563cf9ec7b551b5  kiana-kaslana-2d/spritesheet.webp
+e0bcbb8034ee90f41d11d9a2a72815aeb875c603f688fa51271f3167a1fdfbfb  kiana-kaslana-2d-codex-pet-v2.zip

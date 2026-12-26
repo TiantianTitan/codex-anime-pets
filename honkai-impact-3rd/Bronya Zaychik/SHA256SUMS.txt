@@ -1,3 +1,3 @@
-6c469aee46be3352113e39bb1150c2281656c411f8d52c3771430db56e624422  bronya-zaychik-2d-codex-pet-v2.zip
+bb5896cad09d4609b8139e8aa4ebf20a4b65da27b5b5c296ffb0aef8c583aec2  bronya-zaychik-2d-codex-pet-v2.zip
 f14d0a6f6877320ad3156c6ce6da77b628a6d31223b3ae147367bcd4282ee486  bronya-zaychik-2d/pet.json
-d50cf7465c2bc25c9faae561bb2d24d1a8362f98bd67757bd6d0e16ab18e8f23  bronya-zaychik-2d/spritesheet.webp
+14c06d88d77231b97d9205c94184bca3881fec0da4fd65bba49731b68e335cb4  bronya-zaychik-2d/spritesheet.webp

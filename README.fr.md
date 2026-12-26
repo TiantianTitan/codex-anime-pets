@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/new-arrivals-stage-v92.fr.webp?v=idle66" width="100%" alt="Nouveaux compagnons : Clorinde, Astra Yao et Li Sushang">
+  <img src="assets/readme/new-arrivals-stage-v92.fr.webp?v=6cc2224c1e" width="100%" alt="Nouveaux compagnons : Clorinde, Astra Yao et Li Sushang">
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 </div>
 
 <p align="center">
-  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v92.fr.webp" width="100%" alt="Collection complète de six séries, 92 personnages et 94 éditions"></a>
+  <a href="#character-archive"><img src="assets/readme/character-collection-wall-v92.fr.webp?v=a65a13c29e" width="100%" alt="Collection complète de six séries, 92 personnages et 94 éditions"></a>
 </p>
 
 <table align="center" width="100%">
@@ -95,7 +95,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>01</sub><br>
-      <a href="#character-01-xiao"><img src="assets/readme/idle/xiao.webp" width="155" alt="Animation d'attente de Xiao"></a><br>
+      <a href="#character-01-xiao"><img src="assets/readme/idle/xiao.webp?v=e79f361ff7" width="155" alt="Animation d'attente de Xiao"></a><br>
       <b>「 Xiao 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -112,41 +112,41 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>04</sub><br>
-      <a href="#character-04-zhongli"><img src="assets/readme/idle/zhongli.webp" width="155" alt="Animation d'attente de Zhongli"></a><br>
+      <a href="#character-04-zhongli"><img src="assets/readme/idle/zhongli.webp?v=8cf5f2ad2b" width="155" alt="Animation d'attente de Zhongli"></a><br>
       <b>「 Zhongli 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>05</sub><br>
-      <a href="#character-05-raiden-mei"><img src="assets/readme/idle/raiden-mei-2d.webp" width="155" alt="Animation d'attente de Raiden Mei"></a><br>
+      <a href="#character-05-raiden-mei"><img src="assets/readme/idle/raiden-mei-2d.webp?v=b510ec0321" width="155" alt="Animation d'attente de Raiden Mei"></a><br>
       <b>「 Raiden&nbsp;Mei 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>06</sub><br>
-      <a href="#character-06-obanai"><img src="assets/readme/idle/obanai.webp" width="155" alt="Animation d'attente d'Obanai"></a><br>
+      <a href="#character-06-obanai"><img src="assets/readme/idle/obanai.webp?v=ffdf6dd357" width="155" alt="Animation d'attente d'Obanai"></a><br>
       <b>「 Obanai 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>07</sub><br>
-      <a href="#character-07-yae-miko"><img src="assets/readme/idle/yae-miko.webp" width="155" alt="Animation d'attente de Yae Miko"></a><br>
+      <a href="#character-07-yae-miko"><img src="assets/readme/idle/yae-miko.webp?v=187921a1c9" width="155" alt="Animation d'attente de Yae Miko"></a><br>
       <b>「 Yae&nbsp;Miko 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>08</sub><br>
-      <a href="#character-08-furina"><img src="assets/readme/idle/furina.webp" width="155" alt="Animation d'attente de Furina"></a><br>
+      <a href="#character-08-furina"><img src="assets/readme/idle/furina.webp?v=d21380db19" width="155" alt="Animation d'attente de Furina"></a><br>
       <b>「 Furina 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>09</sub><br>
-      <a href="#character-09-acheron"><img src="assets/readme/idle/acheron.webp" width="155" alt="Animation d'attente d'Acheron"></a><br>
+      <a href="#character-09-acheron"><img src="assets/readme/idle/acheron.webp?v=f6a0dc83cd" width="155" alt="Animation d'attente d'Acheron"></a><br>
       <b>「 Acheron 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>10</sub><br>
-      <a href="#character-10-ellen-joe"><img src="assets/readme/idle/ellen-joe.webp" width="155" alt="Animation d'attente d'Ellen Joe"></a><br>
+      <a href="#character-10-ellen-joe"><img src="assets/readme/idle/ellen-joe.webp?v=a12569b27d" width="155" alt="Animation d'attente d'Ellen Joe"></a><br>
       <b>「 Ellen&nbsp;Joe 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -156,24 +156,24 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>12</sub><br>
-      <a href="#character-12-robin"><img src="assets/readme/idle/robin.webp" width="155" alt="Animation d'attente de Robin"></a><br>
+      <a href="#character-12-robin"><img src="assets/readme/idle/robin.webp?v=e22f10f011" width="155" alt="Animation d'attente de Robin"></a><br>
       <b>「 Robin 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>13</sub><br>
-      <a href="#character-13-kaeya"><img src="assets/readme/idle/kaeya.webp" width="155" alt="Animation d'attente de Kaeya"></a><br>
+      <a href="#character-13-kaeya"><img src="assets/readme/idle/kaeya.webp?v=a90851cb16" width="155" alt="Animation d'attente de Kaeya"></a><br>
       <b>「 Kaeya 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>14</sub><br>
-      <a href="#character-14-firefly"><img src="assets/readme/idle/firefly.webp" width="155" alt="Animation d'attente de Firefly"></a><br>
+      <a href="#character-14-firefly"><img src="assets/readme/idle/firefly.webp?v=acf2ae20f2" width="155" alt="Animation d'attente de Firefly"></a><br>
       <b>「 Firefly 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>15</sub><br>
-      <a href="#character-15-kevin-kaslana"><img src="assets/readme/idle/kevin-kaslana.webp" width="155" alt="Animation d'attente de Kevin Kaslana"></a><br>
+      <a href="#character-15-kevin-kaslana"><img src="assets/readme/idle/kevin-kaslana.webp?v=3be3ebd72e" width="155" alt="Animation d'attente de Kevin Kaslana"></a><br>
       <b>「 Kevin 」</b><br>
     </td>
   </tr>
@@ -185,12 +185,12 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>17</sub><br>
-      <a href="#character-17-blade"><img src="assets/readme/idle/blade.webp" width="155" alt="Animation d'attente de Blade"></a><br>
+      <a href="#character-17-blade"><img src="assets/readme/idle/blade.webp?v=372e8f2ecd" width="155" alt="Animation d'attente de Blade"></a><br>
       <b>「 Blade 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>18</sub><br>
-      <a href="#character-18-ruan-mei"><img src="assets/readme/idle/ruan-mei.webp" width="155" alt="Animation d'attente de Ruan Mei"></a><br>
+      <a href="#character-18-ruan-mei"><img src="assets/readme/idle/ruan-mei.webp?v=61895e307b" width="155" alt="Animation d'attente de Ruan Mei"></a><br>
       <b>「 Ruan&nbsp;Mei 」</b><br>
     </td>
   </tr>
@@ -207,19 +207,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>21</sub><br>
-      <a href="#character-21-aventurine"><img src="assets/readme/idle/aventurine.webp" width="155" alt="Animation d'attente d'Aventurine"></a><br>
+      <a href="#character-21-aventurine"><img src="assets/readme/idle/aventurine.webp?v=9e06ebccda" width="155" alt="Animation d'attente d'Aventurine"></a><br>
       <b>「 Aventurine 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>22</sub><br>
-      <a href="#character-22-ganyu"><img src="assets/readme/idle/ganyu.webp" width="155" alt="Animation d'attente de Ganyu"></a><br>
+      <a href="#character-22-ganyu"><img src="assets/readme/idle/ganyu.webp?v=e95d86e615" width="155" alt="Animation d'attente de Ganyu"></a><br>
       <b>「 Ganyu 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>23</sub><br>
-      <a href="#character-23-sunday"><img src="assets/readme/idle/sunday.webp" width="155" alt="Animation d'attente de Sunday"></a><br>
+      <a href="#character-23-sunday"><img src="assets/readme/idle/sunday.webp?v=c8ff5ca34e" width="155" alt="Animation d'attente de Sunday"></a><br>
       <b>「 Sunday 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -231,17 +231,17 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>25</sub><br>
-      <a href="#character-25-kafka"><img src="assets/readme/idle/kafka.webp" width="155" alt="Animation d'attente de Kafka"></a><br>
+      <a href="#character-25-kafka"><img src="assets/readme/idle/kafka.webp?v=06b3426ff9" width="155" alt="Animation d'attente de Kafka"></a><br>
       <b>「 Kafka 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>26</sub><br>
-      <a href="#character-26-otto-apocalypse"><img src="assets/readme/idle/otto-apocalypse.webp" width="155" alt="Animation d'attente d'Otto Apocalypse"></a><br>
+      <a href="#character-26-otto-apocalypse"><img src="assets/readme/idle/otto-apocalypse.webp?v=54b935cf86" width="155" alt="Animation d'attente d'Otto Apocalypse"></a><br>
       <b>「 Otto 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>27</sub><br>
-      <a href="#character-27-nicole-demara"><img src="assets/readme/idle/nicole-demara.webp" width="155" alt="Animation d'attente de Nicole Demara"></a><br>
+      <a href="#character-27-nicole-demara"><img src="assets/readme/idle/nicole-demara.webp?v=1d3d431f1a" width="155" alt="Animation d'attente de Nicole Demara"></a><br>
       <b>「 Nicole 」</b><br>
     </td>
   </tr>
@@ -258,7 +258,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>30</sub><br>
-      <a href="#character-30-kiana-kaslana"><img src="assets/readme/idle/kiana-kaslana.webp" width="155" alt="Animation d'attente de Kiana Kaslana"></a><br>
+      <a href="#character-30-kiana-kaslana"><img src="assets/readme/idle/kiana-kaslana.webp?v=9546557819" width="155" alt="Animation d'attente de Kiana Kaslana"></a><br>
       <b>「 Kiana 」</b><br>
     </td>
   </tr>
@@ -275,24 +275,24 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>33</sub><br>
-      <a href="#character-33-sparkle"><img src="assets/readme/idle/sparkle.webp" width="155" alt="Animation d'attente de Sparkle"></a><br>
+      <a href="#character-33-sparkle"><img src="assets/readme/idle/sparkle.webp?v=fa0277690d" width="155" alt="Animation d'attente de Sparkle"></a><br>
       <b>「 Sparkle 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>34</sub><br>
-      <a href="#character-34-venti"><img src="assets/readme/idle/venti.webp" width="155" alt="Animation d'attente de Venti"></a><br>
+      <a href="#character-34-venti"><img src="assets/readme/idle/venti.webp?v=9b3e80a293" width="155" alt="Animation d'attente de Venti"></a><br>
       <b>「 Venti 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>35</sub><br>
-      <a href="#character-35-fu-hua"><img src="assets/readme/idle/fu-hua.webp" width="155" alt="Animation d'attente de Fu Hua"></a><br>
+      <a href="#character-35-fu-hua"><img src="assets/readme/idle/fu-hua.webp?v=b1db46b6af" width="155" alt="Animation d'attente de Fu Hua"></a><br>
       <b>「 Fu&nbsp;Hua 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>36</sub><br>
-      <a href="#character-36-lighter"><img src="assets/readme/idle/lighter.webp" width="155" alt="Animation d'attente de Lighter"></a><br>
+      <a href="#character-36-lighter"><img src="assets/readme/idle/lighter.webp?v=f8147bf6fa" width="155" alt="Animation d'attente de Lighter"></a><br>
       <b>「 Lighter 」</b><br>
     </td>
   </tr>
@@ -307,19 +307,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>38</sub><br>
-      <a href="#character-38-bronya-zaychik"><img src="assets/readme/idle/bronya-zaychik.webp" width="155" alt="Animation d'attente de Bronya"></a><br>
+      <a href="#character-38-bronya-zaychik"><img src="assets/readme/idle/bronya-zaychik.webp?v=71d2c49767" width="155" alt="Animation d'attente de Bronya"></a><br>
       <b>「 Bronya 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>39</sub><br>
-      <a href="#character-39-zhu-yuan"><img src="assets/readme/idle/zhu-yuan.webp" width="155" alt="Animation d'attente de Zhu Yuan"></a><br>
+      <a href="#character-39-zhu-yuan"><img src="assets/readme/idle/zhu-yuan.webp?v=c6fb88c404" width="155" alt="Animation d'attente de Zhu Yuan"></a><br>
       <b>「 Zhu&nbsp;Yuan 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>40</sub><br>
-      <a href="#character-40-seele-vollerei"><img src="assets/readme/idle/seele-vollerei.webp" width="155" alt="Animation d'attente de Seele Vollerei"></a><br>
+      <a href="#character-40-seele-vollerei"><img src="assets/readme/idle/seele-vollerei.webp?v=8ae7b95106" width="155" alt="Animation d'attente de Seele Vollerei"></a><br>
       <b>「 Seele 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -329,19 +329,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>42</sub><br>
-      <a href="#character-42-kibutsuji-muzan"><img src="assets/readme/idle/kibutsuji-muzan.webp" width="155" alt="Animation d'attente de Kibutsuji Muzan"></a><br>
+      <a href="#character-42-kibutsuji-muzan"><img src="assets/readme/idle/kibutsuji-muzan.webp?v=a121b6f590" width="155" alt="Animation d'attente de Kibutsuji Muzan"></a><br>
       <b>「 Muzan 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>43</sub><br>
-      <a href="#character-43-theresa"><img src="assets/readme/idle/theresa.webp" width="155" alt="Animation d'attente de Theresa"></a><br>
+      <a href="#character-43-theresa"><img src="assets/readme/idle/theresa.webp?v=b7c0976aed" width="155" alt="Animation d'attente de Theresa"></a><br>
       <b>「 Theresa 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>44</sub><br>
-      <a href="#character-44-von-lycaon"><img src="assets/readme/idle/von-lycaon.webp" width="155" alt="Animation d'attente de Von Lycaon"></a><br>
+      <a href="#character-44-von-lycaon"><img src="assets/readme/idle/von-lycaon.webp?v=72e124c8fe" width="155" alt="Animation d'attente de Von Lycaon"></a><br>
       <b>「 Lycaon 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -361,19 +361,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>47</sub><br>
-      <a href="#character-47-kallen-kaslana"><img src="assets/readme/idle/kallen-kaslana.webp" width="155" alt="Animation d'attente de Kallen"></a><br>
+      <a href="#character-47-kallen-kaslana"><img src="assets/readme/idle/kallen-kaslana.webp?v=edf3576f3d" width="155" alt="Animation d'attente de Kallen"></a><br>
       <b>「 Kallen 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>48</sub><br>
-      <a href="#character-48-jingliu"><img src="assets/readme/idle/jingliu.webp" width="155" alt="Animation d'attente de Jingliu"></a><br>
+      <a href="#character-48-jingliu"><img src="assets/readme/idle/jingliu.webp?v=9fe4bb33a8" width="155" alt="Animation d'attente de Jingliu"></a><br>
       <b>「 Jingliu 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>49</sub><br>
-      <a href="#character-49-albedo"><img src="assets/readme/idle/albedo.webp" width="155" alt="Animation d'attente d'Albedo"></a><br>
+      <a href="#character-49-albedo"><img src="assets/readme/idle/albedo.webp?v=be35ba8609" width="155" alt="Animation d'attente d'Albedo"></a><br>
       <b>「 Albedo 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -383,14 +383,14 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>51</sub><br>
-      <a href="#character-51-rita-rossweisse"><img src="assets/readme/idle/rita-rossweisse.webp" width="155" alt="Animation d'attente de Rita"></a><br>
+      <a href="#character-51-rita-rossweisse"><img src="assets/readme/idle/rita-rossweisse.webp?v=ebba48e033" width="155" alt="Animation d'attente de Rita"></a><br>
       <b>「 Rita 」</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>52</sub><br>
-      <a href="#character-52-silver-wolf"><img src="assets/readme/idle/silver-wolf.webp" width="155" alt="Animation d'attente de Silver Wolf"></a><br>
+      <a href="#character-52-silver-wolf"><img src="assets/readme/idle/silver-wolf.webp?v=c9a166f215" width="155" alt="Animation d'attente de Silver Wolf"></a><br>
       <b>「&nbsp;Silver&nbsp;Wolf&nbsp;」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -441,12 +441,12 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>61</sub><br>
-      <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp?v=idle66" width="155" alt="Animation d’attente de Yunguo"></a><br>
+      <a href="#character-61-yunguo"><img src="assets/readme/idle/yunguo.webp?v=cc2e4d08be" width="155" alt="Animation d’attente de Yunguo"></a><br>
       <b>「 Yunguo 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>62</sub><br>
-      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp?v=idle66" width="155" alt="Animation d’attente de Mobai en qipao"></a><br>
+      <a href="#character-62-mobai-cheongsam"><img src="assets/readme/idle/mobai-cheongsam.webp?v=f89d33854e" width="155" alt="Animation d’attente de Mobai en qipao"></a><br>
       <b>「 Mobai 」</b><br>
       <a href="#character-62-mobai"><kbd>62A · Classique</kbd></a> <a href="#character-62-mobai-cheongsam"><kbd>62B · Qipao</kbd></a>
     </td>
@@ -464,7 +464,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>65</sub><br>
-      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp?v=idle66" width="155" alt="Animation d’attente de Hugo Vlad"></a><br>
+      <a href="#character-65-hugo-vlad"><img src="assets/readme/idle/hugo-vlad.webp?v=4d1025b889" width="155" alt="Animation d’attente de Hugo Vlad"></a><br>
       <b>「 Hugo&nbsp;Vlad 」</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -520,7 +520,7 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>75</sub><br>
-      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp?v=idle66" width="155" alt="Animation d’attente de Billy Kid"></a><br>
+      <a href="#character-75-billy-kid"><img src="assets/readme/idle/billy-kid.webp?v=6cc77dc18e" width="155" alt="Animation d’attente de Billy Kid"></a><br>
       <b>Billy&nbsp;Kid</b><br>
     </td>
   </tr>
@@ -544,7 +544,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>79</sub><br>
-      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp?v=idle66" width="155" alt="Animation d’attente d’Eden"></a><br>
+      <a href="#character-79-eden"><img src="assets/readme/idle/eden.webp?v=31b5628a12" width="155" alt="Animation d’attente d’Eden"></a><br>
       <b>Eden</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -561,7 +561,7 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>82</sub><br>
-      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp?v=idle66" width="155" alt="Animation d’attente de Qingyi"></a><br>
+      <a href="#character-82-qingyi"><img src="assets/readme/idle/qingyi.webp?v=2068b39603" width="155" alt="Animation d’attente de Qingyi"></a><br>
       <b>Qingyi</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -588,19 +588,19 @@
     </td>
     <td align="center" valign="top" width="33%">
       <sub>87</sub><br>
-      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp?v=idle66" width="155" alt="Animation d’attente de Klee"></a><br>
+      <a href="#character-87-klee"><img src="assets/readme/idle/klee.webp?v=81b622051d" width="155" alt="Animation d’attente de Klee"></a><br>
       <b>Klee</b><br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>88</sub><br>
-      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp?v=idle66" width="155" alt="Animation d’attente de Welt"></a><br>
+      <a href="#character-88-welt"><img src="assets/readme/idle/welt.webp?v=15dab38941" width="155" alt="Animation d’attente de Welt"></a><br>
       <b>Welt</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>89</sub><br>
-      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp?v=idle66" width="155" alt="Animation d’attente de Himeko"></a><br>
+      <a href="#character-89-himeko"><img src="assets/readme/idle/himeko.webp?v=963287c0e0" width="155" alt="Animation d’attente de Himeko"></a><br>
       <b>Himeko</b><br>
     </td>
     <td align="center" valign="top" width="33%">
@@ -612,12 +612,12 @@
   <tr>
     <td align="center" valign="top" width="33%">
       <sub>91</sub><br>
-      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp?v=idle66" width="155" alt="Animation d’attente d’Astra Yao"></a><br>
+      <a href="#character-91-astra-yao"><img src="assets/readme/idle/astra-yao.webp?v=60a30efdfb" width="155" alt="Animation d’attente d’Astra Yao"></a><br>
       <b>Astra Yao</b><br>
     </td>
     <td align="center" valign="top" width="33%">
       <sub>92</sub><br>
-      <a href="#character-92-sushang"><img src="assets/readme/idle/sushang.webp?v=idle66" width="155" alt="Animation d’attente de Li Sushang"></a><br>
+      <a href="#character-92-sushang"><img src="assets/readme/idle/sushang.webp?v=c1aec954c4" width="155" alt="Animation d’attente de Li Sushang"></a><br>
       <b>Li Sushang</b><br>
     </td>
     <td width="33%"></td>
@@ -649,13 +649,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/xiao.webp" width="190" alt="Xiao au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/xiao.webp?v=e9ba397726" width="190" alt="Xiao au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> yeux dorés, marque violette sur le front, cheveux aux pointes turquoise, tatouage d’adepte, ornements de jade et masque Yaksha<br>
       <b>Tempérament :</b> vigilant et contenu, avec une présence plus douce à l’échelle du bureau<br><br>
       <a href="docs/install.fr.md#install-xiao"><b>Lien rapide</b></a> · <a href="genshin-impact/xiao/xiao-2d.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/xiao/xiao-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/xiao/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/xiao/2d/contact-sheet-extended.png?v=7d7762644a">Planche d’animations</a> ·
       <a href="assets/readme/qa/xiao/2d/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -677,7 +677,7 @@
       <b>Détails emblématiques :</b> cornes de dragon cyan, oreilles pointues, longue chevelure sombre, manches blanches et ornements de jade et d’or<br>
       <b>Tempérament :</b> froid, posé et d’une élégance discrète<br><br>
       <a href="docs/install.fr.md#install-dan-heng-imbibitor-lunae"><b>Lien rapide</b></a> · <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/dan-heng-imbibitor-lunae/dan-heng-imbibitor-lunae-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/contact-sheet-extended.png?v=eb8893263e">Planche d’animations</a> ·
       <a href="assets/readme/qa/dan-heng-imbibitor-lunae/2d/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -699,7 +699,7 @@
       <b>Détails emblématiques :</b> longue chevelure argentée, yeux dorés, ruban rouge et uniforme noir, blanc, rouge et or<br>
       <b>Tempérament :</b> détendu, observateur et sûr de lui<br><br>
       <a href="docs/install.fr.md#install-jing-yuan"><b>Lien rapide</b></a> · <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/jing-yuan/jing-yuan-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/jing-yuan/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/jing-yuan/2d/contact-sheet-extended.png?v=a72e872bcf">Planche d’animations</a> ·
       <a href="assets/readme/qa/jing-yuan/2d/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -715,13 +715,13 @@
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/zhongli.webp" width="190" alt="Zhongli au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/zhongli.webp?v=08f340461b" width="190" alt="Zhongli au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> yeux ambrés, long manteau raffiné et palette chaleureuse de brun et d’or<br>
       <b>Tempérament :</b> stable, rassurant et naturellement digne<br><br>
       <a href="docs/install.fr.md#install-zhongli"><b>Lien rapide</b></a> · <a href="genshin-impact/zhongli/zhongli-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/zhongli/zhongli-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/zhongli/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/zhongli/2d/contact-sheet-extended.png?v=aa20bbc27e">Planche d’animations</a> ·
       <a href="assets/readme/qa/zhongli/2d/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -743,20 +743,20 @@ Un même personnage, deux interprétations visuelles :
     <th align="center">Figurine chibi au rendu 3D</th>
   </tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-2d.webp" width="190" alt="Raiden Mei 2D au repos"></td>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-3d.webp" width="190" alt="Raiden Mei au rendu 3D au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-2d.webp?v=026f8f90c6" width="190" alt="Raiden Mei 2D au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/raiden-mei-3d.webp?v=3d53966b19" width="190" alt="Raiden Mei au rendu 3D au repos"></td>
   </tr>
   <tr>
     <td align="center">
       <b>2D</b><br>
       <a href="docs/install.fr.md#install-raiden-mei"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/raiden-mei/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/raiden-mei/2d/contact-sheet-extended.png?v=66bf591400">Planche d’animations</a> ·
       <a href="assets/readme/qa/raiden-mei/2d/look-directions.png">16 directions</a>
     </td>
     <td align="center">
       <b>rendu 3D</b><br>
       <a href="docs/install.fr.md#install-raiden-mei-3d"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/raiden-mei/raiden-mei-3d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/raiden-mei/3d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/raiden-mei/3d/contact-sheet-extended.png?v=c8e7d0b423">Planche d’animations</a> ·
       <a href="assets/readme/qa/raiden-mei/3d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -774,13 +774,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/obanai.webp" width="190" alt="Obanai au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/obanai.webp?v=f8370a10f3" width="190" alt="Obanai au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> yeux vairons, haori rayé et Kaburamaru blotti contre lui<br>
       <b>Tempérament :</b> réservé, vigilant et d’une attention tranchante<br><br>
       <a href="docs/install.fr.md#install-obanai"><b>Lien rapide</b></a> · <a href="others/obanai-iguro/obanai-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="others/obanai-iguro/obanai-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/obanai/2d/contact-sheet.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/obanai/2d/contact-sheet.png?v=5811c94c9a">Planche d’animations</a> ·
       <a href="assets/readme/qa/obanai/2d/direction-qa.png">16 directions du regard</a>
     </td>
   </tr>
@@ -796,13 +796,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-miko.webp" width="190" alt="Yae Miko au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yae-miko.webp?v=746736cd8e" width="190" alt="Yae Miko au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> longue chevelure rose sakura, yeux violets, ornements dorés, boucles serties et tenue de prêtresse rouge, blanche, noire et violette<br>
       <b>Tempérament :</b> élégante, joueuse et discrètement malicieuse<br><br>
       <a href="docs/install.fr.md#install-yae-miko"><b>Lien rapide</b></a> · <a href="genshin-impact/yae-miko/yae-miko-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/yae-miko/yae-miko-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/yae-miko/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/yae-miko/2d/contact-sheet-extended.png?v=f48e91992d">Planche d’animations</a> ·
       <a href="assets/readme/qa/yae-miko/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -818,13 +818,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/furina.webp" width="190" alt="Furina au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/furina.webp?v=fc38505d38" width="190" alt="Furina au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> carré blanc aux reflets cyan, yeux bleus en forme de goutte, chapeau bleu nuit en forme de couronne, volants blancs, gemmes bleues et tenue de Fontaine rehaussée d'or<br>
       <b>Tempérament :</b> une présence gracieuse et théâtrale, toujours traversée d'une étincelle espiègle<br><br>
       <a href="docs/install.fr.md#install-furina"><b>Lien rapide</b></a> · <a href="genshin-impact/furina/furina-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/furina/furina-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/furina/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/furina/2d/contact-sheet-extended.png?v=cc64acbc8f">Planche d'animations</a> ·
       <a href="assets/readme/qa/furina/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -840,13 +840,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/acheron.webp" width="190" alt="Acheron au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/acheron.webp?v=1173fc5a75" width="190" alt="Acheron au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> chevelure indigo-violet profond, mèche asymétrique voilant un œil, regard violet-magenta, tenue blanche, lilas et noire aux motifs de flamme, et katana gardé près du corps<br>
       <b>Tempérament :</b> silencieuse et insaisissable, comme un orage encore lointain<br><br>
       <a href="docs/install.fr.md#install-acheron"><b>Lien rapide</b></a> · <a href="honkai-star-rail/acheron/acheron-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/acheron/acheron-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/acheron/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/acheron/2d/contact-sheet-extended.png?v=f7bced1d81">Planche d'animations</a> ·
       <a href="assets/readme/qa/acheron/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -862,13 +862,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/ellen-joe.webp" width="190" alt="Ellen Joe au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/ellen-joe.webp?v=a2e7b4cd0a" width="190" alt="Ellen Joe au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> carré noir anthracite aux mèches intérieures rouges, regard rouge assoupi, coiffe de domestique ornée de pointes, uniforme industriel noir et blanc, et imposante queue de requin attachée au corps<br>
       <b>Tempérament :</b> détendue et imperturbable, avec une malice fulgurante dès que le travail s'anime<br><br>
       <a href="docs/install.fr.md#install-ellen-joe"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/ellen-joe/ellen-joe-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/ellen-joe/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/ellen-joe/2d/contact-sheet-extended.png?v=899d1b05d4">Planche d'animations</a> ·
       <a href="assets/readme/qa/ellen-joe/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -890,7 +890,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> yeux cramoisis en forme de fleur, grand chapeau sombre orné d'un talisman et d'une branche de prunier, longue chevelure brun foncé aux pointes rouge assourdi, et uniforme brun-noir, rouge et or<br>
       <b>Tempérament :</b> vive, taquine et intrépide, avec une étincelle malicieuse jusque dans les instants calmes<br><br>
       <a href="docs/install.fr.md#install-hu-tao"><b>Lien rapide</b></a> · <a href="genshin-impact/hu-tao/hu-tao-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/hu-tao/hu-tao-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/hu-tao/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/hu-tao/2d/contact-sheet-extended.png?v=6198864ecd">Planche d'animations</a> ·
       <a href="assets/readme/qa/hu-tao/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -906,13 +906,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/robin.webp" width="190" alt="Robin au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/robin.webp?v=951340b696" width="190" alt="Robin au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> chevelure bleu argent et chignon en rosette, yeux turquoise dégradés de violet, auréole dorée aux pointes florales, petites ailes blanches aux oreilles, et robe de scène superposant blanc, indigo profond, lilas et or<br>
       <b>Tempérament :</b> sereine et gracieuse, avec la chaleur maîtrisée d'une chanteuse prête à illuminer la pièce<br><br>
       <a href="docs/install.fr.md#install-robin"><b>Lien rapide</b></a> · <a href="honkai-star-rail/robin/robin-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/robin/robin-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/robin/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/robin/2d/contact-sheet-extended.png?v=9b63ed4e20">Planche d'animations</a> ·
       <a href="assets/readme/qa/robin/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -928,13 +928,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kaeya.webp" width="190" alt="Kaeya au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kaeya.webp?v=31bc145cd6" width="190" alt="Kaeya au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> chevelure bleu nuit balayée d'une mèche froide, peau hâlée, œil visible lilas pâle, cache-œil noir, mantelet de fourrure blanche, cape fendue bleu-violet et uniforme sombre rehaussé d'or<br>
       <b>Tempérament :</b> détendu et sûr de lui, avec une malice légère et un regard qui ne perd rien de ce qui l'entoure<br><br>
       <a href="docs/install.fr.md#install-kaeya"><b>Lien rapide</b></a> · <a href="genshin-impact/kaeya/kaeya-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/kaeya/kaeya-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kaeya/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kaeya/2d/contact-sheet-extended.png?v=f547d2f441">Planche d'animations</a> ·
       <a href="assets/readme/qa/kaeya/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -950,13 +950,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/firefly.webp" width="190" alt="Firefly au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/firefly.webp?v=11c78f9833" width="190" alt="Firefly au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> longue chevelure argent nacré aux pointes gris froid, yeux roses et turquoise, serre-tête noir, ornement en feuille menthe et nœud bleu nuit, courte cape charbon et or, nœud de poitrine orange doré, robe menthe à plusieurs pans et bottines blanches aux accents turquoise<br>
       <b>Tempérament :</b> douce et lumineuse, portée par un courage tranquille et l'espoir de tracer sa propre voie<br><br>
       <a href="docs/install.fr.md#install-firefly"><b>Lien rapide</b></a> · <a href="honkai-star-rail/firefly/firefly-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/firefly/firefly-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/firefly/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/firefly/2d/contact-sheet-extended.png?v=8cd8532a56">Planche d'animations</a> ·
       <a href="assets/readme/qa/firefly/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -972,13 +972,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kevin-kaslana.webp" width="190" alt="Kevin Kaslana au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kevin-kaslana.webp?v=856246cc99" width="190" alt="Kevin Kaslana au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> cheveux blancs ébouriffés, yeux bleu glace, long manteau de combat noir et blanc à col haut souligné d'or et de boucles, accents cyan au torse et à la ceinture, et manche blindée asymétrique<br>
       <b>Tempérament :</b> calme et redoutable, une puissance immense contenue dans une maîtrise presque immobile<br><br>
       <a href="docs/install.fr.md#install-kevin-kaslana"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/kevin-kaslana/kevin-kaslana-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/contact-sheet-extended.png?v=1a8c490431">Planche d'animations</a> ·
       <a href="assets/readme/qa/kevin-kaslana/2d-repair-v3/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1000,7 +1000,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> haute queue-de-cheval bleu glace et frange droite, ornement noir et or en forme de couronne, rubans roses, yeux bleu clair, robe-kimono bleu nuit aux pans bleu pâle, bordures dorées, motifs de sakura, cordon magenta, panneaux d'armure sur la jupe et éventail pliant élégant<br>
       <b>Tempérament :</b> digne et gracieuse, une élégance givrée adoucie par une chaleur discrète dans chaque geste<br><br>
       <a href="docs/install.fr.md#install-kamisato-ayaka"><b>Lien rapide</b></a> · <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/kamisato-ayaka/kamisato-ayaka-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kamisato-ayaka/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kamisato-ayaka/2d/contact-sheet-extended.png?v=77435ef4fa">Planche d'animations</a> ·
       <a href="assets/readme/qa/kamisato-ayaka/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1016,13 +1016,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/blade.webp" width="190" alt="Blade au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/blade.webp?v=597738524a" width="190" alt="Blade au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> longue chevelure bleu nuit aux pointes violet-rouge, œil cramoisi sous la frange, manteau noir à attaches dorées et doublure rouge, accents d'armure argentés, mains bandées et lame sombre portée au côté<br>
       <b>Tempérament :</b> silencieux et dangereux, chaque geste contenu laissant deviner une volonté qui refuse de céder<br><br>
       <a href="docs/install.fr.md#install-blade"><b>Lien rapide</b></a> · <a href="honkai-star-rail/blade/blade-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/blade/blade-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/blade/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/blade/2d/contact-sheet-extended.png?v=f5bb7378e7">Planche d'animations</a> ·
       <a href="assets/readme/qa/blade/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1038,13 +1038,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/ruan-mei.webp" width="190" alt="Ruan Mei au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/ruan-mei.webp?v=9f25a5423e" width="190" alt="Ruan Mei au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails emblématiques :</b> longue chevelure brun profond, yeux turquoise, ornement floral d'or et de perles, étole blanche, robe bleu sarcelle et bleu nuit aux fins motifs dorés, fleur rose à la taille, longs gants et ruan bleu richement décoré<br>
       <b>Tempérament :</b> sereine et attentive, avec l'assurance paisible d'une chercheuse et la grâce mesurée d'une musicienne<br><br>
       <a href="docs/install.fr.md#install-ruan-mei"><b>Lien rapide</b></a> · <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/ruan-mei/ruan-mei-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/ruan-mei/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/ruan-mei/2d/contact-sheet-extended.png?v=5385c8bdd7">Planche d'animations</a> ·
       <a href="assets/readme/qa/ruan-mei/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1066,7 +1066,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> chevelure blanc ivoire traversée d'une mèche rouge, yeux rouge-orangé, écharpe courte, tenue de samouraï asymétrique noire, rouge et crème, hakama court bordeaux, sandales et sabre rengainé solidement attaché au côté<br>
       <b>Tempérament :</b> calme et attentif, avec la légèreté d'un voyageur et la résolution tranquille d'un bretteur à l'écoute du vent<br><br>
       <a href="docs/install.fr.md#install-kazuha-chibi"><b>Lien rapide</b></a> · <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/kaedehara-kazuha/kazuha-chibi-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kazuha-chibi/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kazuha-chibi/2d/contact-sheet-extended.png?v=2d514a154b">Planche d'animations</a> ·
       <a href="assets/readme/qa/kazuha-chibi/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1088,7 +1088,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> de hautes oreilles de renard sombres, des cheveux bleu nuit, des yeux rouges, un uniforme vert sarcelle, blanc et noir, un bras mécanique asymétrique entouré d'un cordon rouge et un katana rengainé près de la hanche<br>
       <b>Présence :</b> immobile et parfaitement attentive, avec l'assurance contenue d'une bretteuse qui n'a jamais besoin de se presser<br><br>
       <a href="docs/install.fr.md#install-miyabi"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/hoshimi-miyabi/miyabi-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/miyabi/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/miyabi/2d/contact-sheet-extended.png?v=89b653d2e9">Planche d'animations</a> ·
       <a href="assets/readme/qa/miyabi/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1104,13 +1104,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/aventurine.webp" width="190" alt="Aventurine au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/aventurine.webp?v=ccfe203f43" width="190" alt="Aventurine au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> cheveux blond sable dégradés, yeux passant du magenta au cyan, boucle d'oreille turquoise en goutte, col de fourrure blanc, veste ajustée noire, turquoise et or, pantalon blanc, gants noirs, bracelet violet, ornements de taille et pompons bleus attachés au manteau<br>
       <b>Présence :</b> posée et malicieusement assurée, avec le calme de quelqu'un qui semble déjà connaître les probabilités avant de miser<br><br>
       <a href="docs/install.fr.md#install-aventurine"><b>Lien rapide</b></a> · <a href="honkai-star-rail/aventurine/aventurine-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/aventurine/aventurine-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/aventurine/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/aventurine/2d/contact-sheet-extended.png?v=defe0f4268">Planche d'animations</a> ·
       <a href="assets/readme/qa/aventurine/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1126,13 +1126,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/ganyu.webp" width="190" alt="Ganyu au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/ganyu.webp?v=c2442674d5" width="190" alt="Ganyu au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> longue chevelure bleu givre aux mèches superposées, houppe recourbée et longue queue-de-cheval, cornes de qilin noires et rouges, yeux violet rosé, clochette dorée au cou, corsage brun sombre, pan asymétrique blanc et or, manches dégradées du blanc au cobalt, pans arrière bleus et cordon rouge tressé terminé par deux pompons<br>
       <b>Présence :</b> douce et discrètement attentive, avec la patience posée d'une secrétaire adeptale qui remarque les moindres détails<br><br>
       <a href="docs/install.fr.md#install-ganyu"><b>Lien rapide</b></a> · <a href="genshin-impact/ganyu/ganyu-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/ganyu/ganyu-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/ganyu/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/ganyu/2d/contact-sheet-extended.png?v=cc9afc9c6f">Planche d'animations</a> ·
       <a href="assets/readme/qa/ganyu/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1148,13 +1148,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sunday.webp" width="190" alt="Sunday au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sunday.webp?v=505a7f024e" width="190" alt="Sunday au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> cheveux bleu-gris pâle en mèches superposées, yeux dorés lumineux, ornements en forme de plumes près des oreilles, halo doré rigide aux pointes losangées, long manteau asymétrique blanc, cobalt, bleu nuit et or, gants sombres, pantalon ajusté et hautes bottes<br>
       <b>Présence :</b> sereine et parfaitement maîtrisée, avec l'autorité feutrée d'un chef d'orchestre capable de guider toute une salle sans hausser la voix<br><br>
       <a href="docs/install.fr.md#install-sunday"><b>Lien rapide</b></a> · <a href="honkai-star-rail/sunday/sunday-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/sunday/sunday-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/sunday/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/sunday/2d/contact-sheet-extended.png?v=f23d8be11e">Planche d'animations</a> ·
       <a href="assets/readme/qa/sunday/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1176,7 +1176,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> deux épaisses tresses passant du rose au vert citron, des yeux vert vif, un haori blanc sur son uniforme sombre, des chaussettes rayées vertes et des sandales<br>
       <b>Présence :</b> chaleureuse, spontanée et pleine d'élan, avec une tendresse aussi franche et solide que sa détermination<br><br>
       <a href="docs/install.fr.md#install-mitsuri-kanroji"><b>Lien rapide</b></a> · <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="others/mitsuri-kanroji/mitsuri-kanroji-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/mitsuri-kanroji/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/mitsuri-kanroji/2d/contact-sheet-extended.png?v=8b6abdb444">Planche d'animations</a> ·
       <a href="assets/readme/qa/mitsuri-kanroji/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1192,13 +1192,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kafka.webp" width="190" alt="Kafka au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kafka.webp?v=51f3fe38e7" width="190" alt="Kafka au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> cheveux lie-de-vin en mèches superposées avec de longues mèches latérales, lunettes posées sur le sommet du crâne, yeux rose mauve, blouse blanche à col montant, manteau asymétrique noir et violet orné de motifs de toile, collants sombres aux attaches magenta, gants lie-de-vin et bottines noires<br>
       <b>Présence :</b> élégante et énigmatique, avec le calme de celle qui semble déjà connaître la fin de la scène<br><br>
       <a href="docs/install.fr.md#install-kafka"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Kafka/kafka-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Kafka/kafka-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kafka/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kafka/2d/contact-sheet-extended.png?v=8f420ec8db">Planche d'animations</a> ·
       <a href="assets/readme/qa/kafka/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1214,13 +1214,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/otto-apocalypse.webp" width="190" alt="Otto Apocalypse au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/otto-apocalypse.webp?v=dcea863d3f" width="190" alt="Otto Apocalypse au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> cheveux blond pâle en mèches superposées noués en queue-de-cheval basse sur le côté, yeux verts, long manteau bleu-violet à liserés dorés et capelet d'épaule, chemise blanche à jabot, cravate rose, gilet lavande, gants blancs, pantalon anthracite et hautes bottes brunes<br>
       <b>Présence :</b> raffinée et maîtresse d'elle-même, avec l'autorité tranquille de celui qui réfléchit déjà aux prochains coups<br><br>
       <a href="docs/install.fr.md#install-otto-apocalypse"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Otto-Apocalypse/otto-apocalypse-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/otto-apocalypse/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/otto-apocalypse/2d/contact-sheet-extended.png?v=dc87bc4f87">Planche d'animations</a> ·
       <a href="assets/readme/qa/otto-apocalypse/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1236,13 +1236,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/nicole-demara.webp" width="190" alt="Nicole Demara au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/nicole-demara.webp?v=38784e2575" width="190" alt="Nicole Demara au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> couettes roses, nœuds noirs, yeux vert citron, tenue urbaine courte noire et blanche, touches orange, bas dépareillés, bottes épaisses, pochette Bangbou verte et mallette noire attachée<br>
       <b>Présence :</b> vive, charismatique et débrouillarde, avec l'assurance de celle qui sait transformer le chaos en bonne affaire<br><br>
       <a href="docs/install.fr.md#install-nicole-demara"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/nicole-demara/nicole-demara-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/nicole-demara/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/nicole-demara/2d/contact-sheet-extended.png?v=4775aab7a9">Planche d'animations</a> ·
       <a href="assets/readme/qa/nicole-demara/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1264,7 +1264,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> carré noir court prolongé d'une chevelure arrière lie-de-vin, oreilles de rat roses, yeux verts effilés, col de fourrure crème, veste courte bleu-gris, short tactique, bas et bottes asymétriques, accents rouges et longue queue anthracite attachée<br>
       <b>Présence :</b> posée, observatrice et discrètement dangereuse, avec l'assurance souple d'une spécialiste qui garde toujours une issue en vue<br><br>
       <a href="docs/install.fr.md#install-jane-doe"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/jane-doe/jane-doe-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/jane-doe/jane-doe-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/jane-doe/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/jane-doe/2d/contact-sheet-extended.png?v=94239e6f04">Planche d'animations</a> ·
       <a href="assets/readme/qa/jane-doe/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1286,7 +1286,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> carré argenté, bandeau noir, yeux ambrés, veste tactique vert acide et noire, jupe plissée, bas asymétriques, baskets, module dorsal mécanique et épée au fourreau attachée<br>
       <b>Présence :</b> calme, disciplinée et concentrée, avec une douceur discrète derrière son expression réservée<br><br>
       <a href="docs/install.fr.md#install-anby-demara"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/anby-demara/anby-demara-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/anby-demara/anby-demara-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/anby-demara/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/anby-demara/2d/contact-sheet-extended.png?v=1880ae3d25">Planche d'animations</a> ·
       <a href="assets/readme/qa/anby-demara/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1302,13 +1302,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kiana-kaslana.webp" width="190" alt="Kiana Kaslana au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kiana-kaslana.webp?v=1483bcb934" width="190" alt="Kiana Kaslana au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> yeux bleu vif, longues tresses blanches, barrette étoilée, combinaison de Valkyrie blanche et noire aux accents orange, et paire de pistolets compacts assortis<br>
       <b>Présence :</b> lumineuse, courageuse et toujours en mouvement, avec l'assurance d'une Valkyrie qui continue d'avancer vers demain<br><br>
       <a href="docs/install.fr.md#install-kiana-kaslana"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Kiana%20Kaslana/kiana-kaslana-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kiana-kaslana/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kiana-kaslana/2d/contact-sheet-extended.png?v=fb3acd1675">Planche d'animations</a> ·
       <a href="assets/readme/qa/kiana-kaslana/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1330,7 +1330,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> cheveux orange, yeux bleu vif, ornement et boucle d'oreille rouges, uniforme gris et blanc, écharpe rouge, épaulière asymétrique, gants et bottes sombres, et Œil divin Hydro<br>
       <b>Présence :</b> sûr de lui, joueur et toujours prêt à relever un nouveau défi, avec un sourire calme qui laisse deviner son esprit de compétition<br><br>
       <a href="docs/install.fr.md#install-tartaglia"><b>Lien rapide</b></a> · <a href="genshin-impact/Tartaglia/tartaglia-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Tartaglia/tartaglia-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/tartaglia/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/tartaglia/2d/contact-sheet-extended.png?v=cf04356f1f">Planche d'animations</a> ·
       <a href="assets/readme/qa/tartaglia/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1352,7 +1352,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> couettes blondes, yeux rouge orangé, lunettes rouges et noires, blouson court de motarde aux motifs de flammes, écharpe rouge, jupe plissée, bottes asymétriques, détails dorés et petit réservoir dorsal attaché<br>
       <b>Présence :</b> vive, intrépide et chaleureusement exubérante, avec un sourire irrésistible capable de transformer le moindre instant calme en fête<br><br>
       <a href="docs/install.fr.md#install-burnice-white"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Burnice%20White/burnice-white-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/burnice-white/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/burnice-white/2d/contact-sheet-extended.png?v=4feb5f4cf0">Planche d'animations</a> ·
       <a href="assets/readme/qa/burnice-white/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1368,13 +1368,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sparkle.webp" width="190" alt="Sparkle au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sparkle.webp?v=0d4bb15bac" width="190" alt="Sparkle au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> longues couettes sombres, grands nœuds cramoisis, yeux magenta, grains de beauté sur les joues, masque de renard incliné, grelot au cou et tenue de scène rouge, noire et blanche ornée de cordons dorés<br>
       <b>Présence :</b> joueuse et théâtrale, avec un sourire malicieux qui transforme chaque instant sur le bureau en petite représentation<br><br>
       <a href="docs/install.fr.md#install-sparkle"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Sparkle/sparkle-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Sparkle/sparkle-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/sparkle/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/sparkle/2d/contact-sheet-extended.png?v=eb5b7bd601">Planche d'animations</a> ·
       <a href="assets/readme/qa/sparkle/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1390,13 +1390,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/venti.webp" width="190" alt="Venti au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/venti.webp?v=c0f744fd30" width="190" alt="Venti au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> yeux turquoise, cheveux bleu nuit aux tresses teintées de turquoise, béret de barde vert orné d’une fleur crème et d’une plume, cape verte et crème, chemise blanche à jabot, short vert, collants blancs, chaussures brunes et lyre en bois attachée<br>
       <b>Présence :</b> lumineuse et insouciante, avec le charme joueur d’un barde qui semble toujours apporter un peu de vent avec lui<br><br>
       <a href="docs/install.fr.md#install-venti"><b>Lien rapide</b></a> · <a href="genshin-impact/Venti/venti-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Venti/venti-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/venti/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/venti/2d/contact-sheet-extended.png?v=9338d221fc">Planche d'animations</a> ·
       <a href="assets/readme/qa/venti/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1412,13 +1412,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/fu-hua.webp" width="190" alt="Fu Hua au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/fu-hua.webp?v=c210cd8fdd" width="190" alt="Fu Hua au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> yeux cyan, lunettes rectangulaires rouges, cheveux bleu-violet ardoise, queue-de-cheval basse ornée d'une perle rouge, tunique de combat Accipiter bleue et blanche, pantalon sombre ajusté et bottes brunes lacées<br>
       <b>Présence :</b> calme et disciplinée, avec l’assurance mesurée d’une artiste martiale qui ne gaspille aucun mouvement<br><br>
       <a href="docs/install.fr.md#install-fu-hua"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Fu%20Hua/fu-hua-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/fu-hua/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/fu-hua/2d/contact-sheet-extended.png?v=11458f7e05">Planche d'animations</a> ·
       <a href="assets/readme/qa/fu-hua/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1434,13 +1434,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/lighter.webp" width="190" alt="Lighter au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/lighter.webp?v=d6fcccd36f" width="190" alt="Lighter au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> cheveux bleu pétrole ébouriffés, lunettes de soleil sombres, longue écharpe rouge, blouson de motard anthracite, pantalon vert sombre, éléments dorés, bottes blindées et imposant gantelet mécanique doré<br>
       <b>Présence :</b> calme, sûr de lui et discrètement compétitif<br><br>
       <a href="docs/install.fr.md#install-lighter"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Lighter/lighter-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Lighter/lighter-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/lighter/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/lighter/2d/contact-sheet-extended.png?v=147c198673">Planche d'animations</a> ·
       <a href="assets/readme/qa/lighter/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1462,7 +1462,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> yeux violets, longue chevelure pourpre tressée, fleur violette et ornements dorés, ruban rouge au cou, tenue d’Inazuma blanche et violette à plusieurs épaisseurs, cordons d’obi tressés et finitions pourpre et or<br>
       <b>Présence :</b> sereine et souveraine, avec un regard calme et une aura Électro immédiatement reconnaissable<br><br>
       <a href="docs/install.fr.md#install-raiden-shogun"><b>Lien rapide</b></a> · <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/raiden-shogun/raiden-shogun-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/raiden-shogun/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/raiden-shogun/2d/contact-sheet-extended.png?v=edcd8389d7">Planche d'animations</a> ·
       <a href="assets/readme/qa/raiden-shogun/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1478,13 +1478,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/bronya-zaychik.webp" width="190" alt="Bronya au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/bronya-zaychik.webp?v=0c8e28cb31" width="190" alt="Bronya au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> couettes tire-bouchonnées gris argent, grands nœuds bleu marine, yeux gris, veste militaire bleu nuit et jupe plissée, touches rouges, cordon d'épaule doré, gantelets mécaniques blancs et bottes renforcées blanches et rouges<br>
       <b>Présence :</b> calme, précise et résolue sans ostentation<br><br>
       <a href="docs/install.fr.md#install-bronya-zaychik"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Bronya%20Zaychik/bronya-zaychik-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/bronya-zaychik/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/bronya-zaychik/2d/contact-sheet-extended.png?v=99bee45b86">Planche d'animations</a> ·
       <a href="assets/readme/qa/bronya-zaychik/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1500,13 +1500,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/zhu-yuan.webp" width="190" alt="Zhu Yuan au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/zhu-yuan.webp?v=4fda5274b5" width="190" alt="Zhu Yuan au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> yeux ambrés tirant sur le rouge, haute queue-de-cheval noire aux reflets charbon avec une mèche rouge orangé, veste courte bleue de la Sécurité publique, épaulière argentée, tenue de combat noire, touches vert citron, bottes renforcées, étui et arme de service<br>
       <b>Présence :</b> disciplinée, attentive et discrètement fiable<br><br>
       <a href="docs/install.fr.md#install-zhu-yuan"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Zhu%20Yuan/zhu-yuan-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/zhu-yuan/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/zhu-yuan/2d/contact-sheet-extended.png?v=d9a40c27f7">Planche d'animations</a> ·
       <a href="assets/readme/qa/zhu-yuan/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1522,13 +1522,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/seele-vollerei.webp" width="190" alt="Seele Vollerei au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/seele-vollerei.webp?v=1ca32e5ada" width="190" alt="Seele Vollerei au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> carré court bleu-noir aux pointes cobalt et violettes, yeux bleu vif, manches courtes blanches, robe-gilet cobalt, jupe superposée bleu nuit et violette aux motifs papillon, bas blancs montant aux cuisses et babies bleu nuit<br>
       <b>Présence :</b> douce et réservée, avec un courage discret derrière son regard paisible<br><br>
       <a href="docs/install.fr.md#install-seele-vollerei"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Seele%20Vollerei/seele-vollerei-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/seele-vollerei/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/seele-vollerei/2d/contact-sheet-extended.png?v=f148bd4ee8">Planche d'animations</a> ·
       <a href="assets/readme/qa/seele-vollerei/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1550,7 +1550,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> longue chevelure lavande, yeux violets, robe gothique noire et lilas, volants superposés, bas sombres, ornements floraux et ombrelle lilas<br>
       <b>Présence :</b> posée et élégante, avec une malice discrète<br><br>
       <a href="docs/install.fr.md#install-vivian-banshee"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Vivian%20Banshee/vivian-banshee-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/vivian-banshee/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/vivian-banshee/2d/contact-sheet-extended.png?v=4fa9dcb29c">Planche d'animations</a> ·
       <a href="assets/readme/qa/vivian-banshee/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1566,13 +1566,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kibutsuji-muzan.webp" width="190" alt="Kibutsuji Muzan au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kibutsuji-muzan.webp?v=f42611ff59" width="190" alt="Kibutsuji Muzan au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> large fedora blanc à ruban noir, yeux cramoisis effilés, cheveux noirs courts et ondulés avec deux mèches recourbées, costume noir ajusté, pantalon blanc ample et chaussures de ville noires<br>
       <b>Présence :</b> une élégance impeccable traversée d'une menace silencieuse<br><br>
       <a href="docs/install.fr.md#install-kibutsuji-muzan"><b>Lien rapide</b></a> · <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="others/Kibutsuji%20Muzan/kibutsuji-muzan-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kibutsuji-muzan/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/kibutsuji-muzan/2d/contact-sheet-extended.png?v=4b83c72658">Planche d'animations</a> ·
       <a href="assets/readme/qa/kibutsuji-muzan/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1588,13 +1588,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/theresa.webp" width="190" alt="Theresa au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/theresa.webp?v=b4ed70e362" width="190" alt="Theresa au repos"></td>
     <td>
       <b>Style :</b> autocollant anime 2D<br>
       <b>Détails emblématiques :</b> cheveux blanc argenté dégradés avec de longues mèches latérales bouclées, yeux cyan vif, corsage sombre ajusté, gants noirs, bordures dorées en croix, jupe blanche à volants, bas clairs et bottines sombres rehaussées d'or<br>
       <b>Présence :</b> petite et résolue, avec l'assurance calme d'une cheffe<br><br>
       <a href="docs/install.fr.md#install-theresa"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Theresa/theresa-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Theresa/theresa-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/theresa/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/theresa/2d/contact-sheet-extended.png?v=85488b1945">Planche d'animations</a> ·
       <a href="assets/readme/qa/theresa/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1610,13 +1610,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/von-lycaon.webp" width="190" alt="Von Lycaon au repos"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/von-lycaon.webp?v=0b696042d3" width="190" alt="Von Lycaon au repos"></td>
     <td>
       <b>Style :</b> sticker anime 2D<br>
       <b>Détails distinctifs :</b> cheveux blancs coiffés vers l’arrière, oreilles pointues, grande queue blanc argenté, yeux rouges, tenue noire élégante, cravate cramoisie, gants renforcés et bottes mécaniques<br>
       <b>Caractère :</b> une élégance irréprochable, précise et discrètement attentionnée<br><br>
       <a href="docs/install.fr.md#install-von-lycaon"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Von%20Lycaon/von-lycaon-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/von-lycaon/2d/contact-sheet-extended.png">Planche d'animations</a> ·
+      <a href="assets/readme/qa/von-lycaon/2d/contact-sheet-extended.png?v=5c64cf1fcf">Planche d'animations</a> ·
       <a href="assets/readme/qa/von-lycaon/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1638,7 +1638,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> longue chevelure blanc lavande, yeux ambre et magenta à demi clos, voile violet bordé de papillons, tenue ouvragée violet-noir, longs gants, bas transparents à motifs et bottines noires pointues<br>
       <b>Présence :</b> élégante et énigmatique, avec le calme de celle qui connaît déjà la fin de l’histoire<br><br>
       <a href="docs/install.fr.md#install-black-swan"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Black%20Swan/black-swan-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Black%20Swan/black-swan-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/black-swan/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/black-swan/2d/contact-sheet-extended.png?v=f7181c8169">Planche d’animations</a> ·
       <a href="assets/readme/qa/black-swan/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1660,7 +1660,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails emblématiques :</b> large chapeau indigo et or aux rubans turquoise, cheveux courts indigo, yeux violets, tenue bleu nuit et blanche, et ornement turquoise sur la poitrine<br>
       <b>Présence :</b> un regard vif, une allure légère et une distance qu’il garde avec soin<br><br>
       <a href="docs/install.fr.md#install-wanderer"><b>Lien rapide</b></a> · <a href="genshin-impact/Wanderer/wanderer-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Wanderer/wanderer-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/wanderer/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/wanderer/2d/contact-sheet-extended.png?v=bdf7d827e6">Planche d’animations</a> ·
       <a href="assets/readme/qa/wanderer/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1676,13 +1676,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/kallen-kaslana.webp" width="190" alt="Animation d'attente de Kallen"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/kallen-kaslana.webp?v=03de2472cb" width="190" alt="Animation d'attente de Kallen"></td>
     <td>
       <b>Style :</b> Autocollant anime 2D<br>
       <b>Détails distinctifs :</b> une longue tresse argentée, des yeux bleus, des barrettes en croix, une robe blanche plissée et une veste noire bordée de rouge<br>
       <b>Tempérament :</b> Une présence calme, avec un sourire facile.<br><br>
       <a href="docs/install.fr.md#install-kallen-kaslana"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Kallen%20Kaslana/kallen-kaslana-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/kallen-kaslana/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/kallen-kaslana/2d/contact-sheet-extended.png?v=7337e7346d">Planche d’animations</a> ·
       <a href="assets/readme/qa/kallen-kaslana/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1698,13 +1698,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/jingliu.webp" width="190" alt="Animation d'attente de Jingliu"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/jingliu.webp?v=68095a4600" width="190" alt="Animation d'attente de Jingliu"></td>
     <td>
       <b>Style :</b> Autocollant anime 2D<br>
       <b>Détails distinctifs :</b> de longs cheveux argentés, des yeux rouges, une robe bleu marine et blanche, un ruban rouge à la hanche et une épée bleu glacier<br>
       <b>Tempérament :</b> Calme et attentive, le regard posé.<br><br>
       <a href="docs/install.fr.md#install-jingliu"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Jingliu/jingliu-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Jingliu/jingliu-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/jingliu/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/jingliu/2d/contact-sheet-extended.png?v=156a053406">Planche d’animations</a> ·
       <a href="assets/readme/qa/jingliu/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1720,13 +1720,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/albedo.webp" width="190" alt="Animation d'attente d'Albedo"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/albedo.webp?v=4a71a9a87e" width="190" alt="Animation d'attente d'Albedo"></td>
     <td>
       <b>Style :</b> Autocollant anime 2D<br>
       <b>Détails distinctifs :</b> des cheveux blond pâle, des yeux turquoise, une petite étoile dorée au cou et un manteau blanc et bleu marine aux bordures dorées<br>
       <b>Tempérament :</b> Discret et curieux, attentif aux petits détails.<br><br>
       <a href="docs/install.fr.md#install-albedo"><b>Lien rapide</b></a> · <a href="genshin-impact/Albedo/albedo-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Albedo/albedo-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/albedo/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/albedo/2d/contact-sheet-extended.png?v=d4504ef9ae">Planche d’animations</a> ·
       <a href="assets/readme/qa/albedo/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1764,13 +1764,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/rita-rossweisse.webp" width="190" alt="Animation d'attente de Rita"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/rita-rossweisse.webp?v=705bc7a2e8" width="190" alt="Animation d'attente de Rita"></td>
     <td>
       <b>Style :</b> Autocollant animé 2D<br>
       <b>Traits distinctifs :</b> un carré brun cendré, un œil rouge lie-de-vin, une coiffe ornée d’une rose et une robe de soubrette noire et blanche à volants<br>
       <b>Allure :</b> Douce et posée, toujours attentive.<br><br>
       <a href="docs/install.fr.md#install-rita-rossweisse"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Rita%20Rossweisse/rita-rossweisse-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/rita-rossweisse/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/rita-rossweisse/2d/contact-sheet-extended.png?v=96b2be1b46">Planche d’animations</a> ·
       <a href="assets/readme/qa/rita-rossweisse/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1786,13 +1786,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/silver-wolf.webp" width="190" alt="Animation d'attente de Silver Wolf"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/silver-wolf.webp?v=cd1c663e95" width="190" alt="Animation d'attente de Silver Wolf"></td>
     <td>
       <b>Style :</b> Autocollant animé 2D<br>
       <b>Traits distinctifs :</b> des cheveux gris argenté, une queue-de-cheval aux pointes bleues, des lunettes violettes et une veste courte à col de fourrure<br>
       <b>Allure :</b> Décontractée, l’esprit de compétition jamais loin.<br><br>
       <a href="docs/install.fr.md#install-silver-wolf"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Silver%20Wolf/silver-wolf-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/silver-wolf/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/silver-wolf/2d/contact-sheet-extended.png?v=8444548a1c">Planche d’animations</a> ·
       <a href="assets/readme/qa/silver-wolf/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1814,7 +1814,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Traits distinctifs :</b> une longue queue-de-cheval rouge, des yeux écarlates, un manteau noir à col de fourrure et un gilet ivoire<br>
       <b>Allure :</b> Réservé, vigilant et imperturbable.<br><br>
       <a href="docs/install.fr.md#install-diluc"><b>Lien rapide</b></a> · <a href="genshin-impact/Diluc/diluc-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Diluc/diluc-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/diluc/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/diluc/2d/contact-sheet-extended.png?v=3f1dfa4b1c">Planche d’animations</a> ·
       <a href="assets/readme/qa/diluc/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1836,7 +1836,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails distinctifs :</b> cheveux roses, yeux roses et bleus, tenue bleue et blanche et appareil photo turquoise à la hanche<br>
       <b>Caractère :</b> joyeuse et curieuse, toujours à l’affût d’un instant à photographier<br><br>
       <a href="docs/install.fr.md#install-march-7th"><b>Lien rapide</b></a> · <a href="honkai-star-rail/March%207th/march-7th-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/March%207th/march-7th-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/march-7th/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/march-7th/2d/contact-sheet-extended.png?v=1b2133e3ca">Planche d’animations</a> ·
       <a href="assets/readme/qa/march-7th/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1902,7 +1902,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails distinctifs :</b> des cheveux argentés à mèche noire, des pupilles rouges en croix et un manteau blanc doublé de rouge, avec un pantalon sombre et des bottes pointues<br>
       <b>Expression :</b> Calme, le regard assuré.<br><br>
       <a href="docs/install.fr.md#install-arlecchino"><b>Lien rapide</b></a> · <a href="genshin-impact/Arlecchino/arlecchino-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Arlecchino/arlecchino-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/arlecchino/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/arlecchino/2d/contact-sheet-extended.png?v=f9e392a452">Planche d’animations</a> ·
       <a href="assets/readme/qa/arlecchino/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1924,7 +1924,7 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
       <b>Détails distinctifs :</b> des cheveux rose cerisier, de longues oreilles de renard, des yeux bleu-violet et une tenue de prêtresse blanche et rouge, avec un masque de renard et un katana au fourreau à la taille<br>
       <b>Expression :</b> Douce et attentive.<br><br>
       <a href="docs/install.fr.md#install-yae-sakura"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Yae%20Sakura/yae-sakura-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/yae-sakura/2d/contact-sheet-extended.png?v=7bb3e2d98b">Planche d’animations</a> ·
       <a href="assets/readme/qa/yae-sakura/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -1984,13 +1984,13 @@ L’édition 3D désigne son rendu visuel. Elle reste, comme les autres, une pla
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/yunguo.webp?v=idle66" width="190" alt="Animation d’attente de Yunguo"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/yunguo.webp?v=9c1f80f94b" width="190" alt="Animation d’attente de Yunguo"></td>
     <td>
       <b>Style :</b> Illustration de conte 2D<br>
       <b>Détails distinctifs :</b> une mèche orange enroulée, des oreilles bordées de crème, des tresses à rubans, une robe chasuble turquoise et une queue de panda roux touffue<br>
       <b>Expression :</b> Un sourire timide, les oreilles aux aguets.<br><br>
       <a href="docs/install.fr.md#install-yunguo"><b>Lien rapide</b></a> · <a href="tiny%20planet/Yunguo/yunguo-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="tiny%20planet/Yunguo/yunguo-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/yunguo/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/yunguo/2d/contact-sheet-extended.png?v=9b6b9d1c2e">Planche d’animations</a> ·
       <a href="assets/readme/qa/yunguo/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -2010,22 +2010,22 @@ Deux tenues, le même style illustré chaleureux.
 <table>
   <tr><th align="center">62A · Classique</th><th align="center">62B · Qipao</th></tr>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp?v=idle66" width="190" alt="Animation d’attente de Mobai classique"></td>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp?v=idle66" width="190" alt="Animation d’attente de Mobai en qipao"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai.webp?v=18917aef94" width="190" alt="Animation d’attente de Mobai classique"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/mobai-cheongsam.webp?v=dc5624e704" width="190" alt="Animation d’attente de Mobai en qipao"></td>
   </tr>
   <tr>
     <td align="center">
       <sub>Une veste vert jade et un petit bonnet brun.</sub><br><br>
       <b>2D · Classique</b><br>
       <a href="docs/install.fr.md#install-mobai"><b>Lien rapide</b></a> · <a href="tiny%20planet/Mobai/mobai-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="tiny%20planet/Mobai/mobai-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/mobai/2d/contact-sheet-extended.png?v=81377722ea">Planche d’animations</a> ·
       <a href="assets/readme/qa/mobai/2d/look-directions.png">16 directions</a>
     </td>
     <td align="center">
       <sub>Un qipao ivoire fleuri, un chapeau de paille, des lunettes de soleil et un éventail.</sub><br><br>
       <b>2D · Qipao</b><br>
       <a href="docs/install.fr.md#install-mobai-cheongsam"><b>Lien rapide</b></a> · <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="tiny%20planet/Mobai-Cheongsam/mobai-cheongsam-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/mobai-cheongsam/2d/contact-sheet-extended.png?v=b7f6d4ea10">Planche d’animations</a> ·
       <a href="assets/readme/qa/mobai-cheongsam/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -2047,7 +2047,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Détails distinctifs :</b> de longs cheveux roses, des lunettes noires, des yeux violets, une chemise blanche et une jupe sombre asymétrique, avec des détails vert d’eau de la Section 6<br>
       <b>Expression :</b> Un sourire discret et un regard attentif.<br><br>
       <a href="docs/install.fr.md#install-yanagi"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Yanagi/yanagi-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Yanagi/yanagi-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/yanagi/2d/contact-sheet-extended.png?v=211b83ed43">Planche d’animations</a> ·
       <a href="assets/readme/qa/yanagi/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -2085,13 +2085,13 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp?v=idle66" width="190" alt="Animation d’attente de Hugo Vlad"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/hugo-vlad.webp?v=6141dc522c" width="190" alt="Animation d’attente de Hugo Vlad"></td>
     <td>
       <b>Style :</b> Chibi anime 2D<br>
       <b>Détails distinctifs :</b> cheveux blonds attachés, yeux vairons, redingote indigo, cravate claire et broches en forme de soleil et de lune<br>
       <b>Expression :</b> Un léger sourire en coin, même au repos.<br><br>
       <a href="docs/install.fr.md#install-hugo-vlad"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Hugo%20Vlad/hugo-vlad-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/qa/hugo-vlad/2d/contact-sheet-extended.png">Planche d’animations</a> ·
+      <a href="assets/readme/qa/hugo-vlad/2d/contact-sheet-extended.png?v=8b8e68143d">Planche d’animations</a> ·
       <a href="assets/readme/qa/hugo-vlad/2d/look-directions.png">16 directions</a>
     </td>
   </tr>
@@ -2176,7 +2176,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Petit Planet</b><br>
       Glenn tient la boutique du coin. On le reconnaît à la plume de sa casquette et aux étoiles crème de sa queue touffue.<br><br>
       <a href="docs/install.fr.md#install-glenn"><b>Lien rapide</b></a> · <a href="tiny%20planet/Glenn/glenn-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="tiny%20planet/Glenn/glenn-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/glenn/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/glenn/animations.png?v=d692ce3847">Planche d’animations</a> ·
       <a href="assets/readme/sheets/glenn/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2197,7 +2197,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Honkai Impact 3rd</b><br>
       Des oreilles de chat, une ceinture violette et une queue à la pointe lilas : on reconnaît vite Pardofelis. De près, on distingue ses yeux de deux couleurs.<br><br>
       <a href="docs/install.fr.md#install-pardofelis"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Pardofelis/pardofelis-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/pardofelis/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/pardofelis/animations.png?v=42ae8d11f8">Planche d’animations</a> ·
       <a href="assets/readme/sheets/pardofelis/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2218,7 +2218,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Honkai : Star Rail</b><br>
       Stelle porte son manteau noir bordé d’or, qui s’ouvre quand elle court. Ses mèches gris cendré encadrent ses yeux ambrés.<br><br>
       <a href="docs/install.fr.md#install-stelle"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Stelle/stelle-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Stelle/stelle-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/stelle/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/stelle/animations.png?v=4a09dd1e56">Planche d’animations</a> ·
       <a href="assets/readme/sheets/stelle/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2239,7 +2239,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Genshin Impact</b><br>
       Une rose bleue orne le grand chapeau de Navia. Ses boucles blondes et sa jupe noire et or se balancent à chaque foulée.<br><br>
       <a href="docs/install.fr.md#install-navia"><b>Lien rapide</b></a> · <a href="genshin-impact/Navia/navia-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Navia/navia-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/navia/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/navia/animations.png?v=da916f655e">Planche d’animations</a> ·
       <a href="assets/readme/sheets/navia/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2297,12 +2297,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp?v=idle66" width="190" alt="Animation d’attente de Billy Kid"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/billy-kid.webp?v=09963b7783" width="190" alt="Animation d’attente de Billy Kid"></td>
     <td>
       <b>Illustration 2D · Zenless Zone Zero</b><br>
       Cheveux blancs en bataille, blouson rouge et deux lueurs jaunes dans un masque d’acier. En courant, Billy laisse entrevoir l’armure argentée de son genou droit.<br><br>
       <a href="docs/install.fr.md#install-billy-kid"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Billy%20Kid/billy-kid-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/billy-kid/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/billy-kid/animations.png?v=26407fb719">Planche d’animations</a> ·
       <a href="assets/readme/sheets/billy-kid/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2344,7 +2344,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Genshin Impact</b><br>
       Cheveux argentés, yeux violets et long manteau bordé d’or. Au travail, Neuvillette remet en place sa manchette à volants.<br><br>
       <a href="docs/install.fr.md#install-neuvillette"><b>Lien rapide</b></a> · <a href="genshin-impact/neuvillette/neuvillette-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/neuvillette/neuvillette-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/neuvillette/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/neuvillette/animations.png?v=bb1d67baf4">Planche d’animations</a> ·
       <a href="assets/readme/sheets/neuvillette/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2365,7 +2365,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Genshin Impact</b><br>
       Un kimono orange et un gros nœud de corde rouge : c’est la tenue de fête de Yoimiya. Quand elle se met au travail, elle rajuste le bandage de son bras gauche.<br><br>
       <a href="docs/install.fr.md#install-yoimiya"><b>Lien rapide</b></a> · <a href="genshin-impact/Yoimiya/yoimiya-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Yoimiya/yoimiya-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/yoimiya/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/yoimiya/animations.png?v=d813b5431c">Planche d’animations</a> ·
       <a href="assets/readme/sheets/yoimiya/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2381,12 +2381,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp?v=idle66" width="190" alt="Animation d’attente d’Eden"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/eden.webp?v=05f7b1e6f2" width="190" alt="Animation d’attente d’Eden"></td>
     <td>
       <b>Illustration 2D · Honkai Impact 3rd</b><br>
       Des cheveux bordeaux, une plume dorée et une tenue de scène sombre doublée de rouge. Au travail, Eden rajuste sa manchette en forme de fleur.<br><br>
       <a href="docs/install.fr.md#install-eden"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Eden/eden-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Eden/eden-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/eden/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/eden/animations.png?v=47b29da7fe">Planche d’animations</a> ·
       <a href="assets/readme/sheets/eden/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2407,7 +2407,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Petit Planet</b><br>
       Avant de se mettre au travail, Isaki rajuste son foulard orange d’un coup de patte. Juste sous le nœud, on aperçoit un petit scarabée doré.<br><br>
       <a href="docs/install.fr.md#install-isaki"><b>Lien rapide</b></a> · <a href="tiny%20planet/Isaki/isaki-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="tiny%20planet/Isaki/isaki-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/isaki/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/isaki/animations.png?v=0a1fb20f78">Planche d’animations</a> ·
       <a href="assets/readme/sheets/isaki/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2444,12 +2444,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp?v=idle66" width="190" alt="Animation d’attente de Qingyi"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/qingyi.webp?v=d649650e79" width="190" alt="Animation d’attente de Qingyi"></td>
     <td>
       <b>Illustration 2D · Zenless Zone Zero</b><br>
       Qingyi tapote deux fois son protège-poignet. Pour examiner le résultat, elle pose un doigt sur son menton et penche la tête de chaque côté.<br><br>
       <a href="docs/install.fr.md#install-qingyi"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Qingyi/qingyi-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Qingyi/qingyi-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/qingyi/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/qingyi/animations.png?v=ff396307ee">Planche d’animations</a> ·
       <a href="assets/readme/sheets/qingyi/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2491,7 +2491,7 @@ Deux tenues, le même style illustré chaleureux.
       <b>Illustration 2D · Honkai Impact 3rd</b><br>
       La Herrscher du Vide contemple sa paume, serre le poing puis rouvre la main. Quand elle examine le résultat, elle pose les doigts sous son menton.<br><br>
       <a href="docs/install.fr.md#install-herrscher-of-the-void"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Herrscher%20of%20the%20Void/herrscher-of-the-void-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/herrscher-of-the-void/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/herrscher-of-the-void/animations.png?v=2bbb393972">Planche d’animations</a> ·
       <a href="assets/readme/sheets/herrscher-of-the-void/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2549,12 +2549,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp?v=idle66" width="190" alt="Animation d’attente de Klee"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/klee.webp?v=533a49ceda" width="190" alt="Animation d’attente de Klee"></td>
     <td>
       <b>Illustration 2D · Genshin Impact</b><br>
       Klee fléchit les jambes, bondit en repliant les genoux et retombe pile au même endroit. La plume blanche de son béret suit le mouvement.<br><br>
       <a href="docs/install.fr.md#install-klee"><b>Lien rapide</b></a> · <a href="genshin-impact/Klee/klee-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="genshin-impact/Klee/klee-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/klee/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/klee/animations.png?v=ed5152a3b8">Planche d’animations</a> ·
       <a href="assets/readme/sheets/klee/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2570,12 +2570,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp?v=idle66" width="190" alt="Animation d’attente de Welt"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/welt.webp?v=f4654d4d31" width="190" alt="Animation d’attente de Welt"></td>
     <td>
       <b>Illustration 2D · Honkai : Star Rail</b><br>
       Welt remonte ses lunettes du bout du doigt, penche la tête pour examiner le résultat, puis ferme les yeux et hoche doucement la tête.<br><br>
       <a href="docs/install.fr.md#install-welt"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Welt/welt-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Welt/welt-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/welt/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/welt/animations.png?v=40615acfe9">Planche d’animations</a> ·
       <a href="assets/readme/sheets/welt/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2591,12 +2591,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp?v=idle66" width="190" alt="Animation d’attente de Himeko"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/himeko.webp?v=8e2e6a3a3f" width="190" alt="Animation d’attente de Himeko"></td>
     <td>
       <b>Illustration 2D · Honkai : Star Rail</b><br>
       Himeko tient sa tasse à deux mains et ferme les yeux à la première gorgée de café. Puis elle penche la tête et vous tend la main. À vous de jouer.<br><br>
       <a href="docs/install.fr.md#install-himeko"><b>Lien rapide</b></a> · <a href="honkai-star-rail/Himeko/himeko-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-star-rail/Himeko/himeko-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/himeko/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/himeko/animations.png?v=2a0befba7d">Planche d’animations</a> ·
       <a href="assets/readme/sheets/himeko/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2633,12 +2633,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp?v=idle66" width="190" alt="Animation d’attente d’Astra Yao"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/astra-yao.webp?v=bf9ee0b768" width="190" alt="Animation d’attente d’Astra Yao"></td>
     <td>
       <b>Illustration 2D · Zenless Zone Zero</b><br>
       Astra Yao vous envoie un baiser avec un clin d’œil. Puis elle porte son micro doré à ses lèvres et chante quelques mesures les yeux fermés.<br><br>
       <a href="docs/install.fr.md#install-astra-yao"><b>Lien rapide</b></a> · <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="zenless-zone-zero/Astra%20Yao/astra-yao-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/astra-yao/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/astra-yao/animations.png?v=2ada97e004">Planche d’animations</a> ·
       <a href="assets/readme/sheets/astra-yao/look-directions.png">16 directions du regard</a>
     </td>
   </tr>
@@ -2654,12 +2654,12 @@ Deux tenues, le même style illustré chaleureux.
 
 <table>
   <tr>
-    <td align="center" width="220"><img src="assets/readme/archive-previews/sushang.webp?v=idle66" width="190" alt="Animation d’attente de Li Sushang"></td>
+    <td align="center" width="220"><img src="assets/readme/archive-previews/sushang.webp?v=6c20a97166" width="190" alt="Animation d’attente de Li Sushang"></td>
     <td>
       <b>Illustration 2D · Honkai Impact 3rd</b><br>
       Li Sushang salue en souriant, le poing dans la paume. Au travail, elle ferme les yeux et joint deux doigts pour répéter un geste d’épéiste.<br><br>
       <a href="docs/install.fr.md#install-sushang"><b>Lien rapide</b></a> · <a href="honkai-impact-3rd/Sushang/sushang-2d-codex-pet-v2.zip">ZIP pour ordinateur</a> · <a href="honkai-impact-3rd/Sushang/sushang-2d-web.png">PNG Web</a><br>
-      <a href="assets/readme/sheets/sushang/animations.png">Planche d’animations</a> ·
+      <a href="assets/readme/sheets/sushang/animations.png?v=5d81ce240e">Planche d’animations</a> ·
       <a href="assets/readme/sheets/sushang/look-directions.png">16 directions du regard</a>
     </td>
   </tr>

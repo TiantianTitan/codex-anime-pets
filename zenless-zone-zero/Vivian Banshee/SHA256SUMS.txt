@@ -1,3 +1,3 @@
-65a417c46fb0694d469b773e5c792439c951a3352266c8048285195c8ce4ef64  vivian-banshee-2d-codex-pet-v2.zip
+e6f345fb786db1336e165bc5ab04b4426556504f1cd039adeaba6e9c23b7fd56  vivian-banshee-2d-codex-pet-v2.zip
 d8f0f4aaa72d0082622284797debf55b7a54557e49e85657f6bd673e04a447f0  vivian-banshee-2d/pet.json
-c9691299165ab05e9af46ba9aaf073b567a55599f5dd9f8098fb29667bfa4359  vivian-banshee-2d/spritesheet.webp
+6948b4e7d93e63b461e2e473b9eb797fb36e8bb8ba3aec4455c74686656cb5b9  vivian-banshee-2d/spritesheet.webp

@@ -1,3 +1,3 @@
 18d96f7e64a362bd0273518a5154329224085edf0aaf1b8fdd6b958751001d43  obanai-2d/pet.json
-d7a4ef115cc9042bf973183ce950fe73226024f549b78733ac1effa62a0778b2  obanai-2d/spritesheet.webp
-8a2cfe4c65cf942b53627db46c62655fa85e569ff8fb5ddd41767e94af662be0  obanai-2d-codex-pet-v2.zip
+b68dcffe519d074d481d92350e194c85233ff4e36aaca6b81d6a1c9679293b02  obanai-2d/spritesheet.webp
+750fded510658cecb7a1e88c5bb5c5843ff8b14b6dc45a222f694d6df1c97978  obanai-2d-codex-pet-v2.zip

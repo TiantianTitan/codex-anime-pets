@@ -1,3 +1,3 @@
 60edd1773625c40df1edec4ca65169af4fba2b9e724350abc157b8624c0f64da  kafka-2d/pet.json
-bc8d3cfbae18ef8a132d0427da6a95cfee8d460e69aaa23d5b5fbecc6b932781  kafka-2d/spritesheet.webp
-4ec62d4d499fc23e2dc726c0bd057298866ad8901507d251ab65e59b12c07ac0  kafka-2d-codex-pet-v2.zip
+e7d91d58b4cb47acd4684f8e537acac51d33f01d04c002b6cccb731bb80b54d1  kafka-2d/spritesheet.webp
+9a1c8666c1104fd56ece7db26359f258292e462a616bf7f212adb647e15b2577  kafka-2d-codex-pet-v2.zip

@@ -1,3 +1,3 @@
 5933e84f18e1dabfa574e88c9cc49ad42958945b85c4ea30556685fcd8750f49  tartaglia-2d/pet.json
-b7af8053f46cc2acb5e719ded50cadc307bc459ac64df1ca6a827e949c33cdff  tartaglia-2d/spritesheet.webp
-371ad83d16e16ed6e25ec53cf83960228c4f96964cb177766ae88a656df56cb9  tartaglia-2d-codex-pet-v2.zip
+4de182426597d1334d417e3efded4ef2dc21c0fbd2308374bb08262986ae57cb  tartaglia-2d/spritesheet.webp
+925f749ad4209fea0c169f3a63a658d2d5b33cb2792704e763649fe98f947969  tartaglia-2d-codex-pet-v2.zip
